@@ -1,0 +1,2471 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2025-12-04">
+    <creator>NetworkX 3.5</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="comunidad" type="long" />
+      <attribute id="1" title="grado" type="long" />
+      <attribute id="2" title="grado_ponderado" type="double" />
+      <attribute id="3" title="centralidad_grado" type="double" />
+      <attribute id="4" title="autoridad" type="double" />
+    </attributes>
+    <nodes>
+      <node id="acceso" label="acceso">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.008993724143724494" />
+        </attvalues>
+      </node>
+      <node id="acción referir ingreso" label="acción referir ingreso">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.006118516113893267" />
+        </attvalues>
+      </node>
+      <node id="acomodo combustible muerto" label="acomodo combustible muerto">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.010234745894517516" />
+        </attvalues>
+      </node>
+      <node id="acortado temporada lluvia" label="acortado temporada lluvia">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360692" />
+        </attvalues>
+      </node>
+      <node id="activar operativo prevención" label="activar operativo prevención">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.010234745894517516" />
+        </attvalues>
+      </node>
+      <node id="actividad" label="actividad">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="35" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.28" />
+          <attvalue for="4" value="0.02124464895436889" />
+        </attvalues>
+      </node>
+      <node id="actividad actividad caza" label="actividad actividad caza">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011026340009054739" />
+        </attvalues>
+      </node>
+      <node id="actividad agrícola general" label="actividad agrícola general">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011026340009054735" />
+        </attvalues>
+      </node>
+      <node id="actividad caza actividad" label="actividad caza actividad">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011026340009054735" />
+        </attvalues>
+      </node>
+      <node id="actividad pecuaria acumulado" label="actividad pecuaria acumulado">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011026340009054742" />
+        </attvalues>
+      </node>
+      <node id="actividad prevención apertura" label="actividad prevención apertura">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.010234745894517519" />
+        </attvalues>
+      </node>
+      <node id="activo dañan ambiente" label="activo dañan ambiente">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360692" />
+        </attvalues>
+      </node>
+      <node id="acto" label="acto">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689808" />
+        </attvalues>
+      </node>
+      <node id="acto entrega" label="acto entrega">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689808" />
+        </attvalues>
+      </node>
+      <node id="actual favorecer incremento" label="actual favorecer incremento">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360694" />
+        </attvalues>
+      </node>
+      <node id="acumulado" label="acumulado">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011035593849680638" />
+        </attvalues>
+      </node>
+      <node id="adelantar presentar recién" label="adelantar presentar recién">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.006118516113893263" />
+        </attvalues>
+      </node>
+      <node id="afectación terreno proporcionado" label="afectación terreno proporcionado">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.010234745894517514" />
+        </attvalues>
+      </node>
+      <node id="afectado" label="afectado">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="37" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.296" />
+          <attvalue for="4" value="0.02047346843219867" />
+        </attvalues>
+      </node>
+      <node id="afectado amealco bonfil" label="afectado amealco bonfil">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.01102634000905474" />
+        </attvalues>
+      </node>
+      <node id="afectado condición especialista" label="afectado condición especialista">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011026340009054739" />
+        </attvalues>
+      </node>
+      <node id="afectar" label="afectar">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="37" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.296" />
+          <attvalue for="4" value="0.019287331395784875" />
+        </attvalues>
+      </node>
+      <node id="afectar hectárea" label="afectar hectárea">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.008993724143724494" />
+        </attvalues>
+      </node>
+      <node id="agrícola general quema" label="agrícola general quema">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011026340009054735" />
+        </attvalues>
+      </node>
+      <node id="agudizar problemática riesgo" label="agudizar problemática riesgo">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.006118516113893268" />
+        </attvalues>
+      </node>
+      <node id="aire" label="aire">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011035593849680631" />
+        </attvalues>
+      </node>
+      <node id="allende durango capital" label="allende durango capital">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.006118516113893267" />
+        </attvalues>
+      </node>
+      <node id="ambiental" label="ambiental">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011035593849680635" />
+        </attvalues>
+      </node>
+      <node id="ambiente guerrero especialista" label="ambiente guerrero especialista">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360692" />
+        </attvalues>
+      </node>
+      <node id="amealco bonfil caso" label="amealco bonfil caso">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011026340009054742" />
+        </attvalues>
+      </node>
+      <node id="amo municipio querétaro" label="amo municipio querétaro">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011026340009054742" />
+        </attvalues>
+      </node>
+      <node id="apoyo" label="apoyo">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.010234745894517519" />
+        </attvalues>
+      </node>
+      <node id="aunado fuerte viento" label="aunado fuerte viento">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.006118516113893267" />
+        </attvalues>
+      </node>
+      <node id="autoridad federal estatal" label="autoridad federal estatal">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.006118516113893266" />
+        </attvalues>
+      </node>
+      <node id="autoridad población mejío" label="autoridad población mejío">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360694" />
+        </attvalues>
+      </node>
+      <node id="ayudar mitigar entidad" label="ayudar mitigar entidad">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.006118516113893266" />
+        </attvalues>
+      </node>
+      <node id="baja" label="baja">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.00899372414372449" />
+        </attvalues>
+      </node>
+      <node id="baja california" label="baja california">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.008993724143724494" />
+        </attvalues>
+      </node>
+      <node id="baja california sur" label="baja california sur">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.00899372414372449" />
+        </attvalues>
+      </node>
+      <node id="baja temperatura grado" label="baja temperatura grado">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.006118516113893268" />
+        </attvalues>
+      </node>
+      <node id="biólogo climático intensificar" label="biólogo climático intensificar">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360692" />
+        </attvalues>
+      </node>
+      <node id="bombero" label="bombero">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689806" />
+        </attvalues>
+      </node>
+      <node id="bombero ejército" label="bombero ejército">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689812" />
+        </attvalues>
+      </node>
+      <node id="bombero ejército nacional" label="bombero ejército nacional">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689808" />
+        </attvalues>
+      </node>
+      <node id="brecha" label="brecha">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.010234745894517517" />
+        </attvalues>
+      </node>
+      <node id="brigada" label="brigada">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.01023474589451752" />
+        </attvalues>
+      </node>
+      <node id="brigadista implementar público" label="brigadista implementar público">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360694" />
+        </attvalues>
+      </node>
+      <node id="cabo" label="cabo">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="38" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.304" />
+          <attvalue for="4" value="0.010043309355949498" />
+        </attvalues>
+      </node>
+      <node id="cabo campaña" label="cabo campaña">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689808" />
+        </attvalues>
+      </node>
+      <node id="cabo campaña público" label="cabo campaña público">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689804" />
+        </attvalues>
+      </node>
+      <node id="california" label="california">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.00899372414372449" />
+        </attvalues>
+      </node>
+      <node id="california sur" label="california sur">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.008993724143724496" />
+        </attvalues>
+      </node>
+      <node id="campaña" label="campaña">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689806" />
+        </attvalues>
+      </node>
+      <node id="campaña público" label="campaña público">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689804" />
+        </attvalues>
+      </node>
+      <node id="capacitación brigadista implementar" label="capacitación brigadista implementar">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360699" />
+        </attvalues>
+      </node>
+      <node id="caramés" label="caramés">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689814" />
+        </attvalues>
+      </node>
+      <node id="caso" label="caso">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.01102634000905474" />
+        </attvalues>
+      </node>
+      <node id="causa" label="causa">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="35" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.28" />
+          <attvalue for="4" value="0.02124464895436889" />
+        </attvalues>
+      </node>
+      <node id="causar" label="causar">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011035593849680638" />
+        </attvalues>
+      </node>
+      <node id="cifra" label="cifra">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011035593849680635" />
+        </attvalues>
+      </node>
+      <node id="climático" label="climático">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360692" />
+        </attvalues>
+      </node>
+      <node id="climático actual favorecer" label="climático actual favorecer">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360699" />
+        </attvalues>
+      </node>
+      <node id="climático intensificar periodo" label="climático intensificar periodo">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360694" />
+        </attvalues>
+      </node>
+      <node id="colocar" label="colocar">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.010234745894517517" />
+        </attvalues>
+      </node>
+      <node id="combate" label="combate">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011035593849680631" />
+        </attvalues>
+      </node>
+      <node id="comisión" label="comisión">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="35" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.28" />
+          <attvalue for="4" value="0.02124464895436889" />
+        </attvalues>
+      </node>
+      <node id="comisión nacional" label="comisión nacional">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011035593849680635" />
+        </attvalues>
+      </node>
+      <node id="comunicado" label="comunicado">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689808" />
+        </attvalues>
+      </node>
+      <node id="conafor" label="conafor">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011026340009054744" />
+        </attvalues>
+      </node>
+      <node id="condición ideal surgimiento" label="condición ideal surgimiento">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360703" />
+        </attvalues>
+      </node>
+      <node id="constante autoridad población" label="constante autoridad población">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360694" />
+        </attvalues>
+      </node>
+      <node id="contar presupuesto adecuado" label="contar presupuesto adecuado">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360692" />
+        </attvalues>
+      </node>
+      <node id="correctamente fortalecer capacitación" label="correctamente fortalecer capacitación">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360699" />
+        </attvalues>
+      </node>
+      <node id="creciente desafío constante" label="creciente desafío constante">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360694" />
+        </attvalues>
+      </node>
+      <node id="dañan ambiente guerrero" label="dañan ambiente guerrero">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360703" />
+        </attvalues>
+      </node>
+      <node id="desafío constante autoridad" label="desafío constante autoridad">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360694" />
+        </attvalues>
+      </node>
+      <node id="dirección nacional" label="dirección nacional">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689804" />
+        </attvalues>
+      </node>
+      <node id="dirección nacional bombero" label="dirección nacional bombero">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689808" />
+        </attvalues>
+      </node>
+      <node id="donación" label="donación">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689806" />
+        </attvalues>
+      </node>
+      <node id="durango" label="durango">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="36" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.28800000000000003" />
+          <attvalue for="4" value="0.015747454998825718" />
+        </attvalues>
+      </node>
+      <node id="dólares" label="dólares">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689808" />
+        </attvalues>
+      </node>
+      <node id="ejército nacional" label="ejército nacional">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689806" />
+        </attvalues>
+      </node>
+      <node id="entidad" label="entidad">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="36" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.28800000000000003" />
+          <attvalue for="4" value="0.01574745499882571" />
+        </attvalues>
+      </node>
+      <node id="estatal" label="estatal">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.006118516113893266" />
+        </attvalues>
+      </node>
+      <node id="falta" label="falta">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.008993724143724492" />
+        </attvalues>
+      </node>
+      <node id="frente" label="frente">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.006118516113893268" />
+        </attvalues>
+      </node>
+      <node id="frente frío" label="frente frío">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.006118516113893266" />
+        </attvalues>
+      </node>
+      <node id="frío" label="frío">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.006118516113893267" />
+        </attvalues>
+      </node>
+      <node id="generar" label="generar">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.006118516113893267" />
+        </attvalues>
+      </node>
+      <node id="guerrero" label="guerrero">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="38" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.304" />
+          <attvalue for="4" value="0.012323469253422927" />
+        </attvalues>
+      </node>
+      <node id="hectárea" label="hectárea">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="70" />
+          <attvalue for="2" value="76.0" />
+          <attvalue for="3" value="0.56" />
+          <attvalue for="4" value="0.037018125048534085" />
+        </attvalues>
+      </node>
+      <node id="humano" label="humano">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.008993724143724492" />
+        </attvalues>
+      </node>
+      <node id="incremento" label="incremento">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0017619611564360694" />
+        </attvalues>
+      </node>
+      <node id="lluvia" label="lluvia">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.006118516113893264" />
+        </attvalues>
+      </node>
+      <node id="lugar" label="lugar">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.010234745894517516" />
+        </attvalues>
+      </node>
+      <node id="menor micra" label="menor micra">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011035593849680635" />
+        </attvalues>
+      </node>
+      <node id="municipio" label="municipio">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011026340009054733" />
+        </attvalues>
+      </node>
+      <node id="nacional" label="nacional">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689814" />
+        </attvalues>
+      </node>
+      <node id="nacional bombero" label="nacional bombero">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689808" />
+        </attvalues>
+      </node>
+      <node id="nacional bombero ejército" label="nacional bombero ejército">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.0014359528638689808" />
+        </attvalues>
+      </node>
+      <node id="noveno" label="noveno">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.010234745894517517" />
+        </attvalues>
+      </node>
+      <node id="noveno lugar" label="noveno lugar">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.010234745894517517" />
+        </attvalues>
+      </node>
+      <node id="palmar" label="palmar">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.008993724143724496" />
+        </attvalues>
+      </node>
+      <node id="partícula menor" label="partícula menor">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011035593849680635" />
+        </attvalues>
+      </node>
+      <node id="partícula menor micra" label="partícula menor micra">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011035593849680635" />
+        </attvalues>
+      </node>
+      <node id="paz" label="paz">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.00899372414372449" />
+        </attvalues>
+      </node>
+      <node id="persona" label="persona">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011026340009054742" />
+        </attvalues>
+      </node>
+      <node id="presentar" label="presentar">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.006118516113893267" />
+        </attvalues>
+      </node>
+      <node id="prevención" label="prevención">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.010234745894517517" />
+        </attvalues>
+      </node>
+      <node id="querétaro" label="querétaro">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011026340009054744" />
+        </attvalues>
+      </node>
+      <node id="registrado" label="registrado">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011035593849680636" />
+        </attvalues>
+      </node>
+      <node id="registrado periodo" label="registrado periodo">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011035593849680631" />
+        </attvalues>
+      </node>
+      <node id="registrar" label="registrar">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="54" />
+          <attvalue for="2" value="57.0" />
+          <attvalue for="3" value="0.432" />
+          <attvalue for="4" value="0.02353611058266562" />
+        </attvalues>
+      </node>
+      <node id="riesgo" label="riesgo">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.008993724143724492" />
+        </attvalues>
+      </node>
+      <node id="salgado" label="salgado">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.008993724143724492" />
+        </attvalues>
+      </node>
+      <node id="san josé cabo" label="san josé cabo">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.008993724143724494" />
+        </attvalues>
+      </node>
+      <node id="siniestro" label="siniestro">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011026340009054733" />
+        </attvalues>
+      </node>
+      <node id="situación" label="situación">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.006118516113893265" />
+        </attvalues>
+      </node>
+      <node id="superficie" label="superficie">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.01023474589451752" />
+        </attvalues>
+      </node>
+      <node id="superficie afectado" label="superficie afectado">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.010234745894517517" />
+        </attvalues>
+      </node>
+      <node id="sur" label="sur">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.008993724143724492" />
+        </attvalues>
+      </node>
+      <node id="tejupilco" label="tejupilco">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011035593849680631" />
+        </attvalues>
+      </node>
+      <node id="temporada" label="temporada">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.01023474589451752" />
+        </attvalues>
+      </node>
+      <node id="terreno" label="terreno">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.008993724143724492" />
+        </attvalues>
+      </node>
+      <node id="valle" label="valle">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.011035593849680633" />
+        </attvalues>
+      </node>
+      <node id="viento" label="viento">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.152" />
+          <attvalue for="4" value="0.006118516113893262" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="acceso" target="afectar" id="0" weight="1.0" />
+      <edge source="acceso" target="afectar hectárea" id="1" weight="1.0" />
+      <edge source="acceso" target="baja" id="2" weight="1.0" />
+      <edge source="acceso" target="baja california" id="3" weight="1.0" />
+      <edge source="acceso" target="baja california sur" id="4" weight="1.0" />
+      <edge source="acceso" target="cabo" id="5" weight="1.0" />
+      <edge source="acceso" target="california" id="6" weight="1.0" />
+      <edge source="acceso" target="california sur" id="7" weight="1.0" />
+      <edge source="acceso" target="falta" id="8" weight="1.0" />
+      <edge source="acceso" target="hectárea" id="9" weight="1.0" />
+      <edge source="acceso" target="humano" id="10" weight="1.0" />
+      <edge source="acceso" target="palmar" id="11" weight="1.0" />
+      <edge source="acceso" target="paz" id="12" weight="1.0" />
+      <edge source="acceso" target="registrar" id="13" weight="1.0" />
+      <edge source="acceso" target="riesgo" id="14" weight="1.0" />
+      <edge source="acceso" target="salgado" id="15" weight="1.0" />
+      <edge source="acceso" target="san josé cabo" id="16" weight="1.0" />
+      <edge source="acceso" target="sur" id="17" weight="1.0" />
+      <edge source="acceso" target="terreno" id="18" weight="1.0" />
+      <edge source="acción referir ingreso" target="adelantar presentar recién" id="19" weight="1.0" />
+      <edge source="acción referir ingreso" target="agudizar problemática riesgo" id="20" weight="1.0" />
+      <edge source="acción referir ingreso" target="allende durango capital" id="21" weight="1.0" />
+      <edge source="acción referir ingreso" target="aunado fuerte viento" id="22" weight="1.0" />
+      <edge source="acción referir ingreso" target="autoridad federal estatal" id="23" weight="1.0" />
+      <edge source="acción referir ingreso" target="ayudar mitigar entidad" id="24" weight="1.0" />
+      <edge source="acción referir ingreso" target="baja temperatura grado" id="25" weight="1.0" />
+      <edge source="acción referir ingreso" target="durango" id="26" weight="1.0" />
+      <edge source="acción referir ingreso" target="entidad" id="27" weight="1.0" />
+      <edge source="acción referir ingreso" target="estatal" id="28" weight="1.0" />
+      <edge source="acción referir ingreso" target="frente" id="29" weight="1.0" />
+      <edge source="acción referir ingreso" target="frente frío" id="30" weight="1.0" />
+      <edge source="acción referir ingreso" target="frío" id="31" weight="1.0" />
+      <edge source="acción referir ingreso" target="generar" id="32" weight="1.0" />
+      <edge source="acción referir ingreso" target="lluvia" id="33" weight="1.0" />
+      <edge source="acción referir ingreso" target="presentar" id="34" weight="1.0" />
+      <edge source="acción referir ingreso" target="registrar" id="35" weight="1.0" />
+      <edge source="acción referir ingreso" target="situación" id="36" weight="1.0" />
+      <edge source="acción referir ingreso" target="viento" id="37" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="activar operativo prevención" id="38" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="actividad prevención apertura" id="39" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="afectación terreno proporcionado" id="40" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="afectado" id="41" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="apoyo" id="42" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="brecha" id="43" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="brigada" id="44" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="colocar" id="45" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="durango" id="46" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="entidad" id="47" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="hectárea" id="48" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="lugar" id="49" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="noveno" id="50" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="noveno lugar" id="51" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="prevención" id="52" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="registrar" id="53" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="superficie" id="54" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="superficie afectado" id="55" weight="1.0" />
+      <edge source="acomodo combustible muerto" target="temporada" id="56" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="activo dañan ambiente" id="57" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="actual favorecer incremento" id="58" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="ambiente guerrero especialista" id="59" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="autoridad población mejío" id="60" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="biólogo climático intensificar" id="61" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="brigadista implementar público" id="62" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="capacitación brigadista implementar" id="63" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="climático" id="64" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="climático actual favorecer" id="65" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="climático intensificar periodo" id="66" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="condición ideal surgimiento" id="67" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="constante autoridad población" id="68" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="contar presupuesto adecuado" id="69" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="correctamente fortalecer capacitación" id="70" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="creciente desafío constante" id="71" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="dañan ambiente guerrero" id="72" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="desafío constante autoridad" id="73" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="guerrero" id="74" weight="1.0" />
+      <edge source="acortado temporada lluvia" target="incremento" id="75" weight="1.0" />
+      <edge source="activar operativo prevención" target="actividad prevención apertura" id="76" weight="1.0" />
+      <edge source="activar operativo prevención" target="afectación terreno proporcionado" id="77" weight="1.0" />
+      <edge source="activar operativo prevención" target="afectado" id="78" weight="1.0" />
+      <edge source="activar operativo prevención" target="apoyo" id="79" weight="1.0" />
+      <edge source="activar operativo prevención" target="brecha" id="80" weight="1.0" />
+      <edge source="activar operativo prevención" target="brigada" id="81" weight="1.0" />
+      <edge source="activar operativo prevención" target="colocar" id="82" weight="1.0" />
+      <edge source="activar operativo prevención" target="durango" id="83" weight="1.0" />
+      <edge source="activar operativo prevención" target="entidad" id="84" weight="1.0" />
+      <edge source="activar operativo prevención" target="hectárea" id="85" weight="1.0" />
+      <edge source="activar operativo prevención" target="lugar" id="86" weight="1.0" />
+      <edge source="activar operativo prevención" target="noveno" id="87" weight="1.0" />
+      <edge source="activar operativo prevención" target="noveno lugar" id="88" weight="1.0" />
+      <edge source="activar operativo prevención" target="prevención" id="89" weight="1.0" />
+      <edge source="activar operativo prevención" target="registrar" id="90" weight="1.0" />
+      <edge source="activar operativo prevención" target="superficie" id="91" weight="1.0" />
+      <edge source="activar operativo prevención" target="superficie afectado" id="92" weight="1.0" />
+      <edge source="activar operativo prevención" target="temporada" id="93" weight="1.0" />
+      <edge source="actividad" target="actividad actividad caza" id="94" weight="1.0" />
+      <edge source="actividad" target="actividad agrícola general" id="95" weight="1.0" />
+      <edge source="actividad" target="actividad caza actividad" id="96" weight="1.0" />
+      <edge source="actividad" target="actividad pecuaria acumulado" id="97" weight="1.0" />
+      <edge source="actividad" target="acumulado" id="98" weight="1.0" />
+      <edge source="actividad" target="afectado" id="99" weight="1.0" />
+      <edge source="actividad" target="afectado amealco bonfil" id="100" weight="1.0" />
+      <edge source="actividad" target="afectado condición especialista" id="101" weight="1.0" />
+      <edge source="actividad" target="afectar" id="102" weight="1.0" />
+      <edge source="actividad" target="agrícola general quema" id="103" weight="1.0" />
+      <edge source="actividad" target="aire" id="104" weight="1.0" />
+      <edge source="actividad" target="ambiental" id="105" weight="1.0" />
+      <edge source="actividad" target="amealco bonfil caso" id="106" weight="1.0" />
+      <edge source="actividad" target="amo municipio querétaro" id="107" weight="1.0" />
+      <edge source="actividad" target="caso" id="108" weight="1.0" />
+      <edge source="actividad" target="causa" id="109" weight="2.0" />
+      <edge source="actividad" target="causar" id="110" weight="1.0" />
+      <edge source="actividad" target="cifra" id="111" weight="1.0" />
+      <edge source="actividad" target="combate" id="112" weight="1.0" />
+      <edge source="actividad" target="comisión" id="113" weight="2.0" />
+      <edge source="actividad" target="comisión nacional" id="114" weight="1.0" />
+      <edge source="actividad" target="conafor" id="115" weight="1.0" />
+      <edge source="actividad" target="guerrero" id="116" weight="1.0" />
+      <edge source="actividad" target="hectárea" id="117" weight="2.0" />
+      <edge source="actividad" target="menor micra" id="118" weight="1.0" />
+      <edge source="actividad" target="municipio" id="119" weight="1.0" />
+      <edge source="actividad" target="partícula menor" id="120" weight="1.0" />
+      <edge source="actividad" target="partícula menor micra" id="121" weight="1.0" />
+      <edge source="actividad" target="persona" id="122" weight="1.0" />
+      <edge source="actividad" target="querétaro" id="123" weight="1.0" />
+      <edge source="actividad" target="registrado" id="124" weight="1.0" />
+      <edge source="actividad" target="registrado periodo" id="125" weight="1.0" />
+      <edge source="actividad" target="siniestro" id="126" weight="1.0" />
+      <edge source="actividad" target="tejupilco" id="127" weight="1.0" />
+      <edge source="actividad" target="valle" id="128" weight="1.0" />
+      <edge source="actividad actividad caza" target="actividad agrícola general" id="129" weight="1.0" />
+      <edge source="actividad actividad caza" target="actividad caza actividad" id="130" weight="1.0" />
+      <edge source="actividad actividad caza" target="actividad pecuaria acumulado" id="131" weight="1.0" />
+      <edge source="actividad actividad caza" target="afectado" id="132" weight="1.0" />
+      <edge source="actividad actividad caza" target="afectado amealco bonfil" id="133" weight="1.0" />
+      <edge source="actividad actividad caza" target="afectado condición especialista" id="134" weight="1.0" />
+      <edge source="actividad actividad caza" target="agrícola general quema" id="135" weight="1.0" />
+      <edge source="actividad actividad caza" target="amealco bonfil caso" id="136" weight="1.0" />
+      <edge source="actividad actividad caza" target="amo municipio querétaro" id="137" weight="1.0" />
+      <edge source="actividad actividad caza" target="caso" id="138" weight="1.0" />
+      <edge source="actividad actividad caza" target="causa" id="139" weight="1.0" />
+      <edge source="actividad actividad caza" target="comisión" id="140" weight="1.0" />
+      <edge source="actividad actividad caza" target="conafor" id="141" weight="1.0" />
+      <edge source="actividad actividad caza" target="hectárea" id="142" weight="1.0" />
+      <edge source="actividad actividad caza" target="municipio" id="143" weight="1.0" />
+      <edge source="actividad actividad caza" target="persona" id="144" weight="1.0" />
+      <edge source="actividad actividad caza" target="querétaro" id="145" weight="1.0" />
+      <edge source="actividad actividad caza" target="siniestro" id="146" weight="1.0" />
+      <edge source="actividad agrícola general" target="actividad caza actividad" id="147" weight="1.0" />
+      <edge source="actividad agrícola general" target="actividad pecuaria acumulado" id="148" weight="1.0" />
+      <edge source="actividad agrícola general" target="afectado" id="149" weight="1.0" />
+      <edge source="actividad agrícola general" target="afectado amealco bonfil" id="150" weight="1.0" />
+      <edge source="actividad agrícola general" target="afectado condición especialista" id="151" weight="1.0" />
+      <edge source="actividad agrícola general" target="agrícola general quema" id="152" weight="1.0" />
+      <edge source="actividad agrícola general" target="amealco bonfil caso" id="153" weight="1.0" />
+      <edge source="actividad agrícola general" target="amo municipio querétaro" id="154" weight="1.0" />
+      <edge source="actividad agrícola general" target="caso" id="155" weight="1.0" />
+      <edge source="actividad agrícola general" target="causa" id="156" weight="1.0" />
+      <edge source="actividad agrícola general" target="comisión" id="157" weight="1.0" />
+      <edge source="actividad agrícola general" target="conafor" id="158" weight="1.0" />
+      <edge source="actividad agrícola general" target="hectárea" id="159" weight="1.0" />
+      <edge source="actividad agrícola general" target="municipio" id="160" weight="1.0" />
+      <edge source="actividad agrícola general" target="persona" id="161" weight="1.0" />
+      <edge source="actividad agrícola general" target="querétaro" id="162" weight="1.0" />
+      <edge source="actividad agrícola general" target="siniestro" id="163" weight="1.0" />
+      <edge source="actividad caza actividad" target="actividad pecuaria acumulado" id="164" weight="1.0" />
+      <edge source="actividad caza actividad" target="afectado" id="165" weight="1.0" />
+      <edge source="actividad caza actividad" target="afectado amealco bonfil" id="166" weight="1.0" />
+      <edge source="actividad caza actividad" target="afectado condición especialista" id="167" weight="1.0" />
+      <edge source="actividad caza actividad" target="agrícola general quema" id="168" weight="1.0" />
+      <edge source="actividad caza actividad" target="amealco bonfil caso" id="169" weight="1.0" />
+      <edge source="actividad caza actividad" target="amo municipio querétaro" id="170" weight="1.0" />
+      <edge source="actividad caza actividad" target="caso" id="171" weight="1.0" />
+      <edge source="actividad caza actividad" target="causa" id="172" weight="1.0" />
+      <edge source="actividad caza actividad" target="comisión" id="173" weight="1.0" />
+      <edge source="actividad caza actividad" target="conafor" id="174" weight="1.0" />
+      <edge source="actividad caza actividad" target="hectárea" id="175" weight="1.0" />
+      <edge source="actividad caza actividad" target="municipio" id="176" weight="1.0" />
+      <edge source="actividad caza actividad" target="persona" id="177" weight="1.0" />
+      <edge source="actividad caza actividad" target="querétaro" id="178" weight="1.0" />
+      <edge source="actividad caza actividad" target="siniestro" id="179" weight="1.0" />
+      <edge source="actividad pecuaria acumulado" target="afectado" id="180" weight="1.0" />
+      <edge source="actividad pecuaria acumulado" target="afectado amealco bonfil" id="181" weight="1.0" />
+      <edge source="actividad pecuaria acumulado" target="afectado condición especialista" id="182" weight="1.0" />
+      <edge source="actividad pecuaria acumulado" target="agrícola general quema" id="183" weight="1.0" />
+      <edge source="actividad pecuaria acumulado" target="amealco bonfil caso" id="184" weight="1.0" />
+      <edge source="actividad pecuaria acumulado" target="amo municipio querétaro" id="185" weight="1.0" />
+      <edge source="actividad pecuaria acumulado" target="caso" id="186" weight="1.0" />
+      <edge source="actividad pecuaria acumulado" target="causa" id="187" weight="1.0" />
+      <edge source="actividad pecuaria acumulado" target="comisión" id="188" weight="1.0" />
+      <edge source="actividad pecuaria acumulado" target="conafor" id="189" weight="1.0" />
+      <edge source="actividad pecuaria acumulado" target="hectárea" id="190" weight="1.0" />
+      <edge source="actividad pecuaria acumulado" target="municipio" id="191" weight="1.0" />
+      <edge source="actividad pecuaria acumulado" target="persona" id="192" weight="1.0" />
+      <edge source="actividad pecuaria acumulado" target="querétaro" id="193" weight="1.0" />
+      <edge source="actividad pecuaria acumulado" target="siniestro" id="194" weight="1.0" />
+      <edge source="actividad prevención apertura" target="afectación terreno proporcionado" id="195" weight="1.0" />
+      <edge source="actividad prevención apertura" target="afectado" id="196" weight="1.0" />
+      <edge source="actividad prevención apertura" target="apoyo" id="197" weight="1.0" />
+      <edge source="actividad prevención apertura" target="brecha" id="198" weight="1.0" />
+      <edge source="actividad prevención apertura" target="brigada" id="199" weight="1.0" />
+      <edge source="actividad prevención apertura" target="colocar" id="200" weight="1.0" />
+      <edge source="actividad prevención apertura" target="durango" id="201" weight="1.0" />
+      <edge source="actividad prevención apertura" target="entidad" id="202" weight="1.0" />
+      <edge source="actividad prevención apertura" target="hectárea" id="203" weight="1.0" />
+      <edge source="actividad prevención apertura" target="lugar" id="204" weight="1.0" />
+      <edge source="actividad prevención apertura" target="noveno" id="205" weight="1.0" />
+      <edge source="actividad prevención apertura" target="noveno lugar" id="206" weight="1.0" />
+      <edge source="actividad prevención apertura" target="prevención" id="207" weight="1.0" />
+      <edge source="actividad prevención apertura" target="registrar" id="208" weight="1.0" />
+      <edge source="actividad prevención apertura" target="superficie" id="209" weight="1.0" />
+      <edge source="actividad prevención apertura" target="superficie afectado" id="210" weight="1.0" />
+      <edge source="actividad prevención apertura" target="temporada" id="211" weight="1.0" />
+      <edge source="activo dañan ambiente" target="actual favorecer incremento" id="212" weight="1.0" />
+      <edge source="activo dañan ambiente" target="ambiente guerrero especialista" id="213" weight="1.0" />
+      <edge source="activo dañan ambiente" target="autoridad población mejío" id="214" weight="1.0" />
+      <edge source="activo dañan ambiente" target="biólogo climático intensificar" id="215" weight="1.0" />
+      <edge source="activo dañan ambiente" target="brigadista implementar público" id="216" weight="1.0" />
+      <edge source="activo dañan ambiente" target="capacitación brigadista implementar" id="217" weight="1.0" />
+      <edge source="activo dañan ambiente" target="climático" id="218" weight="1.0" />
+      <edge source="activo dañan ambiente" target="climático actual favorecer" id="219" weight="1.0" />
+      <edge source="activo dañan ambiente" target="climático intensificar periodo" id="220" weight="1.0" />
+      <edge source="activo dañan ambiente" target="condición ideal surgimiento" id="221" weight="1.0" />
+      <edge source="activo dañan ambiente" target="constante autoridad población" id="222" weight="1.0" />
+      <edge source="activo dañan ambiente" target="contar presupuesto adecuado" id="223" weight="1.0" />
+      <edge source="activo dañan ambiente" target="correctamente fortalecer capacitación" id="224" weight="1.0" />
+      <edge source="activo dañan ambiente" target="creciente desafío constante" id="225" weight="1.0" />
+      <edge source="activo dañan ambiente" target="dañan ambiente guerrero" id="226" weight="1.0" />
+      <edge source="activo dañan ambiente" target="desafío constante autoridad" id="227" weight="1.0" />
+      <edge source="activo dañan ambiente" target="guerrero" id="228" weight="1.0" />
+      <edge source="activo dañan ambiente" target="incremento" id="229" weight="1.0" />
+      <edge source="acto" target="acto entrega" id="230" weight="1.0" />
+      <edge source="acto" target="bombero" id="231" weight="1.0" />
+      <edge source="acto" target="bombero ejército" id="232" weight="1.0" />
+      <edge source="acto" target="bombero ejército nacional" id="233" weight="1.0" />
+      <edge source="acto" target="cabo" id="234" weight="1.0" />
+      <edge source="acto" target="cabo campaña" id="235" weight="1.0" />
+      <edge source="acto" target="cabo campaña público" id="236" weight="1.0" />
+      <edge source="acto" target="campaña" id="237" weight="1.0" />
+      <edge source="acto" target="campaña público" id="238" weight="1.0" />
+      <edge source="acto" target="caramés" id="239" weight="1.0" />
+      <edge source="acto" target="comunicado" id="240" weight="1.0" />
+      <edge source="acto" target="dirección nacional" id="241" weight="1.0" />
+      <edge source="acto" target="dirección nacional bombero" id="242" weight="1.0" />
+      <edge source="acto" target="donación" id="243" weight="1.0" />
+      <edge source="acto" target="dólares" id="244" weight="1.0" />
+      <edge source="acto" target="ejército nacional" id="245" weight="1.0" />
+      <edge source="acto" target="nacional" id="246" weight="1.0" />
+      <edge source="acto" target="nacional bombero" id="247" weight="1.0" />
+      <edge source="acto" target="nacional bombero ejército" id="248" weight="1.0" />
+      <edge source="acto entrega" target="bombero" id="249" weight="1.0" />
+      <edge source="acto entrega" target="bombero ejército" id="250" weight="1.0" />
+      <edge source="acto entrega" target="bombero ejército nacional" id="251" weight="1.0" />
+      <edge source="acto entrega" target="cabo" id="252" weight="1.0" />
+      <edge source="acto entrega" target="cabo campaña" id="253" weight="1.0" />
+      <edge source="acto entrega" target="cabo campaña público" id="254" weight="1.0" />
+      <edge source="acto entrega" target="campaña" id="255" weight="1.0" />
+      <edge source="acto entrega" target="campaña público" id="256" weight="1.0" />
+      <edge source="acto entrega" target="caramés" id="257" weight="1.0" />
+      <edge source="acto entrega" target="comunicado" id="258" weight="1.0" />
+      <edge source="acto entrega" target="dirección nacional" id="259" weight="1.0" />
+      <edge source="acto entrega" target="dirección nacional bombero" id="260" weight="1.0" />
+      <edge source="acto entrega" target="donación" id="261" weight="1.0" />
+      <edge source="acto entrega" target="dólares" id="262" weight="1.0" />
+      <edge source="acto entrega" target="ejército nacional" id="263" weight="1.0" />
+      <edge source="acto entrega" target="nacional" id="264" weight="1.0" />
+      <edge source="acto entrega" target="nacional bombero" id="265" weight="1.0" />
+      <edge source="acto entrega" target="nacional bombero ejército" id="266" weight="1.0" />
+      <edge source="actual favorecer incremento" target="ambiente guerrero especialista" id="267" weight="1.0" />
+      <edge source="actual favorecer incremento" target="autoridad población mejío" id="268" weight="1.0" />
+      <edge source="actual favorecer incremento" target="biólogo climático intensificar" id="269" weight="1.0" />
+      <edge source="actual favorecer incremento" target="brigadista implementar público" id="270" weight="1.0" />
+      <edge source="actual favorecer incremento" target="capacitación brigadista implementar" id="271" weight="1.0" />
+      <edge source="actual favorecer incremento" target="climático" id="272" weight="1.0" />
+      <edge source="actual favorecer incremento" target="climático actual favorecer" id="273" weight="1.0" />
+      <edge source="actual favorecer incremento" target="climático intensificar periodo" id="274" weight="1.0" />
+      <edge source="actual favorecer incremento" target="condición ideal surgimiento" id="275" weight="1.0" />
+      <edge source="actual favorecer incremento" target="constante autoridad población" id="276" weight="1.0" />
+      <edge source="actual favorecer incremento" target="contar presupuesto adecuado" id="277" weight="1.0" />
+      <edge source="actual favorecer incremento" target="correctamente fortalecer capacitación" id="278" weight="1.0" />
+      <edge source="actual favorecer incremento" target="creciente desafío constante" id="279" weight="1.0" />
+      <edge source="actual favorecer incremento" target="dañan ambiente guerrero" id="280" weight="1.0" />
+      <edge source="actual favorecer incremento" target="desafío constante autoridad" id="281" weight="1.0" />
+      <edge source="actual favorecer incremento" target="guerrero" id="282" weight="1.0" />
+      <edge source="actual favorecer incremento" target="incremento" id="283" weight="1.0" />
+      <edge source="acumulado" target="afectar" id="284" weight="1.0" />
+      <edge source="acumulado" target="aire" id="285" weight="1.0" />
+      <edge source="acumulado" target="ambiental" id="286" weight="1.0" />
+      <edge source="acumulado" target="causa" id="287" weight="1.0" />
+      <edge source="acumulado" target="causar" id="288" weight="1.0" />
+      <edge source="acumulado" target="cifra" id="289" weight="1.0" />
+      <edge source="acumulado" target="combate" id="290" weight="1.0" />
+      <edge source="acumulado" target="comisión" id="291" weight="1.0" />
+      <edge source="acumulado" target="comisión nacional" id="292" weight="1.0" />
+      <edge source="acumulado" target="guerrero" id="293" weight="1.0" />
+      <edge source="acumulado" target="hectárea" id="294" weight="1.0" />
+      <edge source="acumulado" target="menor micra" id="295" weight="1.0" />
+      <edge source="acumulado" target="partícula menor" id="296" weight="1.0" />
+      <edge source="acumulado" target="partícula menor micra" id="297" weight="1.0" />
+      <edge source="acumulado" target="registrado" id="298" weight="1.0" />
+      <edge source="acumulado" target="registrado periodo" id="299" weight="1.0" />
+      <edge source="acumulado" target="tejupilco" id="300" weight="1.0" />
+      <edge source="acumulado" target="valle" id="301" weight="1.0" />
+      <edge source="adelantar presentar recién" target="agudizar problemática riesgo" id="302" weight="1.0" />
+      <edge source="adelantar presentar recién" target="allende durango capital" id="303" weight="1.0" />
+      <edge source="adelantar presentar recién" target="aunado fuerte viento" id="304" weight="1.0" />
+      <edge source="adelantar presentar recién" target="autoridad federal estatal" id="305" weight="1.0" />
+      <edge source="adelantar presentar recién" target="ayudar mitigar entidad" id="306" weight="1.0" />
+      <edge source="adelantar presentar recién" target="baja temperatura grado" id="307" weight="1.0" />
+      <edge source="adelantar presentar recién" target="durango" id="308" weight="1.0" />
+      <edge source="adelantar presentar recién" target="entidad" id="309" weight="1.0" />
+      <edge source="adelantar presentar recién" target="estatal" id="310" weight="1.0" />
+      <edge source="adelantar presentar recién" target="frente" id="311" weight="1.0" />
+      <edge source="adelantar presentar recién" target="frente frío" id="312" weight="1.0" />
+      <edge source="adelantar presentar recién" target="frío" id="313" weight="1.0" />
+      <edge source="adelantar presentar recién" target="generar" id="314" weight="1.0" />
+      <edge source="adelantar presentar recién" target="lluvia" id="315" weight="1.0" />
+      <edge source="adelantar presentar recién" target="presentar" id="316" weight="1.0" />
+      <edge source="adelantar presentar recién" target="registrar" id="317" weight="1.0" />
+      <edge source="adelantar presentar recién" target="situación" id="318" weight="1.0" />
+      <edge source="adelantar presentar recién" target="viento" id="319" weight="1.0" />
+      <edge source="afectación terreno proporcionado" target="afectado" id="320" weight="1.0" />
+      <edge source="afectación terreno proporcionado" target="apoyo" id="321" weight="1.0" />
+      <edge source="afectación terreno proporcionado" target="brecha" id="322" weight="1.0" />
+      <edge source="afectación terreno proporcionado" target="brigada" id="323" weight="1.0" />
+      <edge source="afectación terreno proporcionado" target="colocar" id="324" weight="1.0" />
+      <edge source="afectación terreno proporcionado" target="durango" id="325" weight="1.0" />
+      <edge source="afectación terreno proporcionado" target="entidad" id="326" weight="1.0" />
+      <edge source="afectación terreno proporcionado" target="hectárea" id="327" weight="1.0" />
+      <edge source="afectación terreno proporcionado" target="lugar" id="328" weight="1.0" />
+      <edge source="afectación terreno proporcionado" target="noveno" id="329" weight="1.0" />
+      <edge source="afectación terreno proporcionado" target="noveno lugar" id="330" weight="1.0" />
+      <edge source="afectación terreno proporcionado" target="prevención" id="331" weight="1.0" />
+      <edge source="afectación terreno proporcionado" target="registrar" id="332" weight="1.0" />
+      <edge source="afectación terreno proporcionado" target="superficie" id="333" weight="1.0" />
+      <edge source="afectación terreno proporcionado" target="superficie afectado" id="334" weight="1.0" />
+      <edge source="afectación terreno proporcionado" target="temporada" id="335" weight="1.0" />
+      <edge source="afectado" target="afectado amealco bonfil" id="336" weight="1.0" />
+      <edge source="afectado" target="afectado condición especialista" id="337" weight="1.0" />
+      <edge source="afectado" target="agrícola general quema" id="338" weight="1.0" />
+      <edge source="afectado" target="amealco bonfil caso" id="339" weight="1.0" />
+      <edge source="afectado" target="amo municipio querétaro" id="340" weight="1.0" />
+      <edge source="afectado" target="apoyo" id="341" weight="1.0" />
+      <edge source="afectado" target="brecha" id="342" weight="1.0" />
+      <edge source="afectado" target="brigada" id="343" weight="1.0" />
+      <edge source="afectado" target="caso" id="344" weight="1.0" />
+      <edge source="afectado" target="causa" id="345" weight="1.0" />
+      <edge source="afectado" target="colocar" id="346" weight="1.0" />
+      <edge source="afectado" target="comisión" id="347" weight="1.0" />
+      <edge source="afectado" target="conafor" id="348" weight="1.0" />
+      <edge source="afectado" target="durango" id="349" weight="1.0" />
+      <edge source="afectado" target="entidad" id="350" weight="1.0" />
+      <edge source="afectado" target="hectárea" id="351" weight="2.0" />
+      <edge source="afectado" target="lugar" id="352" weight="1.0" />
+      <edge source="afectado" target="municipio" id="353" weight="1.0" />
+      <edge source="afectado" target="noveno" id="354" weight="1.0" />
+      <edge source="afectado" target="noveno lugar" id="355" weight="1.0" />
+      <edge source="afectado" target="persona" id="356" weight="1.0" />
+      <edge source="afectado" target="prevención" id="357" weight="1.0" />
+      <edge source="afectado" target="querétaro" id="358" weight="1.0" />
+      <edge source="afectado" target="registrar" id="359" weight="1.0" />
+      <edge source="afectado" target="siniestro" id="360" weight="1.0" />
+      <edge source="afectado" target="superficie" id="361" weight="1.0" />
+      <edge source="afectado" target="superficie afectado" id="362" weight="1.0" />
+      <edge source="afectado" target="temporada" id="363" weight="1.0" />
+      <edge source="afectado amealco bonfil" target="afectado condición especialista" id="364" weight="1.0" />
+      <edge source="afectado amealco bonfil" target="agrícola general quema" id="365" weight="1.0" />
+      <edge source="afectado amealco bonfil" target="amealco bonfil caso" id="366" weight="1.0" />
+      <edge source="afectado amealco bonfil" target="amo municipio querétaro" id="367" weight="1.0" />
+      <edge source="afectado amealco bonfil" target="caso" id="368" weight="1.0" />
+      <edge source="afectado amealco bonfil" target="causa" id="369" weight="1.0" />
+      <edge source="afectado amealco bonfil" target="comisión" id="370" weight="1.0" />
+      <edge source="afectado amealco bonfil" target="conafor" id="371" weight="1.0" />
+      <edge source="afectado amealco bonfil" target="hectárea" id="372" weight="1.0" />
+      <edge source="afectado amealco bonfil" target="municipio" id="373" weight="1.0" />
+      <edge source="afectado amealco bonfil" target="persona" id="374" weight="1.0" />
+      <edge source="afectado amealco bonfil" target="querétaro" id="375" weight="1.0" />
+      <edge source="afectado amealco bonfil" target="siniestro" id="376" weight="1.0" />
+      <edge source="afectado condición especialista" target="agrícola general quema" id="377" weight="1.0" />
+      <edge source="afectado condición especialista" target="amealco bonfil caso" id="378" weight="1.0" />
+      <edge source="afectado condición especialista" target="amo municipio querétaro" id="379" weight="1.0" />
+      <edge source="afectado condición especialista" target="caso" id="380" weight="1.0" />
+      <edge source="afectado condición especialista" target="causa" id="381" weight="1.0" />
+      <edge source="afectado condición especialista" target="comisión" id="382" weight="1.0" />
+      <edge source="afectado condición especialista" target="conafor" id="383" weight="1.0" />
+      <edge source="afectado condición especialista" target="hectárea" id="384" weight="1.0" />
+      <edge source="afectado condición especialista" target="municipio" id="385" weight="1.0" />
+      <edge source="afectado condición especialista" target="persona" id="386" weight="1.0" />
+      <edge source="afectado condición especialista" target="querétaro" id="387" weight="1.0" />
+      <edge source="afectado condición especialista" target="siniestro" id="388" weight="1.0" />
+      <edge source="afectar" target="afectar hectárea" id="389" weight="1.0" />
+      <edge source="afectar" target="aire" id="390" weight="1.0" />
+      <edge source="afectar" target="ambiental" id="391" weight="1.0" />
+      <edge source="afectar" target="baja" id="392" weight="1.0" />
+      <edge source="afectar" target="baja california" id="393" weight="1.0" />
+      <edge source="afectar" target="baja california sur" id="394" weight="1.0" />
+      <edge source="afectar" target="cabo" id="395" weight="1.0" />
+      <edge source="afectar" target="california" id="396" weight="1.0" />
+      <edge source="afectar" target="california sur" id="397" weight="1.0" />
+      <edge source="afectar" target="causa" id="398" weight="1.0" />
+      <edge source="afectar" target="causar" id="399" weight="1.0" />
+      <edge source="afectar" target="cifra" id="400" weight="1.0" />
+      <edge source="afectar" target="combate" id="401" weight="1.0" />
+      <edge source="afectar" target="comisión" id="402" weight="1.0" />
+      <edge source="afectar" target="comisión nacional" id="403" weight="1.0" />
+      <edge source="afectar" target="falta" id="404" weight="1.0" />
+      <edge source="afectar" target="guerrero" id="405" weight="1.0" />
+      <edge source="afectar" target="hectárea" id="406" weight="2.0" />
+      <edge source="afectar" target="humano" id="407" weight="1.0" />
+      <edge source="afectar" target="menor micra" id="408" weight="1.0" />
+      <edge source="afectar" target="palmar" id="409" weight="1.0" />
+      <edge source="afectar" target="partícula menor" id="410" weight="1.0" />
+      <edge source="afectar" target="partícula menor micra" id="411" weight="1.0" />
+      <edge source="afectar" target="paz" id="412" weight="1.0" />
+      <edge source="afectar" target="registrado" id="413" weight="1.0" />
+      <edge source="afectar" target="registrado periodo" id="414" weight="1.0" />
+      <edge source="afectar" target="registrar" id="415" weight="1.0" />
+      <edge source="afectar" target="riesgo" id="416" weight="1.0" />
+      <edge source="afectar" target="salgado" id="417" weight="1.0" />
+      <edge source="afectar" target="san josé cabo" id="418" weight="1.0" />
+      <edge source="afectar" target="sur" id="419" weight="1.0" />
+      <edge source="afectar" target="tejupilco" id="420" weight="1.0" />
+      <edge source="afectar" target="terreno" id="421" weight="1.0" />
+      <edge source="afectar" target="valle" id="422" weight="1.0" />
+      <edge source="afectar hectárea" target="baja" id="423" weight="1.0" />
+      <edge source="afectar hectárea" target="baja california" id="424" weight="1.0" />
+      <edge source="afectar hectárea" target="baja california sur" id="425" weight="1.0" />
+      <edge source="afectar hectárea" target="cabo" id="426" weight="1.0" />
+      <edge source="afectar hectárea" target="california" id="427" weight="1.0" />
+      <edge source="afectar hectárea" target="california sur" id="428" weight="1.0" />
+      <edge source="afectar hectárea" target="falta" id="429" weight="1.0" />
+      <edge source="afectar hectárea" target="hectárea" id="430" weight="1.0" />
+      <edge source="afectar hectárea" target="humano" id="431" weight="1.0" />
+      <edge source="afectar hectárea" target="palmar" id="432" weight="1.0" />
+      <edge source="afectar hectárea" target="paz" id="433" weight="1.0" />
+      <edge source="afectar hectárea" target="registrar" id="434" weight="1.0" />
+      <edge source="afectar hectárea" target="riesgo" id="435" weight="1.0" />
+      <edge source="afectar hectárea" target="salgado" id="436" weight="1.0" />
+      <edge source="afectar hectárea" target="san josé cabo" id="437" weight="1.0" />
+      <edge source="afectar hectárea" target="sur" id="438" weight="1.0" />
+      <edge source="afectar hectárea" target="terreno" id="439" weight="1.0" />
+      <edge source="agrícola general quema" target="amealco bonfil caso" id="440" weight="1.0" />
+      <edge source="agrícola general quema" target="amo municipio querétaro" id="441" weight="1.0" />
+      <edge source="agrícola general quema" target="caso" id="442" weight="1.0" />
+      <edge source="agrícola general quema" target="causa" id="443" weight="1.0" />
+      <edge source="agrícola general quema" target="comisión" id="444" weight="1.0" />
+      <edge source="agrícola general quema" target="conafor" id="445" weight="1.0" />
+      <edge source="agrícola general quema" target="hectárea" id="446" weight="1.0" />
+      <edge source="agrícola general quema" target="municipio" id="447" weight="1.0" />
+      <edge source="agrícola general quema" target="persona" id="448" weight="1.0" />
+      <edge source="agrícola general quema" target="querétaro" id="449" weight="1.0" />
+      <edge source="agrícola general quema" target="siniestro" id="450" weight="1.0" />
+      <edge source="agudizar problemática riesgo" target="allende durango capital" id="451" weight="1.0" />
+      <edge source="agudizar problemática riesgo" target="aunado fuerte viento" id="452" weight="1.0" />
+      <edge source="agudizar problemática riesgo" target="autoridad federal estatal" id="453" weight="1.0" />
+      <edge source="agudizar problemática riesgo" target="ayudar mitigar entidad" id="454" weight="1.0" />
+      <edge source="agudizar problemática riesgo" target="baja temperatura grado" id="455" weight="1.0" />
+      <edge source="agudizar problemática riesgo" target="durango" id="456" weight="1.0" />
+      <edge source="agudizar problemática riesgo" target="entidad" id="457" weight="1.0" />
+      <edge source="agudizar problemática riesgo" target="estatal" id="458" weight="1.0" />
+      <edge source="agudizar problemática riesgo" target="frente" id="459" weight="1.0" />
+      <edge source="agudizar problemática riesgo" target="frente frío" id="460" weight="1.0" />
+      <edge source="agudizar problemática riesgo" target="frío" id="461" weight="1.0" />
+      <edge source="agudizar problemática riesgo" target="generar" id="462" weight="1.0" />
+      <edge source="agudizar problemática riesgo" target="lluvia" id="463" weight="1.0" />
+      <edge source="agudizar problemática riesgo" target="presentar" id="464" weight="1.0" />
+      <edge source="agudizar problemática riesgo" target="registrar" id="465" weight="1.0" />
+      <edge source="agudizar problemática riesgo" target="situación" id="466" weight="1.0" />
+      <edge source="agudizar problemática riesgo" target="viento" id="467" weight="1.0" />
+      <edge source="aire" target="ambiental" id="468" weight="1.0" />
+      <edge source="aire" target="causa" id="469" weight="1.0" />
+      <edge source="aire" target="causar" id="470" weight="1.0" />
+      <edge source="aire" target="cifra" id="471" weight="1.0" />
+      <edge source="aire" target="combate" id="472" weight="1.0" />
+      <edge source="aire" target="comisión" id="473" weight="1.0" />
+      <edge source="aire" target="comisión nacional" id="474" weight="1.0" />
+      <edge source="aire" target="guerrero" id="475" weight="1.0" />
+      <edge source="aire" target="hectárea" id="476" weight="1.0" />
+      <edge source="aire" target="menor micra" id="477" weight="1.0" />
+      <edge source="aire" target="partícula menor" id="478" weight="1.0" />
+      <edge source="aire" target="partícula menor micra" id="479" weight="1.0" />
+      <edge source="aire" target="registrado" id="480" weight="1.0" />
+      <edge source="aire" target="registrado periodo" id="481" weight="1.0" />
+      <edge source="aire" target="tejupilco" id="482" weight="1.0" />
+      <edge source="aire" target="valle" id="483" weight="1.0" />
+      <edge source="allende durango capital" target="aunado fuerte viento" id="484" weight="1.0" />
+      <edge source="allende durango capital" target="autoridad federal estatal" id="485" weight="1.0" />
+      <edge source="allende durango capital" target="ayudar mitigar entidad" id="486" weight="1.0" />
+      <edge source="allende durango capital" target="baja temperatura grado" id="487" weight="1.0" />
+      <edge source="allende durango capital" target="durango" id="488" weight="1.0" />
+      <edge source="allende durango capital" target="entidad" id="489" weight="1.0" />
+      <edge source="allende durango capital" target="estatal" id="490" weight="1.0" />
+      <edge source="allende durango capital" target="frente" id="491" weight="1.0" />
+      <edge source="allende durango capital" target="frente frío" id="492" weight="1.0" />
+      <edge source="allende durango capital" target="frío" id="493" weight="1.0" />
+      <edge source="allende durango capital" target="generar" id="494" weight="1.0" />
+      <edge source="allende durango capital" target="lluvia" id="495" weight="1.0" />
+      <edge source="allende durango capital" target="presentar" id="496" weight="1.0" />
+      <edge source="allende durango capital" target="registrar" id="497" weight="1.0" />
+      <edge source="allende durango capital" target="situación" id="498" weight="1.0" />
+      <edge source="allende durango capital" target="viento" id="499" weight="1.0" />
+      <edge source="ambiental" target="causa" id="500" weight="1.0" />
+      <edge source="ambiental" target="causar" id="501" weight="1.0" />
+      <edge source="ambiental" target="cifra" id="502" weight="1.0" />
+      <edge source="ambiental" target="combate" id="503" weight="1.0" />
+      <edge source="ambiental" target="comisión" id="504" weight="1.0" />
+      <edge source="ambiental" target="comisión nacional" id="505" weight="1.0" />
+      <edge source="ambiental" target="guerrero" id="506" weight="1.0" />
+      <edge source="ambiental" target="hectárea" id="507" weight="1.0" />
+      <edge source="ambiental" target="menor micra" id="508" weight="1.0" />
+      <edge source="ambiental" target="partícula menor" id="509" weight="1.0" />
+      <edge source="ambiental" target="partícula menor micra" id="510" weight="1.0" />
+      <edge source="ambiental" target="registrado" id="511" weight="1.0" />
+      <edge source="ambiental" target="registrado periodo" id="512" weight="1.0" />
+      <edge source="ambiental" target="tejupilco" id="513" weight="1.0" />
+      <edge source="ambiental" target="valle" id="514" weight="1.0" />
+      <edge source="ambiente guerrero especialista" target="autoridad población mejío" id="515" weight="1.0" />
+      <edge source="ambiente guerrero especialista" target="biólogo climático intensificar" id="516" weight="1.0" />
+      <edge source="ambiente guerrero especialista" target="brigadista implementar público" id="517" weight="1.0" />
+      <edge source="ambiente guerrero especialista" target="capacitación brigadista implementar" id="518" weight="1.0" />
+      <edge source="ambiente guerrero especialista" target="climático" id="519" weight="1.0" />
+      <edge source="ambiente guerrero especialista" target="climático actual favorecer" id="520" weight="1.0" />
+      <edge source="ambiente guerrero especialista" target="climático intensificar periodo" id="521" weight="1.0" />
+      <edge source="ambiente guerrero especialista" target="condición ideal surgimiento" id="522" weight="1.0" />
+      <edge source="ambiente guerrero especialista" target="constante autoridad población" id="523" weight="1.0" />
+      <edge source="ambiente guerrero especialista" target="contar presupuesto adecuado" id="524" weight="1.0" />
+      <edge source="ambiente guerrero especialista" target="correctamente fortalecer capacitación" id="525" weight="1.0" />
+      <edge source="ambiente guerrero especialista" target="creciente desafío constante" id="526" weight="1.0" />
+      <edge source="ambiente guerrero especialista" target="dañan ambiente guerrero" id="527" weight="1.0" />
+      <edge source="ambiente guerrero especialista" target="desafío constante autoridad" id="528" weight="1.0" />
+      <edge source="ambiente guerrero especialista" target="guerrero" id="529" weight="1.0" />
+      <edge source="ambiente guerrero especialista" target="incremento" id="530" weight="1.0" />
+      <edge source="amealco bonfil caso" target="amo municipio querétaro" id="531" weight="1.0" />
+      <edge source="amealco bonfil caso" target="caso" id="532" weight="1.0" />
+      <edge source="amealco bonfil caso" target="causa" id="533" weight="1.0" />
+      <edge source="amealco bonfil caso" target="comisión" id="534" weight="1.0" />
+      <edge source="amealco bonfil caso" target="conafor" id="535" weight="1.0" />
+      <edge source="amealco bonfil caso" target="hectárea" id="536" weight="1.0" />
+      <edge source="amealco bonfil caso" target="municipio" id="537" weight="1.0" />
+      <edge source="amealco bonfil caso" target="persona" id="538" weight="1.0" />
+      <edge source="amealco bonfil caso" target="querétaro" id="539" weight="1.0" />
+      <edge source="amealco bonfil caso" target="siniestro" id="540" weight="1.0" />
+      <edge source="amo municipio querétaro" target="caso" id="541" weight="1.0" />
+      <edge source="amo municipio querétaro" target="causa" id="542" weight="1.0" />
+      <edge source="amo municipio querétaro" target="comisión" id="543" weight="1.0" />
+      <edge source="amo municipio querétaro" target="conafor" id="544" weight="1.0" />
+      <edge source="amo municipio querétaro" target="hectárea" id="545" weight="1.0" />
+      <edge source="amo municipio querétaro" target="municipio" id="546" weight="1.0" />
+      <edge source="amo municipio querétaro" target="persona" id="547" weight="1.0" />
+      <edge source="amo municipio querétaro" target="querétaro" id="548" weight="1.0" />
+      <edge source="amo municipio querétaro" target="siniestro" id="549" weight="1.0" />
+      <edge source="apoyo" target="brecha" id="550" weight="1.0" />
+      <edge source="apoyo" target="brigada" id="551" weight="1.0" />
+      <edge source="apoyo" target="colocar" id="552" weight="1.0" />
+      <edge source="apoyo" target="durango" id="553" weight="1.0" />
+      <edge source="apoyo" target="entidad" id="554" weight="1.0" />
+      <edge source="apoyo" target="hectárea" id="555" weight="1.0" />
+      <edge source="apoyo" target="lugar" id="556" weight="1.0" />
+      <edge source="apoyo" target="noveno" id="557" weight="1.0" />
+      <edge source="apoyo" target="noveno lugar" id="558" weight="1.0" />
+      <edge source="apoyo" target="prevención" id="559" weight="1.0" />
+      <edge source="apoyo" target="registrar" id="560" weight="1.0" />
+      <edge source="apoyo" target="superficie" id="561" weight="1.0" />
+      <edge source="apoyo" target="superficie afectado" id="562" weight="1.0" />
+      <edge source="apoyo" target="temporada" id="563" weight="1.0" />
+      <edge source="aunado fuerte viento" target="autoridad federal estatal" id="564" weight="1.0" />
+      <edge source="aunado fuerte viento" target="ayudar mitigar entidad" id="565" weight="1.0" />
+      <edge source="aunado fuerte viento" target="baja temperatura grado" id="566" weight="1.0" />
+      <edge source="aunado fuerte viento" target="durango" id="567" weight="1.0" />
+      <edge source="aunado fuerte viento" target="entidad" id="568" weight="1.0" />
+      <edge source="aunado fuerte viento" target="estatal" id="569" weight="1.0" />
+      <edge source="aunado fuerte viento" target="frente" id="570" weight="1.0" />
+      <edge source="aunado fuerte viento" target="frente frío" id="571" weight="1.0" />
+      <edge source="aunado fuerte viento" target="frío" id="572" weight="1.0" />
+      <edge source="aunado fuerte viento" target="generar" id="573" weight="1.0" />
+      <edge source="aunado fuerte viento" target="lluvia" id="574" weight="1.0" />
+      <edge source="aunado fuerte viento" target="presentar" id="575" weight="1.0" />
+      <edge source="aunado fuerte viento" target="registrar" id="576" weight="1.0" />
+      <edge source="aunado fuerte viento" target="situación" id="577" weight="1.0" />
+      <edge source="aunado fuerte viento" target="viento" id="578" weight="1.0" />
+      <edge source="autoridad federal estatal" target="ayudar mitigar entidad" id="579" weight="1.0" />
+      <edge source="autoridad federal estatal" target="baja temperatura grado" id="580" weight="1.0" />
+      <edge source="autoridad federal estatal" target="durango" id="581" weight="1.0" />
+      <edge source="autoridad federal estatal" target="entidad" id="582" weight="1.0" />
+      <edge source="autoridad federal estatal" target="estatal" id="583" weight="1.0" />
+      <edge source="autoridad federal estatal" target="frente" id="584" weight="1.0" />
+      <edge source="autoridad federal estatal" target="frente frío" id="585" weight="1.0" />
+      <edge source="autoridad federal estatal" target="frío" id="586" weight="1.0" />
+      <edge source="autoridad federal estatal" target="generar" id="587" weight="1.0" />
+      <edge source="autoridad federal estatal" target="lluvia" id="588" weight="1.0" />
+      <edge source="autoridad federal estatal" target="presentar" id="589" weight="1.0" />
+      <edge source="autoridad federal estatal" target="registrar" id="590" weight="1.0" />
+      <edge source="autoridad federal estatal" target="situación" id="591" weight="1.0" />
+      <edge source="autoridad federal estatal" target="viento" id="592" weight="1.0" />
+      <edge source="autoridad población mejío" target="biólogo climático intensificar" id="593" weight="1.0" />
+      <edge source="autoridad población mejío" target="brigadista implementar público" id="594" weight="1.0" />
+      <edge source="autoridad población mejío" target="capacitación brigadista implementar" id="595" weight="1.0" />
+      <edge source="autoridad población mejío" target="climático" id="596" weight="1.0" />
+      <edge source="autoridad población mejío" target="climático actual favorecer" id="597" weight="1.0" />
+      <edge source="autoridad población mejío" target="climático intensificar periodo" id="598" weight="1.0" />
+      <edge source="autoridad población mejío" target="condición ideal surgimiento" id="599" weight="1.0" />
+      <edge source="autoridad población mejío" target="constante autoridad población" id="600" weight="1.0" />
+      <edge source="autoridad población mejío" target="contar presupuesto adecuado" id="601" weight="1.0" />
+      <edge source="autoridad población mejío" target="correctamente fortalecer capacitación" id="602" weight="1.0" />
+      <edge source="autoridad población mejío" target="creciente desafío constante" id="603" weight="1.0" />
+      <edge source="autoridad población mejío" target="dañan ambiente guerrero" id="604" weight="1.0" />
+      <edge source="autoridad población mejío" target="desafío constante autoridad" id="605" weight="1.0" />
+      <edge source="autoridad población mejío" target="guerrero" id="606" weight="1.0" />
+      <edge source="autoridad población mejío" target="incremento" id="607" weight="1.0" />
+      <edge source="ayudar mitigar entidad" target="baja temperatura grado" id="608" weight="1.0" />
+      <edge source="ayudar mitigar entidad" target="durango" id="609" weight="1.0" />
+      <edge source="ayudar mitigar entidad" target="entidad" id="610" weight="1.0" />
+      <edge source="ayudar mitigar entidad" target="estatal" id="611" weight="1.0" />
+      <edge source="ayudar mitigar entidad" target="frente" id="612" weight="1.0" />
+      <edge source="ayudar mitigar entidad" target="frente frío" id="613" weight="1.0" />
+      <edge source="ayudar mitigar entidad" target="frío" id="614" weight="1.0" />
+      <edge source="ayudar mitigar entidad" target="generar" id="615" weight="1.0" />
+      <edge source="ayudar mitigar entidad" target="lluvia" id="616" weight="1.0" />
+      <edge source="ayudar mitigar entidad" target="presentar" id="617" weight="1.0" />
+      <edge source="ayudar mitigar entidad" target="registrar" id="618" weight="1.0" />
+      <edge source="ayudar mitigar entidad" target="situación" id="619" weight="1.0" />
+      <edge source="ayudar mitigar entidad" target="viento" id="620" weight="1.0" />
+      <edge source="baja" target="baja california" id="621" weight="1.0" />
+      <edge source="baja" target="baja california sur" id="622" weight="1.0" />
+      <edge source="baja" target="cabo" id="623" weight="1.0" />
+      <edge source="baja" target="california" id="624" weight="1.0" />
+      <edge source="baja" target="california sur" id="625" weight="1.0" />
+      <edge source="baja" target="falta" id="626" weight="1.0" />
+      <edge source="baja" target="hectárea" id="627" weight="1.0" />
+      <edge source="baja" target="humano" id="628" weight="1.0" />
+      <edge source="baja" target="palmar" id="629" weight="1.0" />
+      <edge source="baja" target="paz" id="630" weight="1.0" />
+      <edge source="baja" target="registrar" id="631" weight="1.0" />
+      <edge source="baja" target="riesgo" id="632" weight="1.0" />
+      <edge source="baja" target="salgado" id="633" weight="1.0" />
+      <edge source="baja" target="san josé cabo" id="634" weight="1.0" />
+      <edge source="baja" target="sur" id="635" weight="1.0" />
+      <edge source="baja" target="terreno" id="636" weight="1.0" />
+      <edge source="baja california" target="baja california sur" id="637" weight="1.0" />
+      <edge source="baja california" target="cabo" id="638" weight="1.0" />
+      <edge source="baja california" target="california" id="639" weight="1.0" />
+      <edge source="baja california" target="california sur" id="640" weight="1.0" />
+      <edge source="baja california" target="falta" id="641" weight="1.0" />
+      <edge source="baja california" target="hectárea" id="642" weight="1.0" />
+      <edge source="baja california" target="humano" id="643" weight="1.0" />
+      <edge source="baja california" target="palmar" id="644" weight="1.0" />
+      <edge source="baja california" target="paz" id="645" weight="1.0" />
+      <edge source="baja california" target="registrar" id="646" weight="1.0" />
+      <edge source="baja california" target="riesgo" id="647" weight="1.0" />
+      <edge source="baja california" target="salgado" id="648" weight="1.0" />
+      <edge source="baja california" target="san josé cabo" id="649" weight="1.0" />
+      <edge source="baja california" target="sur" id="650" weight="1.0" />
+      <edge source="baja california" target="terreno" id="651" weight="1.0" />
+      <edge source="baja california sur" target="cabo" id="652" weight="1.0" />
+      <edge source="baja california sur" target="california" id="653" weight="1.0" />
+      <edge source="baja california sur" target="california sur" id="654" weight="1.0" />
+      <edge source="baja california sur" target="falta" id="655" weight="1.0" />
+      <edge source="baja california sur" target="hectárea" id="656" weight="1.0" />
+      <edge source="baja california sur" target="humano" id="657" weight="1.0" />
+      <edge source="baja california sur" target="palmar" id="658" weight="1.0" />
+      <edge source="baja california sur" target="paz" id="659" weight="1.0" />
+      <edge source="baja california sur" target="registrar" id="660" weight="1.0" />
+      <edge source="baja california sur" target="riesgo" id="661" weight="1.0" />
+      <edge source="baja california sur" target="salgado" id="662" weight="1.0" />
+      <edge source="baja california sur" target="san josé cabo" id="663" weight="1.0" />
+      <edge source="baja california sur" target="sur" id="664" weight="1.0" />
+      <edge source="baja california sur" target="terreno" id="665" weight="1.0" />
+      <edge source="baja temperatura grado" target="durango" id="666" weight="1.0" />
+      <edge source="baja temperatura grado" target="entidad" id="667" weight="1.0" />
+      <edge source="baja temperatura grado" target="estatal" id="668" weight="1.0" />
+      <edge source="baja temperatura grado" target="frente" id="669" weight="1.0" />
+      <edge source="baja temperatura grado" target="frente frío" id="670" weight="1.0" />
+      <edge source="baja temperatura grado" target="frío" id="671" weight="1.0" />
+      <edge source="baja temperatura grado" target="generar" id="672" weight="1.0" />
+      <edge source="baja temperatura grado" target="lluvia" id="673" weight="1.0" />
+      <edge source="baja temperatura grado" target="presentar" id="674" weight="1.0" />
+      <edge source="baja temperatura grado" target="registrar" id="675" weight="1.0" />
+      <edge source="baja temperatura grado" target="situación" id="676" weight="1.0" />
+      <edge source="baja temperatura grado" target="viento" id="677" weight="1.0" />
+      <edge source="biólogo climático intensificar" target="brigadista implementar público" id="678" weight="1.0" />
+      <edge source="biólogo climático intensificar" target="capacitación brigadista implementar" id="679" weight="1.0" />
+      <edge source="biólogo climático intensificar" target="climático" id="680" weight="1.0" />
+      <edge source="biólogo climático intensificar" target="climático actual favorecer" id="681" weight="1.0" />
+      <edge source="biólogo climático intensificar" target="climático intensificar periodo" id="682" weight="1.0" />
+      <edge source="biólogo climático intensificar" target="condición ideal surgimiento" id="683" weight="1.0" />
+      <edge source="biólogo climático intensificar" target="constante autoridad población" id="684" weight="1.0" />
+      <edge source="biólogo climático intensificar" target="contar presupuesto adecuado" id="685" weight="1.0" />
+      <edge source="biólogo climático intensificar" target="correctamente fortalecer capacitación" id="686" weight="1.0" />
+      <edge source="biólogo climático intensificar" target="creciente desafío constante" id="687" weight="1.0" />
+      <edge source="biólogo climático intensificar" target="dañan ambiente guerrero" id="688" weight="1.0" />
+      <edge source="biólogo climático intensificar" target="desafío constante autoridad" id="689" weight="1.0" />
+      <edge source="biólogo climático intensificar" target="guerrero" id="690" weight="1.0" />
+      <edge source="biólogo climático intensificar" target="incremento" id="691" weight="1.0" />
+      <edge source="bombero" target="bombero ejército" id="692" weight="1.0" />
+      <edge source="bombero" target="bombero ejército nacional" id="693" weight="1.0" />
+      <edge source="bombero" target="cabo" id="694" weight="1.0" />
+      <edge source="bombero" target="cabo campaña" id="695" weight="1.0" />
+      <edge source="bombero" target="cabo campaña público" id="696" weight="1.0" />
+      <edge source="bombero" target="campaña" id="697" weight="1.0" />
+      <edge source="bombero" target="campaña público" id="698" weight="1.0" />
+      <edge source="bombero" target="caramés" id="699" weight="1.0" />
+      <edge source="bombero" target="comunicado" id="700" weight="1.0" />
+      <edge source="bombero" target="dirección nacional" id="701" weight="1.0" />
+      <edge source="bombero" target="dirección nacional bombero" id="702" weight="1.0" />
+      <edge source="bombero" target="donación" id="703" weight="1.0" />
+      <edge source="bombero" target="dólares" id="704" weight="1.0" />
+      <edge source="bombero" target="ejército nacional" id="705" weight="1.0" />
+      <edge source="bombero" target="nacional" id="706" weight="1.0" />
+      <edge source="bombero" target="nacional bombero" id="707" weight="1.0" />
+      <edge source="bombero" target="nacional bombero ejército" id="708" weight="1.0" />
+      <edge source="bombero ejército" target="bombero ejército nacional" id="709" weight="1.0" />
+      <edge source="bombero ejército" target="cabo" id="710" weight="1.0" />
+      <edge source="bombero ejército" target="cabo campaña" id="711" weight="1.0" />
+      <edge source="bombero ejército" target="cabo campaña público" id="712" weight="1.0" />
+      <edge source="bombero ejército" target="campaña" id="713" weight="1.0" />
+      <edge source="bombero ejército" target="campaña público" id="714" weight="1.0" />
+      <edge source="bombero ejército" target="caramés" id="715" weight="1.0" />
+      <edge source="bombero ejército" target="comunicado" id="716" weight="1.0" />
+      <edge source="bombero ejército" target="dirección nacional" id="717" weight="1.0" />
+      <edge source="bombero ejército" target="dirección nacional bombero" id="718" weight="1.0" />
+      <edge source="bombero ejército" target="donación" id="719" weight="1.0" />
+      <edge source="bombero ejército" target="dólares" id="720" weight="1.0" />
+      <edge source="bombero ejército" target="ejército nacional" id="721" weight="1.0" />
+      <edge source="bombero ejército" target="nacional" id="722" weight="1.0" />
+      <edge source="bombero ejército" target="nacional bombero" id="723" weight="1.0" />
+      <edge source="bombero ejército" target="nacional bombero ejército" id="724" weight="1.0" />
+      <edge source="bombero ejército nacional" target="cabo" id="725" weight="1.0" />
+      <edge source="bombero ejército nacional" target="cabo campaña" id="726" weight="1.0" />
+      <edge source="bombero ejército nacional" target="cabo campaña público" id="727" weight="1.0" />
+      <edge source="bombero ejército nacional" target="campaña" id="728" weight="1.0" />
+      <edge source="bombero ejército nacional" target="campaña público" id="729" weight="1.0" />
+      <edge source="bombero ejército nacional" target="caramés" id="730" weight="1.0" />
+      <edge source="bombero ejército nacional" target="comunicado" id="731" weight="1.0" />
+      <edge source="bombero ejército nacional" target="dirección nacional" id="732" weight="1.0" />
+      <edge source="bombero ejército nacional" target="dirección nacional bombero" id="733" weight="1.0" />
+      <edge source="bombero ejército nacional" target="donación" id="734" weight="1.0" />
+      <edge source="bombero ejército nacional" target="dólares" id="735" weight="1.0" />
+      <edge source="bombero ejército nacional" target="ejército nacional" id="736" weight="1.0" />
+      <edge source="bombero ejército nacional" target="nacional" id="737" weight="1.0" />
+      <edge source="bombero ejército nacional" target="nacional bombero" id="738" weight="1.0" />
+      <edge source="bombero ejército nacional" target="nacional bombero ejército" id="739" weight="1.0" />
+      <edge source="brecha" target="brigada" id="740" weight="1.0" />
+      <edge source="brecha" target="colocar" id="741" weight="1.0" />
+      <edge source="brecha" target="durango" id="742" weight="1.0" />
+      <edge source="brecha" target="entidad" id="743" weight="1.0" />
+      <edge source="brecha" target="hectárea" id="744" weight="1.0" />
+      <edge source="brecha" target="lugar" id="745" weight="1.0" />
+      <edge source="brecha" target="noveno" id="746" weight="1.0" />
+      <edge source="brecha" target="noveno lugar" id="747" weight="1.0" />
+      <edge source="brecha" target="prevención" id="748" weight="1.0" />
+      <edge source="brecha" target="registrar" id="749" weight="1.0" />
+      <edge source="brecha" target="superficie" id="750" weight="1.0" />
+      <edge source="brecha" target="superficie afectado" id="751" weight="1.0" />
+      <edge source="brecha" target="temporada" id="752" weight="1.0" />
+      <edge source="brigada" target="colocar" id="753" weight="1.0" />
+      <edge source="brigada" target="durango" id="754" weight="1.0" />
+      <edge source="brigada" target="entidad" id="755" weight="1.0" />
+      <edge source="brigada" target="hectárea" id="756" weight="1.0" />
+      <edge source="brigada" target="lugar" id="757" weight="1.0" />
+      <edge source="brigada" target="noveno" id="758" weight="1.0" />
+      <edge source="brigada" target="noveno lugar" id="759" weight="1.0" />
+      <edge source="brigada" target="prevención" id="760" weight="1.0" />
+      <edge source="brigada" target="registrar" id="761" weight="1.0" />
+      <edge source="brigada" target="superficie" id="762" weight="1.0" />
+      <edge source="brigada" target="superficie afectado" id="763" weight="1.0" />
+      <edge source="brigada" target="temporada" id="764" weight="1.0" />
+      <edge source="brigadista implementar público" target="capacitación brigadista implementar" id="765" weight="1.0" />
+      <edge source="brigadista implementar público" target="climático" id="766" weight="1.0" />
+      <edge source="brigadista implementar público" target="climático actual favorecer" id="767" weight="1.0" />
+      <edge source="brigadista implementar público" target="climático intensificar periodo" id="768" weight="1.0" />
+      <edge source="brigadista implementar público" target="condición ideal surgimiento" id="769" weight="1.0" />
+      <edge source="brigadista implementar público" target="constante autoridad población" id="770" weight="1.0" />
+      <edge source="brigadista implementar público" target="contar presupuesto adecuado" id="771" weight="1.0" />
+      <edge source="brigadista implementar público" target="correctamente fortalecer capacitación" id="772" weight="1.0" />
+      <edge source="brigadista implementar público" target="creciente desafío constante" id="773" weight="1.0" />
+      <edge source="brigadista implementar público" target="dañan ambiente guerrero" id="774" weight="1.0" />
+      <edge source="brigadista implementar público" target="desafío constante autoridad" id="775" weight="1.0" />
+      <edge source="brigadista implementar público" target="guerrero" id="776" weight="1.0" />
+      <edge source="brigadista implementar público" target="incremento" id="777" weight="1.0" />
+      <edge source="cabo" target="cabo campaña" id="778" weight="1.0" />
+      <edge source="cabo" target="cabo campaña público" id="779" weight="1.0" />
+      <edge source="cabo" target="california" id="780" weight="1.0" />
+      <edge source="cabo" target="california sur" id="781" weight="1.0" />
+      <edge source="cabo" target="campaña" id="782" weight="1.0" />
+      <edge source="cabo" target="campaña público" id="783" weight="1.0" />
+      <edge source="cabo" target="caramés" id="784" weight="1.0" />
+      <edge source="cabo" target="comunicado" id="785" weight="1.0" />
+      <edge source="cabo" target="dirección nacional" id="786" weight="1.0" />
+      <edge source="cabo" target="dirección nacional bombero" id="787" weight="1.0" />
+      <edge source="cabo" target="donación" id="788" weight="1.0" />
+      <edge source="cabo" target="dólares" id="789" weight="1.0" />
+      <edge source="cabo" target="ejército nacional" id="790" weight="1.0" />
+      <edge source="cabo" target="falta" id="791" weight="1.0" />
+      <edge source="cabo" target="hectárea" id="792" weight="1.0" />
+      <edge source="cabo" target="humano" id="793" weight="1.0" />
+      <edge source="cabo" target="nacional" id="794" weight="1.0" />
+      <edge source="cabo" target="nacional bombero" id="795" weight="1.0" />
+      <edge source="cabo" target="nacional bombero ejército" id="796" weight="1.0" />
+      <edge source="cabo" target="palmar" id="797" weight="1.0" />
+      <edge source="cabo" target="paz" id="798" weight="1.0" />
+      <edge source="cabo" target="registrar" id="799" weight="1.0" />
+      <edge source="cabo" target="riesgo" id="800" weight="1.0" />
+      <edge source="cabo" target="salgado" id="801" weight="1.0" />
+      <edge source="cabo" target="san josé cabo" id="802" weight="1.0" />
+      <edge source="cabo" target="sur" id="803" weight="1.0" />
+      <edge source="cabo" target="terreno" id="804" weight="1.0" />
+      <edge source="cabo campaña" target="cabo campaña público" id="805" weight="1.0" />
+      <edge source="cabo campaña" target="campaña" id="806" weight="1.0" />
+      <edge source="cabo campaña" target="campaña público" id="807" weight="1.0" />
+      <edge source="cabo campaña" target="caramés" id="808" weight="1.0" />
+      <edge source="cabo campaña" target="comunicado" id="809" weight="1.0" />
+      <edge source="cabo campaña" target="dirección nacional" id="810" weight="1.0" />
+      <edge source="cabo campaña" target="dirección nacional bombero" id="811" weight="1.0" />
+      <edge source="cabo campaña" target="donación" id="812" weight="1.0" />
+      <edge source="cabo campaña" target="dólares" id="813" weight="1.0" />
+      <edge source="cabo campaña" target="ejército nacional" id="814" weight="1.0" />
+      <edge source="cabo campaña" target="nacional" id="815" weight="1.0" />
+      <edge source="cabo campaña" target="nacional bombero" id="816" weight="1.0" />
+      <edge source="cabo campaña" target="nacional bombero ejército" id="817" weight="1.0" />
+      <edge source="cabo campaña público" target="campaña" id="818" weight="1.0" />
+      <edge source="cabo campaña público" target="campaña público" id="819" weight="1.0" />
+      <edge source="cabo campaña público" target="caramés" id="820" weight="1.0" />
+      <edge source="cabo campaña público" target="comunicado" id="821" weight="1.0" />
+      <edge source="cabo campaña público" target="dirección nacional" id="822" weight="1.0" />
+      <edge source="cabo campaña público" target="dirección nacional bombero" id="823" weight="1.0" />
+      <edge source="cabo campaña público" target="donación" id="824" weight="1.0" />
+      <edge source="cabo campaña público" target="dólares" id="825" weight="1.0" />
+      <edge source="cabo campaña público" target="ejército nacional" id="826" weight="1.0" />
+      <edge source="cabo campaña público" target="nacional" id="827" weight="1.0" />
+      <edge source="cabo campaña público" target="nacional bombero" id="828" weight="1.0" />
+      <edge source="cabo campaña público" target="nacional bombero ejército" id="829" weight="1.0" />
+      <edge source="california" target="california sur" id="830" weight="1.0" />
+      <edge source="california" target="falta" id="831" weight="1.0" />
+      <edge source="california" target="hectárea" id="832" weight="1.0" />
+      <edge source="california" target="humano" id="833" weight="1.0" />
+      <edge source="california" target="palmar" id="834" weight="1.0" />
+      <edge source="california" target="paz" id="835" weight="1.0" />
+      <edge source="california" target="registrar" id="836" weight="1.0" />
+      <edge source="california" target="riesgo" id="837" weight="1.0" />
+      <edge source="california" target="salgado" id="838" weight="1.0" />
+      <edge source="california" target="san josé cabo" id="839" weight="1.0" />
+      <edge source="california" target="sur" id="840" weight="1.0" />
+      <edge source="california" target="terreno" id="841" weight="1.0" />
+      <edge source="california sur" target="falta" id="842" weight="1.0" />
+      <edge source="california sur" target="hectárea" id="843" weight="1.0" />
+      <edge source="california sur" target="humano" id="844" weight="1.0" />
+      <edge source="california sur" target="palmar" id="845" weight="1.0" />
+      <edge source="california sur" target="paz" id="846" weight="1.0" />
+      <edge source="california sur" target="registrar" id="847" weight="1.0" />
+      <edge source="california sur" target="riesgo" id="848" weight="1.0" />
+      <edge source="california sur" target="salgado" id="849" weight="1.0" />
+      <edge source="california sur" target="san josé cabo" id="850" weight="1.0" />
+      <edge source="california sur" target="sur" id="851" weight="1.0" />
+      <edge source="california sur" target="terreno" id="852" weight="1.0" />
+      <edge source="campaña" target="campaña público" id="853" weight="1.0" />
+      <edge source="campaña" target="caramés" id="854" weight="1.0" />
+      <edge source="campaña" target="comunicado" id="855" weight="1.0" />
+      <edge source="campaña" target="dirección nacional" id="856" weight="1.0" />
+      <edge source="campaña" target="dirección nacional bombero" id="857" weight="1.0" />
+      <edge source="campaña" target="donación" id="858" weight="1.0" />
+      <edge source="campaña" target="dólares" id="859" weight="1.0" />
+      <edge source="campaña" target="ejército nacional" id="860" weight="1.0" />
+      <edge source="campaña" target="nacional" id="861" weight="1.0" />
+      <edge source="campaña" target="nacional bombero" id="862" weight="1.0" />
+      <edge source="campaña" target="nacional bombero ejército" id="863" weight="1.0" />
+      <edge source="campaña público" target="caramés" id="864" weight="1.0" />
+      <edge source="campaña público" target="comunicado" id="865" weight="1.0" />
+      <edge source="campaña público" target="dirección nacional" id="866" weight="1.0" />
+      <edge source="campaña público" target="dirección nacional bombero" id="867" weight="1.0" />
+      <edge source="campaña público" target="donación" id="868" weight="1.0" />
+      <edge source="campaña público" target="dólares" id="869" weight="1.0" />
+      <edge source="campaña público" target="ejército nacional" id="870" weight="1.0" />
+      <edge source="campaña público" target="nacional" id="871" weight="1.0" />
+      <edge source="campaña público" target="nacional bombero" id="872" weight="1.0" />
+      <edge source="campaña público" target="nacional bombero ejército" id="873" weight="1.0" />
+      <edge source="capacitación brigadista implementar" target="climático" id="874" weight="1.0" />
+      <edge source="capacitación brigadista implementar" target="climático actual favorecer" id="875" weight="1.0" />
+      <edge source="capacitación brigadista implementar" target="climático intensificar periodo" id="876" weight="1.0" />
+      <edge source="capacitación brigadista implementar" target="condición ideal surgimiento" id="877" weight="1.0" />
+      <edge source="capacitación brigadista implementar" target="constante autoridad población" id="878" weight="1.0" />
+      <edge source="capacitación brigadista implementar" target="contar presupuesto adecuado" id="879" weight="1.0" />
+      <edge source="capacitación brigadista implementar" target="correctamente fortalecer capacitación" id="880" weight="1.0" />
+      <edge source="capacitación brigadista implementar" target="creciente desafío constante" id="881" weight="1.0" />
+      <edge source="capacitación brigadista implementar" target="dañan ambiente guerrero" id="882" weight="1.0" />
+      <edge source="capacitación brigadista implementar" target="desafío constante autoridad" id="883" weight="1.0" />
+      <edge source="capacitación brigadista implementar" target="guerrero" id="884" weight="1.0" />
+      <edge source="capacitación brigadista implementar" target="incremento" id="885" weight="1.0" />
+      <edge source="caramés" target="comunicado" id="886" weight="1.0" />
+      <edge source="caramés" target="dirección nacional" id="887" weight="1.0" />
+      <edge source="caramés" target="dirección nacional bombero" id="888" weight="1.0" />
+      <edge source="caramés" target="donación" id="889" weight="1.0" />
+      <edge source="caramés" target="dólares" id="890" weight="1.0" />
+      <edge source="caramés" target="ejército nacional" id="891" weight="1.0" />
+      <edge source="caramés" target="nacional" id="892" weight="1.0" />
+      <edge source="caramés" target="nacional bombero" id="893" weight="1.0" />
+      <edge source="caramés" target="nacional bombero ejército" id="894" weight="1.0" />
+      <edge source="caso" target="causa" id="895" weight="1.0" />
+      <edge source="caso" target="comisión" id="896" weight="1.0" />
+      <edge source="caso" target="conafor" id="897" weight="1.0" />
+      <edge source="caso" target="hectárea" id="898" weight="1.0" />
+      <edge source="caso" target="municipio" id="899" weight="1.0" />
+      <edge source="caso" target="persona" id="900" weight="1.0" />
+      <edge source="caso" target="querétaro" id="901" weight="1.0" />
+      <edge source="caso" target="siniestro" id="902" weight="1.0" />
+      <edge source="causa" target="causar" id="903" weight="1.0" />
+      <edge source="causa" target="cifra" id="904" weight="1.0" />
+      <edge source="causa" target="combate" id="905" weight="1.0" />
+      <edge source="causa" target="comisión" id="906" weight="2.0" />
+      <edge source="causa" target="comisión nacional" id="907" weight="1.0" />
+      <edge source="causa" target="conafor" id="908" weight="1.0" />
+      <edge source="causa" target="guerrero" id="909" weight="1.0" />
+      <edge source="causa" target="hectárea" id="910" weight="2.0" />
+      <edge source="causa" target="menor micra" id="911" weight="1.0" />
+      <edge source="causa" target="municipio" id="912" weight="1.0" />
+      <edge source="causa" target="partícula menor" id="913" weight="1.0" />
+      <edge source="causa" target="partícula menor micra" id="914" weight="1.0" />
+      <edge source="causa" target="persona" id="915" weight="1.0" />
+      <edge source="causa" target="querétaro" id="916" weight="1.0" />
+      <edge source="causa" target="registrado" id="917" weight="1.0" />
+      <edge source="causa" target="registrado periodo" id="918" weight="1.0" />
+      <edge source="causa" target="siniestro" id="919" weight="1.0" />
+      <edge source="causa" target="tejupilco" id="920" weight="1.0" />
+      <edge source="causa" target="valle" id="921" weight="1.0" />
+      <edge source="causar" target="cifra" id="922" weight="1.0" />
+      <edge source="causar" target="combate" id="923" weight="1.0" />
+      <edge source="causar" target="comisión" id="924" weight="1.0" />
+      <edge source="causar" target="comisión nacional" id="925" weight="1.0" />
+      <edge source="causar" target="guerrero" id="926" weight="1.0" />
+      <edge source="causar" target="hectárea" id="927" weight="1.0" />
+      <edge source="causar" target="menor micra" id="928" weight="1.0" />
+      <edge source="causar" target="partícula menor" id="929" weight="1.0" />
+      <edge source="causar" target="partícula menor micra" id="930" weight="1.0" />
+      <edge source="causar" target="registrado" id="931" weight="1.0" />
+      <edge source="causar" target="registrado periodo" id="932" weight="1.0" />
+      <edge source="causar" target="tejupilco" id="933" weight="1.0" />
+      <edge source="causar" target="valle" id="934" weight="1.0" />
+      <edge source="cifra" target="combate" id="935" weight="1.0" />
+      <edge source="cifra" target="comisión" id="936" weight="1.0" />
+      <edge source="cifra" target="comisión nacional" id="937" weight="1.0" />
+      <edge source="cifra" target="guerrero" id="938" weight="1.0" />
+      <edge source="cifra" target="hectárea" id="939" weight="1.0" />
+      <edge source="cifra" target="menor micra" id="940" weight="1.0" />
+      <edge source="cifra" target="partícula menor" id="941" weight="1.0" />
+      <edge source="cifra" target="partícula menor micra" id="942" weight="1.0" />
+      <edge source="cifra" target="registrado" id="943" weight="1.0" />
+      <edge source="cifra" target="registrado periodo" id="944" weight="1.0" />
+      <edge source="cifra" target="tejupilco" id="945" weight="1.0" />
+      <edge source="cifra" target="valle" id="946" weight="1.0" />
+      <edge source="climático" target="climático actual favorecer" id="947" weight="1.0" />
+      <edge source="climático" target="climático intensificar periodo" id="948" weight="1.0" />
+      <edge source="climático" target="condición ideal surgimiento" id="949" weight="1.0" />
+      <edge source="climático" target="constante autoridad población" id="950" weight="1.0" />
+      <edge source="climático" target="contar presupuesto adecuado" id="951" weight="1.0" />
+      <edge source="climático" target="correctamente fortalecer capacitación" id="952" weight="1.0" />
+      <edge source="climático" target="creciente desafío constante" id="953" weight="1.0" />
+      <edge source="climático" target="dañan ambiente guerrero" id="954" weight="1.0" />
+      <edge source="climático" target="desafío constante autoridad" id="955" weight="1.0" />
+      <edge source="climático" target="guerrero" id="956" weight="1.0" />
+      <edge source="climático" target="incremento" id="957" weight="1.0" />
+      <edge source="climático actual favorecer" target="climático intensificar periodo" id="958" weight="1.0" />
+      <edge source="climático actual favorecer" target="condición ideal surgimiento" id="959" weight="1.0" />
+      <edge source="climático actual favorecer" target="constante autoridad población" id="960" weight="1.0" />
+      <edge source="climático actual favorecer" target="contar presupuesto adecuado" id="961" weight="1.0" />
+      <edge source="climático actual favorecer" target="correctamente fortalecer capacitación" id="962" weight="1.0" />
+      <edge source="climático actual favorecer" target="creciente desafío constante" id="963" weight="1.0" />
+      <edge source="climático actual favorecer" target="dañan ambiente guerrero" id="964" weight="1.0" />
+      <edge source="climático actual favorecer" target="desafío constante autoridad" id="965" weight="1.0" />
+      <edge source="climático actual favorecer" target="guerrero" id="966" weight="1.0" />
+      <edge source="climático actual favorecer" target="incremento" id="967" weight="1.0" />
+      <edge source="climático intensificar periodo" target="condición ideal surgimiento" id="968" weight="1.0" />
+      <edge source="climático intensificar periodo" target="constante autoridad población" id="969" weight="1.0" />
+      <edge source="climático intensificar periodo" target="contar presupuesto adecuado" id="970" weight="1.0" />
+      <edge source="climático intensificar periodo" target="correctamente fortalecer capacitación" id="971" weight="1.0" />
+      <edge source="climático intensificar periodo" target="creciente desafío constante" id="972" weight="1.0" />
+      <edge source="climático intensificar periodo" target="dañan ambiente guerrero" id="973" weight="1.0" />
+      <edge source="climático intensificar periodo" target="desafío constante autoridad" id="974" weight="1.0" />
+      <edge source="climático intensificar periodo" target="guerrero" id="975" weight="1.0" />
+      <edge source="climático intensificar periodo" target="incremento" id="976" weight="1.0" />
+      <edge source="colocar" target="durango" id="977" weight="1.0" />
+      <edge source="colocar" target="entidad" id="978" weight="1.0" />
+      <edge source="colocar" target="hectárea" id="979" weight="1.0" />
+      <edge source="colocar" target="lugar" id="980" weight="1.0" />
+      <edge source="colocar" target="noveno" id="981" weight="1.0" />
+      <edge source="colocar" target="noveno lugar" id="982" weight="1.0" />
+      <edge source="colocar" target="prevención" id="983" weight="1.0" />
+      <edge source="colocar" target="registrar" id="984" weight="1.0" />
+      <edge source="colocar" target="superficie" id="985" weight="1.0" />
+      <edge source="colocar" target="superficie afectado" id="986" weight="1.0" />
+      <edge source="colocar" target="temporada" id="987" weight="1.0" />
+      <edge source="combate" target="comisión" id="988" weight="1.0" />
+      <edge source="combate" target="comisión nacional" id="989" weight="1.0" />
+      <edge source="combate" target="guerrero" id="990" weight="1.0" />
+      <edge source="combate" target="hectárea" id="991" weight="1.0" />
+      <edge source="combate" target="menor micra" id="992" weight="1.0" />
+      <edge source="combate" target="partícula menor" id="993" weight="1.0" />
+      <edge source="combate" target="partícula menor micra" id="994" weight="1.0" />
+      <edge source="combate" target="registrado" id="995" weight="1.0" />
+      <edge source="combate" target="registrado periodo" id="996" weight="1.0" />
+      <edge source="combate" target="tejupilco" id="997" weight="1.0" />
+      <edge source="combate" target="valle" id="998" weight="1.0" />
+      <edge source="comisión" target="comisión nacional" id="999" weight="1.0" />
+      <edge source="comisión" target="conafor" id="1000" weight="1.0" />
+      <edge source="comisión" target="guerrero" id="1001" weight="1.0" />
+      <edge source="comisión" target="hectárea" id="1002" weight="2.0" />
+      <edge source="comisión" target="menor micra" id="1003" weight="1.0" />
+      <edge source="comisión" target="municipio" id="1004" weight="1.0" />
+      <edge source="comisión" target="partícula menor" id="1005" weight="1.0" />
+      <edge source="comisión" target="partícula menor micra" id="1006" weight="1.0" />
+      <edge source="comisión" target="persona" id="1007" weight="1.0" />
+      <edge source="comisión" target="querétaro" id="1008" weight="1.0" />
+      <edge source="comisión" target="registrado" id="1009" weight="1.0" />
+      <edge source="comisión" target="registrado periodo" id="1010" weight="1.0" />
+      <edge source="comisión" target="siniestro" id="1011" weight="1.0" />
+      <edge source="comisión" target="tejupilco" id="1012" weight="1.0" />
+      <edge source="comisión" target="valle" id="1013" weight="1.0" />
+      <edge source="comisión nacional" target="guerrero" id="1014" weight="1.0" />
+      <edge source="comisión nacional" target="hectárea" id="1015" weight="1.0" />
+      <edge source="comisión nacional" target="menor micra" id="1016" weight="1.0" />
+      <edge source="comisión nacional" target="partícula menor" id="1017" weight="1.0" />
+      <edge source="comisión nacional" target="partícula menor micra" id="1018" weight="1.0" />
+      <edge source="comisión nacional" target="registrado" id="1019" weight="1.0" />
+      <edge source="comisión nacional" target="registrado periodo" id="1020" weight="1.0" />
+      <edge source="comisión nacional" target="tejupilco" id="1021" weight="1.0" />
+      <edge source="comisión nacional" target="valle" id="1022" weight="1.0" />
+      <edge source="comunicado" target="dirección nacional" id="1023" weight="1.0" />
+      <edge source="comunicado" target="dirección nacional bombero" id="1024" weight="1.0" />
+      <edge source="comunicado" target="donación" id="1025" weight="1.0" />
+      <edge source="comunicado" target="dólares" id="1026" weight="1.0" />
+      <edge source="comunicado" target="ejército nacional" id="1027" weight="1.0" />
+      <edge source="comunicado" target="nacional" id="1028" weight="1.0" />
+      <edge source="comunicado" target="nacional bombero" id="1029" weight="1.0" />
+      <edge source="comunicado" target="nacional bombero ejército" id="1030" weight="1.0" />
+      <edge source="conafor" target="hectárea" id="1031" weight="1.0" />
+      <edge source="conafor" target="municipio" id="1032" weight="1.0" />
+      <edge source="conafor" target="persona" id="1033" weight="1.0" />
+      <edge source="conafor" target="querétaro" id="1034" weight="1.0" />
+      <edge source="conafor" target="siniestro" id="1035" weight="1.0" />
+      <edge source="condición ideal surgimiento" target="constante autoridad población" id="1036" weight="1.0" />
+      <edge source="condición ideal surgimiento" target="contar presupuesto adecuado" id="1037" weight="1.0" />
+      <edge source="condición ideal surgimiento" target="correctamente fortalecer capacitación" id="1038" weight="1.0" />
+      <edge source="condición ideal surgimiento" target="creciente desafío constante" id="1039" weight="1.0" />
+      <edge source="condición ideal surgimiento" target="dañan ambiente guerrero" id="1040" weight="1.0" />
+      <edge source="condición ideal surgimiento" target="desafío constante autoridad" id="1041" weight="1.0" />
+      <edge source="condición ideal surgimiento" target="guerrero" id="1042" weight="1.0" />
+      <edge source="condición ideal surgimiento" target="incremento" id="1043" weight="1.0" />
+      <edge source="constante autoridad población" target="contar presupuesto adecuado" id="1044" weight="1.0" />
+      <edge source="constante autoridad población" target="correctamente fortalecer capacitación" id="1045" weight="1.0" />
+      <edge source="constante autoridad población" target="creciente desafío constante" id="1046" weight="1.0" />
+      <edge source="constante autoridad población" target="dañan ambiente guerrero" id="1047" weight="1.0" />
+      <edge source="constante autoridad población" target="desafío constante autoridad" id="1048" weight="1.0" />
+      <edge source="constante autoridad población" target="guerrero" id="1049" weight="1.0" />
+      <edge source="constante autoridad población" target="incremento" id="1050" weight="1.0" />
+      <edge source="contar presupuesto adecuado" target="correctamente fortalecer capacitación" id="1051" weight="1.0" />
+      <edge source="contar presupuesto adecuado" target="creciente desafío constante" id="1052" weight="1.0" />
+      <edge source="contar presupuesto adecuado" target="dañan ambiente guerrero" id="1053" weight="1.0" />
+      <edge source="contar presupuesto adecuado" target="desafío constante autoridad" id="1054" weight="1.0" />
+      <edge source="contar presupuesto adecuado" target="guerrero" id="1055" weight="1.0" />
+      <edge source="contar presupuesto adecuado" target="incremento" id="1056" weight="1.0" />
+      <edge source="correctamente fortalecer capacitación" target="creciente desafío constante" id="1057" weight="1.0" />
+      <edge source="correctamente fortalecer capacitación" target="dañan ambiente guerrero" id="1058" weight="1.0" />
+      <edge source="correctamente fortalecer capacitación" target="desafío constante autoridad" id="1059" weight="1.0" />
+      <edge source="correctamente fortalecer capacitación" target="guerrero" id="1060" weight="1.0" />
+      <edge source="correctamente fortalecer capacitación" target="incremento" id="1061" weight="1.0" />
+      <edge source="creciente desafío constante" target="dañan ambiente guerrero" id="1062" weight="1.0" />
+      <edge source="creciente desafío constante" target="desafío constante autoridad" id="1063" weight="1.0" />
+      <edge source="creciente desafío constante" target="guerrero" id="1064" weight="1.0" />
+      <edge source="creciente desafío constante" target="incremento" id="1065" weight="1.0" />
+      <edge source="dañan ambiente guerrero" target="desafío constante autoridad" id="1066" weight="1.0" />
+      <edge source="dañan ambiente guerrero" target="guerrero" id="1067" weight="1.0" />
+      <edge source="dañan ambiente guerrero" target="incremento" id="1068" weight="1.0" />
+      <edge source="desafío constante autoridad" target="guerrero" id="1069" weight="1.0" />
+      <edge source="desafío constante autoridad" target="incremento" id="1070" weight="1.0" />
+      <edge source="dirección nacional" target="dirección nacional bombero" id="1071" weight="1.0" />
+      <edge source="dirección nacional" target="donación" id="1072" weight="1.0" />
+      <edge source="dirección nacional" target="dólares" id="1073" weight="1.0" />
+      <edge source="dirección nacional" target="ejército nacional" id="1074" weight="1.0" />
+      <edge source="dirección nacional" target="nacional" id="1075" weight="1.0" />
+      <edge source="dirección nacional" target="nacional bombero" id="1076" weight="1.0" />
+      <edge source="dirección nacional" target="nacional bombero ejército" id="1077" weight="1.0" />
+      <edge source="dirección nacional bombero" target="donación" id="1078" weight="1.0" />
+      <edge source="dirección nacional bombero" target="dólares" id="1079" weight="1.0" />
+      <edge source="dirección nacional bombero" target="ejército nacional" id="1080" weight="1.0" />
+      <edge source="dirección nacional bombero" target="nacional" id="1081" weight="1.0" />
+      <edge source="dirección nacional bombero" target="nacional bombero" id="1082" weight="1.0" />
+      <edge source="dirección nacional bombero" target="nacional bombero ejército" id="1083" weight="1.0" />
+      <edge source="donación" target="dólares" id="1084" weight="1.0" />
+      <edge source="donación" target="ejército nacional" id="1085" weight="1.0" />
+      <edge source="donación" target="nacional" id="1086" weight="1.0" />
+      <edge source="donación" target="nacional bombero" id="1087" weight="1.0" />
+      <edge source="donación" target="nacional bombero ejército" id="1088" weight="1.0" />
+      <edge source="durango" target="entidad" id="1089" weight="2.0" />
+      <edge source="durango" target="estatal" id="1090" weight="1.0" />
+      <edge source="durango" target="frente" id="1091" weight="1.0" />
+      <edge source="durango" target="frente frío" id="1092" weight="1.0" />
+      <edge source="durango" target="frío" id="1093" weight="1.0" />
+      <edge source="durango" target="generar" id="1094" weight="1.0" />
+      <edge source="durango" target="hectárea" id="1095" weight="1.0" />
+      <edge source="durango" target="lluvia" id="1096" weight="1.0" />
+      <edge source="durango" target="lugar" id="1097" weight="1.0" />
+      <edge source="durango" target="noveno" id="1098" weight="1.0" />
+      <edge source="durango" target="noveno lugar" id="1099" weight="1.0" />
+      <edge source="durango" target="presentar" id="1100" weight="1.0" />
+      <edge source="durango" target="prevención" id="1101" weight="1.0" />
+      <edge source="durango" target="registrar" id="1102" weight="2.0" />
+      <edge source="durango" target="situación" id="1103" weight="1.0" />
+      <edge source="durango" target="superficie" id="1104" weight="1.0" />
+      <edge source="durango" target="superficie afectado" id="1105" weight="1.0" />
+      <edge source="durango" target="temporada" id="1106" weight="1.0" />
+      <edge source="durango" target="viento" id="1107" weight="1.0" />
+      <edge source="dólares" target="ejército nacional" id="1108" weight="1.0" />
+      <edge source="dólares" target="nacional" id="1109" weight="1.0" />
+      <edge source="dólares" target="nacional bombero" id="1110" weight="1.0" />
+      <edge source="dólares" target="nacional bombero ejército" id="1111" weight="1.0" />
+      <edge source="ejército nacional" target="nacional" id="1112" weight="1.0" />
+      <edge source="ejército nacional" target="nacional bombero" id="1113" weight="1.0" />
+      <edge source="ejército nacional" target="nacional bombero ejército" id="1114" weight="1.0" />
+      <edge source="entidad" target="estatal" id="1115" weight="1.0" />
+      <edge source="entidad" target="frente" id="1116" weight="1.0" />
+      <edge source="entidad" target="frente frío" id="1117" weight="1.0" />
+      <edge source="entidad" target="frío" id="1118" weight="1.0" />
+      <edge source="entidad" target="generar" id="1119" weight="1.0" />
+      <edge source="entidad" target="hectárea" id="1120" weight="1.0" />
+      <edge source="entidad" target="lluvia" id="1121" weight="1.0" />
+      <edge source="entidad" target="lugar" id="1122" weight="1.0" />
+      <edge source="entidad" target="noveno" id="1123" weight="1.0" />
+      <edge source="entidad" target="noveno lugar" id="1124" weight="1.0" />
+      <edge source="entidad" target="presentar" id="1125" weight="1.0" />
+      <edge source="entidad" target="prevención" id="1126" weight="1.0" />
+      <edge source="entidad" target="registrar" id="1127" weight="2.0" />
+      <edge source="entidad" target="situación" id="1128" weight="1.0" />
+      <edge source="entidad" target="superficie" id="1129" weight="1.0" />
+      <edge source="entidad" target="superficie afectado" id="1130" weight="1.0" />
+      <edge source="entidad" target="temporada" id="1131" weight="1.0" />
+      <edge source="entidad" target="viento" id="1132" weight="1.0" />
+      <edge source="estatal" target="frente" id="1133" weight="1.0" />
+      <edge source="estatal" target="frente frío" id="1134" weight="1.0" />
+      <edge source="estatal" target="frío" id="1135" weight="1.0" />
+      <edge source="estatal" target="generar" id="1136" weight="1.0" />
+      <edge source="estatal" target="lluvia" id="1137" weight="1.0" />
+      <edge source="estatal" target="presentar" id="1138" weight="1.0" />
+      <edge source="estatal" target="registrar" id="1139" weight="1.0" />
+      <edge source="estatal" target="situación" id="1140" weight="1.0" />
+      <edge source="estatal" target="viento" id="1141" weight="1.0" />
+      <edge source="falta" target="hectárea" id="1142" weight="1.0" />
+      <edge source="falta" target="humano" id="1143" weight="1.0" />
+      <edge source="falta" target="palmar" id="1144" weight="1.0" />
+      <edge source="falta" target="paz" id="1145" weight="1.0" />
+      <edge source="falta" target="registrar" id="1146" weight="1.0" />
+      <edge source="falta" target="riesgo" id="1147" weight="1.0" />
+      <edge source="falta" target="salgado" id="1148" weight="1.0" />
+      <edge source="falta" target="san josé cabo" id="1149" weight="1.0" />
+      <edge source="falta" target="sur" id="1150" weight="1.0" />
+      <edge source="falta" target="terreno" id="1151" weight="1.0" />
+      <edge source="frente" target="frente frío" id="1152" weight="1.0" />
+      <edge source="frente" target="frío" id="1153" weight="1.0" />
+      <edge source="frente" target="generar" id="1154" weight="1.0" />
+      <edge source="frente" target="lluvia" id="1155" weight="1.0" />
+      <edge source="frente" target="presentar" id="1156" weight="1.0" />
+      <edge source="frente" target="registrar" id="1157" weight="1.0" />
+      <edge source="frente" target="situación" id="1158" weight="1.0" />
+      <edge source="frente" target="viento" id="1159" weight="1.0" />
+      <edge source="frente frío" target="frío" id="1160" weight="1.0" />
+      <edge source="frente frío" target="generar" id="1161" weight="1.0" />
+      <edge source="frente frío" target="lluvia" id="1162" weight="1.0" />
+      <edge source="frente frío" target="presentar" id="1163" weight="1.0" />
+      <edge source="frente frío" target="registrar" id="1164" weight="1.0" />
+      <edge source="frente frío" target="situación" id="1165" weight="1.0" />
+      <edge source="frente frío" target="viento" id="1166" weight="1.0" />
+      <edge source="frío" target="generar" id="1167" weight="1.0" />
+      <edge source="frío" target="lluvia" id="1168" weight="1.0" />
+      <edge source="frío" target="presentar" id="1169" weight="1.0" />
+      <edge source="frío" target="registrar" id="1170" weight="1.0" />
+      <edge source="frío" target="situación" id="1171" weight="1.0" />
+      <edge source="frío" target="viento" id="1172" weight="1.0" />
+      <edge source="generar" target="lluvia" id="1173" weight="1.0" />
+      <edge source="generar" target="presentar" id="1174" weight="1.0" />
+      <edge source="generar" target="registrar" id="1175" weight="1.0" />
+      <edge source="generar" target="situación" id="1176" weight="1.0" />
+      <edge source="generar" target="viento" id="1177" weight="1.0" />
+      <edge source="guerrero" target="hectárea" id="1178" weight="1.0" />
+      <edge source="guerrero" target="incremento" id="1179" weight="1.0" />
+      <edge source="guerrero" target="menor micra" id="1180" weight="1.0" />
+      <edge source="guerrero" target="partícula menor" id="1181" weight="1.0" />
+      <edge source="guerrero" target="partícula menor micra" id="1182" weight="1.0" />
+      <edge source="guerrero" target="registrado" id="1183" weight="1.0" />
+      <edge source="guerrero" target="registrado periodo" id="1184" weight="1.0" />
+      <edge source="guerrero" target="tejupilco" id="1185" weight="1.0" />
+      <edge source="guerrero" target="valle" id="1186" weight="1.0" />
+      <edge source="hectárea" target="humano" id="1187" weight="1.0" />
+      <edge source="hectárea" target="lugar" id="1188" weight="1.0" />
+      <edge source="hectárea" target="menor micra" id="1189" weight="1.0" />
+      <edge source="hectárea" target="municipio" id="1190" weight="1.0" />
+      <edge source="hectárea" target="noveno" id="1191" weight="1.0" />
+      <edge source="hectárea" target="noveno lugar" id="1192" weight="1.0" />
+      <edge source="hectárea" target="palmar" id="1193" weight="1.0" />
+      <edge source="hectárea" target="partícula menor" id="1194" weight="1.0" />
+      <edge source="hectárea" target="partícula menor micra" id="1195" weight="1.0" />
+      <edge source="hectárea" target="paz" id="1196" weight="1.0" />
+      <edge source="hectárea" target="persona" id="1197" weight="1.0" />
+      <edge source="hectárea" target="prevención" id="1198" weight="1.0" />
+      <edge source="hectárea" target="querétaro" id="1199" weight="1.0" />
+      <edge source="hectárea" target="registrado" id="1200" weight="1.0" />
+      <edge source="hectárea" target="registrado periodo" id="1201" weight="1.0" />
+      <edge source="hectárea" target="registrar" id="1202" weight="2.0" />
+      <edge source="hectárea" target="riesgo" id="1203" weight="1.0" />
+      <edge source="hectárea" target="salgado" id="1204" weight="1.0" />
+      <edge source="hectárea" target="san josé cabo" id="1205" weight="1.0" />
+      <edge source="hectárea" target="siniestro" id="1206" weight="1.0" />
+      <edge source="hectárea" target="superficie" id="1207" weight="1.0" />
+      <edge source="hectárea" target="superficie afectado" id="1208" weight="1.0" />
+      <edge source="hectárea" target="sur" id="1209" weight="1.0" />
+      <edge source="hectárea" target="tejupilco" id="1210" weight="1.0" />
+      <edge source="hectárea" target="temporada" id="1211" weight="1.0" />
+      <edge source="hectárea" target="terreno" id="1212" weight="1.0" />
+      <edge source="hectárea" target="valle" id="1213" weight="1.0" />
+      <edge source="humano" target="palmar" id="1214" weight="1.0" />
+      <edge source="humano" target="paz" id="1215" weight="1.0" />
+      <edge source="humano" target="registrar" id="1216" weight="1.0" />
+      <edge source="humano" target="riesgo" id="1217" weight="1.0" />
+      <edge source="humano" target="salgado" id="1218" weight="1.0" />
+      <edge source="humano" target="san josé cabo" id="1219" weight="1.0" />
+      <edge source="humano" target="sur" id="1220" weight="1.0" />
+      <edge source="humano" target="terreno" id="1221" weight="1.0" />
+      <edge source="lluvia" target="presentar" id="1222" weight="1.0" />
+      <edge source="lluvia" target="registrar" id="1223" weight="1.0" />
+      <edge source="lluvia" target="situación" id="1224" weight="1.0" />
+      <edge source="lluvia" target="viento" id="1225" weight="1.0" />
+      <edge source="lugar" target="noveno" id="1226" weight="1.0" />
+      <edge source="lugar" target="noveno lugar" id="1227" weight="1.0" />
+      <edge source="lugar" target="prevención" id="1228" weight="1.0" />
+      <edge source="lugar" target="registrar" id="1229" weight="1.0" />
+      <edge source="lugar" target="superficie" id="1230" weight="1.0" />
+      <edge source="lugar" target="superficie afectado" id="1231" weight="1.0" />
+      <edge source="lugar" target="temporada" id="1232" weight="1.0" />
+      <edge source="menor micra" target="partícula menor" id="1233" weight="1.0" />
+      <edge source="menor micra" target="partícula menor micra" id="1234" weight="1.0" />
+      <edge source="menor micra" target="registrado" id="1235" weight="1.0" />
+      <edge source="menor micra" target="registrado periodo" id="1236" weight="1.0" />
+      <edge source="menor micra" target="tejupilco" id="1237" weight="1.0" />
+      <edge source="menor micra" target="valle" id="1238" weight="1.0" />
+      <edge source="municipio" target="persona" id="1239" weight="1.0" />
+      <edge source="municipio" target="querétaro" id="1240" weight="1.0" />
+      <edge source="municipio" target="siniestro" id="1241" weight="1.0" />
+      <edge source="nacional" target="nacional bombero" id="1242" weight="1.0" />
+      <edge source="nacional" target="nacional bombero ejército" id="1243" weight="1.0" />
+      <edge source="nacional bombero" target="nacional bombero ejército" id="1244" weight="1.0" />
+      <edge source="noveno" target="noveno lugar" id="1245" weight="1.0" />
+      <edge source="noveno" target="prevención" id="1246" weight="1.0" />
+      <edge source="noveno" target="registrar" id="1247" weight="1.0" />
+      <edge source="noveno" target="superficie" id="1248" weight="1.0" />
+      <edge source="noveno" target="superficie afectado" id="1249" weight="1.0" />
+      <edge source="noveno" target="temporada" id="1250" weight="1.0" />
+      <edge source="noveno lugar" target="prevención" id="1251" weight="1.0" />
+      <edge source="noveno lugar" target="registrar" id="1252" weight="1.0" />
+      <edge source="noveno lugar" target="superficie" id="1253" weight="1.0" />
+      <edge source="noveno lugar" target="superficie afectado" id="1254" weight="1.0" />
+      <edge source="noveno lugar" target="temporada" id="1255" weight="1.0" />
+      <edge source="palmar" target="paz" id="1256" weight="1.0" />
+      <edge source="palmar" target="registrar" id="1257" weight="1.0" />
+      <edge source="palmar" target="riesgo" id="1258" weight="1.0" />
+      <edge source="palmar" target="salgado" id="1259" weight="1.0" />
+      <edge source="palmar" target="san josé cabo" id="1260" weight="1.0" />
+      <edge source="palmar" target="sur" id="1261" weight="1.0" />
+      <edge source="palmar" target="terreno" id="1262" weight="1.0" />
+      <edge source="partícula menor" target="partícula menor micra" id="1263" weight="1.0" />
+      <edge source="partícula menor" target="registrado" id="1264" weight="1.0" />
+      <edge source="partícula menor" target="registrado periodo" id="1265" weight="1.0" />
+      <edge source="partícula menor" target="tejupilco" id="1266" weight="1.0" />
+      <edge source="partícula menor" target="valle" id="1267" weight="1.0" />
+      <edge source="partícula menor micra" target="registrado" id="1268" weight="1.0" />
+      <edge source="partícula menor micra" target="registrado periodo" id="1269" weight="1.0" />
+      <edge source="partícula menor micra" target="tejupilco" id="1270" weight="1.0" />
+      <edge source="partícula menor micra" target="valle" id="1271" weight="1.0" />
+      <edge source="paz" target="registrar" id="1272" weight="1.0" />
+      <edge source="paz" target="riesgo" id="1273" weight="1.0" />
+      <edge source="paz" target="salgado" id="1274" weight="1.0" />
+      <edge source="paz" target="san josé cabo" id="1275" weight="1.0" />
+      <edge source="paz" target="sur" id="1276" weight="1.0" />
+      <edge source="paz" target="terreno" id="1277" weight="1.0" />
+      <edge source="persona" target="querétaro" id="1278" weight="1.0" />
+      <edge source="persona" target="siniestro" id="1279" weight="1.0" />
+      <edge source="presentar" target="registrar" id="1280" weight="1.0" />
+      <edge source="presentar" target="situación" id="1281" weight="1.0" />
+      <edge source="presentar" target="viento" id="1282" weight="1.0" />
+      <edge source="prevención" target="registrar" id="1283" weight="1.0" />
+      <edge source="prevención" target="superficie" id="1284" weight="1.0" />
+      <edge source="prevención" target="superficie afectado" id="1285" weight="1.0" />
+      <edge source="prevención" target="temporada" id="1286" weight="1.0" />
+      <edge source="querétaro" target="siniestro" id="1287" weight="1.0" />
+      <edge source="registrado" target="registrado periodo" id="1288" weight="1.0" />
+      <edge source="registrado" target="tejupilco" id="1289" weight="1.0" />
+      <edge source="registrado" target="valle" id="1290" weight="1.0" />
+      <edge source="registrado periodo" target="tejupilco" id="1291" weight="1.0" />
+      <edge source="registrado periodo" target="valle" id="1292" weight="1.0" />
+      <edge source="registrar" target="riesgo" id="1293" weight="1.0" />
+      <edge source="registrar" target="salgado" id="1294" weight="1.0" />
+      <edge source="registrar" target="san josé cabo" id="1295" weight="1.0" />
+      <edge source="registrar" target="situación" id="1296" weight="1.0" />
+      <edge source="registrar" target="superficie" id="1297" weight="1.0" />
+      <edge source="registrar" target="superficie afectado" id="1298" weight="1.0" />
+      <edge source="registrar" target="sur" id="1299" weight="1.0" />
+      <edge source="registrar" target="temporada" id="1300" weight="1.0" />
+      <edge source="registrar" target="terreno" id="1301" weight="1.0" />
+      <edge source="registrar" target="viento" id="1302" weight="1.0" />
+      <edge source="riesgo" target="salgado" id="1303" weight="1.0" />
+      <edge source="riesgo" target="san josé cabo" id="1304" weight="1.0" />
+      <edge source="riesgo" target="sur" id="1305" weight="1.0" />
+      <edge source="riesgo" target="terreno" id="1306" weight="1.0" />
+      <edge source="salgado" target="san josé cabo" id="1307" weight="1.0" />
+      <edge source="salgado" target="sur" id="1308" weight="1.0" />
+      <edge source="salgado" target="terreno" id="1309" weight="1.0" />
+      <edge source="san josé cabo" target="sur" id="1310" weight="1.0" />
+      <edge source="san josé cabo" target="terreno" id="1311" weight="1.0" />
+      <edge source="situación" target="viento" id="1312" weight="1.0" />
+      <edge source="superficie" target="superficie afectado" id="1313" weight="1.0" />
+      <edge source="superficie" target="temporada" id="1314" weight="1.0" />
+      <edge source="superficie afectado" target="temporada" id="1315" weight="1.0" />
+      <edge source="sur" target="terreno" id="1316" weight="1.0" />
+      <edge source="tejupilco" target="valle" id="1317" weight="1.0" />
+    </edges>
+  </graph>
+</gexf>

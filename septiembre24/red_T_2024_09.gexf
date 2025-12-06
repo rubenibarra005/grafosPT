@@ -1,0 +1,2404 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2025-12-04">
+    <creator>NetworkX 3.5</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="comunidad" type="long" />
+      <attribute id="1" title="grado" type="long" />
+      <attribute id="2" title="grado_ponderado" type="double" />
+      <attribute id="3" title="centralidad_grado" type="double" />
+      <attribute id="4" title="autoridad" type="double" />
+    </attributes>
+    <nodes>
+      <node id="accidente" label="accidente">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="-0.0" />
+        </attvalues>
+      </node>
+      <node id="accidente aéreo ocurrido" label="accidente aéreo ocurrido">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="-5.939606290803859e-20" />
+        </attvalues>
+      </node>
+      <node id="accidente estrellar preso" label="accidente estrellar preso">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="1.3330788707434428e-19" />
+        </attvalues>
+      </node>
+      <node id="accidente revelar identidad" label="accidente revelar identidad">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="6.470712692333098e-19" />
+        </attvalues>
+      </node>
+      <node id="actividad físico aire" label="actividad físico aire">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886454" />
+        </attvalues>
+      </node>
+      <node id="activir conato región" label="activir conato región">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886475" />
+        </attvalues>
+      </node>
+      <node id="activista señalar ciudadanía" label="activista señalar ciudadanía">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886459" />
+        </attvalues>
+      </node>
+      <node id="activo" label="activo">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886456" />
+        </attvalues>
+      </node>
+      <node id="activo baja californio" label="activo baja californio">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886468" />
+        </attvalues>
+      </node>
+      <node id="activo estado california" label="activo estado california">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886454" />
+        </attvalues>
+      </node>
+      <node id="activo existir región" label="activo existir región">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886439" />
+        </attvalues>
+      </node>
+      <node id="actualmente ciudad tijuán" label="actualmente ciudad tijuán">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886457" />
+        </attvalues>
+      </node>
+      <node id="afectado" label="afectado">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009001219316543468" />
+        </attvalues>
+      </node>
+      <node id="agricultura desarrollo rural" label="agricultura desarrollo rural">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.011588753287622395" />
+        </attvalues>
+      </node>
+      <node id="agua región entidad" label="agua región entidad">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009466536531216947" />
+        </attvalues>
+      </node>
+      <node id="aire" label="aire">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886446" />
+        </attvalues>
+      </node>
+      <node id="aire riesgo preservación" label="aire riesgo preservación">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009466536531216948" />
+        </attvalues>
+      </node>
+      <node id="alcalde" label="alcalde">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.01322558117564421" />
+        </attvalues>
+      </node>
+      <node id="alcalde tecate difundir" label="alcalde tecate difundir">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.011588753287622393" />
+        </attvalues>
+      </node>
+      <node id="alertar" label="alertar">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="2.6547630585588086e-19" />
+        </attvalues>
+      </node>
+      <node id="alertar presidente municipal" label="alertar presidente municipal">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.011588753287622395" />
+        </attvalues>
+      </node>
+      <node id="arbustivo" label="arbustivo">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.00900121931654347" />
+        </attvalues>
+      </node>
+      <node id="arbustivo herbáceo" label="arbustivo herbáceo">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009001219316543468" />
+        </attvalues>
+      </node>
+      <node id="arbusto" label="arbusto">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.013225581175644213" />
+        </attvalues>
+      </node>
+      <node id="arbóreo" label="arbóreo">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009001219316543466" />
+        </attvalues>
+      </node>
+      <node id="arbóreo arbustivo" label="arbóreo arbustivo">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009001219316543465" />
+        </attvalues>
+      </node>
+      <node id="arbóreo arbustivo herbáceo" label="arbóreo arbustivo herbáceo">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.00900121931654347" />
+        </attvalues>
+      </node>
+      <node id="autoridad" label="autoridad">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="1.1430223746862963e-19" />
+        </attvalues>
+      </node>
+      <node id="bombero" label="bombero">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.013225581175644208" />
+        </attvalues>
+      </node>
+      <node id="bombero tecate secretacer" label="bombero tecate secretacer">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.011588753287622393" />
+        </attvalues>
+      </node>
+      <node id="bordo" label="bordo">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="5.805493662183349e-19" />
+        </attvalues>
+      </node>
+      <node id="búsqueda" label="búsqueda">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="6.846445404713796e-19" />
+        </attvalues>
+      </node>
+      <node id="calidad" label="calidad">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.000863218360188645" />
+        </attvalues>
+      </node>
+      <node id="calidad aire" label="calidad aire">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886455" />
+        </attvalues>
+      </node>
+      <node id="campeche" label="campeche">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.00900121931654347" />
+        </attvalues>
+      </node>
+      <node id="campeche posición" label="campeche posición">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009001219316543468" />
+        </attvalues>
+      </node>
+      <node id="casa" label="casa">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.013225581175644206" />
+        </attvalues>
+      </node>
+      <node id="causa" label="causa">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009466536531216948" />
+        </attvalues>
+      </node>
+      <node id="cerca" label="cerca">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.011588753287622397" />
+        </attvalues>
+      </node>
+      <node id="cerca rancho criatura" label="cerca rancho criatura">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0115887532876224" />
+        </attvalues>
+      </node>
+      <node id="cerca vivienda indicar" label="cerca vivienda indicar">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.011588753287622398" />
+        </attvalues>
+      </node>
+      <node id="chihuahua" label="chihuahua">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="6.275638820879655e-20" />
+        </attvalues>
+      </node>
+      <node id="ciudad" label="ciudad">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886449" />
+        </attvalues>
+      </node>
+      <node id="ciudadano pendiente indicación" label="ciudadano pendiente indicación">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.011588753287622395" />
+        </attvalues>
+      </node>
+      <node id="civil" label="civil">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="32" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.26666666666666666" />
+          <attvalue for="4" value="0.02402876555809298" />
+        </attvalues>
+      </node>
+      <node id="civil autoridad competente" label="civil autoridad competente">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.011588753287622397" />
+        </attvalues>
+      </node>
+      <node id="civil bombero tecate" label="civil bombero tecate">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.011588753287622395" />
+        </attvalues>
+      </node>
+      <node id="climático seco vegetación" label="climático seco vegetación">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.011588753287622393" />
+        </attvalues>
+      </node>
+      <node id="cobertura" label="cobertura">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009466536531216948" />
+        </attvalues>
+      </node>
+      <node id="combate" label="combate">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.006765593791491748" />
+        </attvalues>
+      </node>
+      <node id="combatir" label="combatir">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.013225581175644211" />
+        </attvalues>
+      </node>
+      <node id="combatir siniestro" label="combatir siniestro">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.013225581175644211" />
+        </attvalues>
+      </node>
+      <node id="comisión" label="comisión">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.006765593791491748" />
+        </attvalues>
+      </node>
+      <node id="completamente" label="completamente">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.013225581175644215" />
+        </attvalues>
+      </node>
+      <node id="consumir hectárea" label="consumir hectárea">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009001219316543466" />
+        </attvalues>
+      </node>
+      <node id="contaminación" label="contaminación">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886454" />
+        </attvalues>
+      </node>
+      <node id="contar" label="contar">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0067655937914917474" />
+        </attvalues>
+      </node>
+      <node id="continuar" label="continuar">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886457" />
+        </attvalues>
+      </node>
+      <node id="desaparecido" label="desaparecido">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="5.449287362260693e-19" />
+        </attvalues>
+      </node>
+      <node id="detectar" label="detectar">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009466536531216952" />
+        </attvalues>
+      </node>
+      <node id="ecosistema" label="ecosistema">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009466536531216952" />
+        </attvalues>
+      </node>
+      <node id="entidad" label="entidad">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="37" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.30833333333333335" />
+          <attvalue for="4" value="0.015718255696527517" />
+        </attvalues>
+      </node>
+      <node id="equipo" label="equipo">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="-6.090132621412928e-20" />
+        </attvalues>
+      </node>
+      <node id="estado" label="estado">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="35" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.2916666666666667" />
+          <attvalue for="4" value="0.017883106085591093" />
+        </attvalues>
+      </node>
+      <node id="estado puebla" label="estado puebla">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009466536531216948" />
+        </attvalues>
+      </node>
+      <node id="estatal" label="estatal">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.006765593791491749" />
+        </attvalues>
+      </node>
+      <node id="estatal manejo" label="estatal manejo">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0067655937914917474" />
+        </attvalues>
+      </node>
+      <node id="estatal manejo fuego" label="estatal manejo fuego">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0067655937914917474" />
+        </attvalues>
+      </node>
+      <node id="existir" label="existir">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886467" />
+        </attvalues>
+      </node>
+      <node id="fuego" label="fuego">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="36" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.3" />
+          <attvalue for="4" value="0.01935829700479065" />
+        </attvalues>
+      </node>
+      <node id="gobierno" label="gobierno">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="36" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.3" />
+          <attvalue for="4" value="0.019358297004790647" />
+        </attvalues>
+      </node>
+      <node id="hectárea" label="hectárea">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="52" />
+          <attvalue for="2" value="57.0" />
+          <attvalue for="3" value="0.43333333333333335" />
+          <attvalue for="4" value="0.02974822811354303" />
+        </attvalues>
+      </node>
+      <node id="helicóptero" label="helicóptero">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="1.0118590504537752e-19" />
+        </attvalues>
+      </node>
+      <node id="integración" label="integración">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.00676559379149175" />
+        </attvalues>
+      </node>
+      <node id="localizar" label="localizar">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="2.0681155359619126e-19" />
+        </attvalues>
+      </node>
+      <node id="lugar tabla" label="lugar tabla">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009001219316543466" />
+        </attvalues>
+      </node>
+      <node id="lugar tabla nacional" label="lugar tabla nacional">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009001219316543466" />
+        </attvalues>
+      </node>
+      <node id="manejo" label="manejo">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.006765593791491749" />
+        </attvalues>
+      </node>
+      <node id="manejo fuego" label="manejo fuego">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.006765593791491749" />
+        </attvalues>
+      </node>
+      <node id="mencionar" label="mencionar">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886465" />
+        </attvalues>
+      </node>
+      <node id="mexicano" label="mexicano">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="2.9156075925707333e-19" />
+        </attvalues>
+      </node>
+      <node id="momento" label="momento">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="1.6457271755100317e-19" />
+        </attvalues>
+      </node>
+      <node id="municipal" label="municipal">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="32" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.26666666666666666" />
+          <attvalue for="4" value="0.024028765558092982" />
+        </attvalues>
+      </node>
+      <node id="nacional" label="nacional">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="81" />
+          <attvalue for="2" value="95.0" />
+          <attvalue for="3" value="0.675" />
+          <attvalue for="4" value="0.04425977128045365" />
+        </attvalues>
+      </node>
+      <node id="oaxaca" label="oaxaca">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.006765593791491748" />
+        </attvalues>
+      </node>
+      <node id="operación" label="operación">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="1.8577808533409642e-19" />
+        </attvalues>
+      </node>
+      <node id="originario" label="originario">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.006765593791491747" />
+        </attvalues>
+      </node>
+      <node id="país" label="país">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009466536531216945" />
+        </attvalues>
+      </node>
+      <node id="perder" label="perder">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.00946653653121695" />
+        </attvalues>
+      </node>
+      <node id="perder hectárea" label="perder hectárea">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009466536531216947" />
+        </attvalues>
+      </node>
+      <node id="persona" label="persona">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="3.6613199491352773e-19" />
+        </attvalues>
+      </node>
+      <node id="persona bordo" label="persona bordo">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="-1.522988047016371e-19" />
+        </attvalues>
+      </node>
+      <node id="pistón" label="pistón">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.011588753287622397" />
+        </attvalues>
+      </node>
+      <node id="poblador" label="poblador">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.013225581175644213" />
+        </attvalues>
+      </node>
+      <node id="policía" label="policía">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="3.8347947680542904e-19" />
+        </attvalues>
+      </node>
+      <node id="programa" label="programa">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0067655937914917474" />
+        </attvalues>
+      </node>
+      <node id="programa estatal" label="programa estatal">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.006765593791491749" />
+        </attvalues>
+      </node>
+      <node id="programa estatal manejo" label="programa estatal manejo">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.006765593791491748" />
+        </attvalues>
+      </node>
+      <node id="protección" label="protección">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="32" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.26666666666666666" />
+          <attvalue for="4" value="0.02402876555809298" />
+        </attvalues>
+      </node>
+      <node id="protección civil" label="protección civil">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="32" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.26666666666666666" />
+          <attvalue for="4" value="0.02402876555809298" />
+        </attvalues>
+      </node>
+      <node id="puebla" label="puebla">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009466536531216947" />
+        </attvalues>
+      </node>
+      <node id="pueblo" label="pueblo">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.00676559379149175" />
+        </attvalues>
+      </node>
+      <node id="pueblo originario" label="pueblo originario">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0067655937914917474" />
+        </attvalues>
+      </node>
+      <node id="pérdida" label="pérdida">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009466536531216947" />
+        </attvalues>
+      </node>
+      <node id="quintán roo" label="quintán roo">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.00900121931654347" />
+        </attvalues>
+      </node>
+      <node id="registrar" label="registrar">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009466536531216952" />
+        </attvalues>
+      </node>
+      <node id="región" label="región">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="38" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.31666666666666665" />
+          <attvalue for="4" value="0.010002736882811981" />
+        </attvalues>
+      </node>
+      <node id="rescate" label="rescate">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="3.373346453150939e-19" />
+        </attvalues>
+      </node>
+      <node id="señalar" label="señalar">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886463" />
+        </attvalues>
+      </node>
+      <node id="siniestro" label="siniestro">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="65" />
+          <attvalue for="2" value="76.0" />
+          <attvalue for="3" value="0.5416666666666666" />
+          <attvalue for="4" value="0.03941620563630836" />
+        </attvalues>
+      </node>
+      <node id="superficie" label="superficie">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009001219316543468" />
+        </attvalues>
+      </node>
+      <node id="superficie afectado" label="superficie afectado">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009001219316543466" />
+        </attvalues>
+      </node>
+      <node id="tabla nacional" label="tabla nacional">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009001219316543468" />
+        </attvalues>
+      </node>
+      <node id="tecate" label="tecate">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.011588753287622393" />
+        </attvalues>
+      </node>
+      <node id="tijuana" label="tijuana">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886477" />
+        </attvalues>
+      </node>
+      <node id="viento" label="viento">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.0008632183601886442" />
+        </attvalues>
+      </node>
+      <node id="yucatán" label="yucatán">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009001219316543465" />
+        </attvalues>
+      </node>
+      <node id="zona" label="zona">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="32" />
+          <attvalue for="2" value="38.0" />
+          <attvalue for="3" value="0.26666666666666666" />
+          <attvalue for="4" value="0.02402876555809298" />
+        </attvalues>
+      </node>
+      <node id="árbol" label="árbol">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.009466536531216947" />
+        </attvalues>
+      </node>
+      <node id="árbol arbusto" label="árbol arbusto">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.01322558117564421" />
+        </attvalues>
+      </node>
+      <node id="área" label="área">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19.0" />
+          <attvalue for="3" value="0.15833333333333333" />
+          <attvalue for="4" value="0.01322558117564421" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="accidente" target="accidente aéreo ocurrido" id="0" weight="1.0" />
+      <edge source="accidente" target="accidente estrellar preso" id="1" weight="1.0" />
+      <edge source="accidente" target="accidente revelar identidad" id="2" weight="1.0" />
+      <edge source="accidente" target="alertar" id="3" weight="1.0" />
+      <edge source="accidente" target="autoridad" id="4" weight="1.0" />
+      <edge source="accidente" target="bordo" id="5" weight="1.0" />
+      <edge source="accidente" target="búsqueda" id="6" weight="1.0" />
+      <edge source="accidente" target="chihuahua" id="7" weight="1.0" />
+      <edge source="accidente" target="desaparecido" id="8" weight="1.0" />
+      <edge source="accidente" target="equipo" id="9" weight="1.0" />
+      <edge source="accidente" target="helicóptero" id="10" weight="1.0" />
+      <edge source="accidente" target="localizar" id="11" weight="1.0" />
+      <edge source="accidente" target="mexicano" id="12" weight="1.0" />
+      <edge source="accidente" target="momento" id="13" weight="1.0" />
+      <edge source="accidente" target="operación" id="14" weight="1.0" />
+      <edge source="accidente" target="persona" id="15" weight="1.0" />
+      <edge source="accidente" target="persona bordo" id="16" weight="1.0" />
+      <edge source="accidente" target="policía" id="17" weight="1.0" />
+      <edge source="accidente" target="rescate" id="18" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="accidente estrellar preso" id="19" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="accidente revelar identidad" id="20" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="alertar" id="21" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="autoridad" id="22" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="bordo" id="23" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="búsqueda" id="24" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="chihuahua" id="25" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="desaparecido" id="26" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="equipo" id="27" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="helicóptero" id="28" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="localizar" id="29" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="mexicano" id="30" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="momento" id="31" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="operación" id="32" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="persona" id="33" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="persona bordo" id="34" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="policía" id="35" weight="1.0" />
+      <edge source="accidente aéreo ocurrido" target="rescate" id="36" weight="1.0" />
+      <edge source="accidente estrellar preso" target="accidente revelar identidad" id="37" weight="1.0" />
+      <edge source="accidente estrellar preso" target="alertar" id="38" weight="1.0" />
+      <edge source="accidente estrellar preso" target="autoridad" id="39" weight="1.0" />
+      <edge source="accidente estrellar preso" target="bordo" id="40" weight="1.0" />
+      <edge source="accidente estrellar preso" target="búsqueda" id="41" weight="1.0" />
+      <edge source="accidente estrellar preso" target="chihuahua" id="42" weight="1.0" />
+      <edge source="accidente estrellar preso" target="desaparecido" id="43" weight="1.0" />
+      <edge source="accidente estrellar preso" target="equipo" id="44" weight="1.0" />
+      <edge source="accidente estrellar preso" target="helicóptero" id="45" weight="1.0" />
+      <edge source="accidente estrellar preso" target="localizar" id="46" weight="1.0" />
+      <edge source="accidente estrellar preso" target="mexicano" id="47" weight="1.0" />
+      <edge source="accidente estrellar preso" target="momento" id="48" weight="1.0" />
+      <edge source="accidente estrellar preso" target="operación" id="49" weight="1.0" />
+      <edge source="accidente estrellar preso" target="persona" id="50" weight="1.0" />
+      <edge source="accidente estrellar preso" target="persona bordo" id="51" weight="1.0" />
+      <edge source="accidente estrellar preso" target="policía" id="52" weight="1.0" />
+      <edge source="accidente estrellar preso" target="rescate" id="53" weight="1.0" />
+      <edge source="accidente revelar identidad" target="alertar" id="54" weight="1.0" />
+      <edge source="accidente revelar identidad" target="autoridad" id="55" weight="1.0" />
+      <edge source="accidente revelar identidad" target="bordo" id="56" weight="1.0" />
+      <edge source="accidente revelar identidad" target="búsqueda" id="57" weight="1.0" />
+      <edge source="accidente revelar identidad" target="chihuahua" id="58" weight="1.0" />
+      <edge source="accidente revelar identidad" target="desaparecido" id="59" weight="1.0" />
+      <edge source="accidente revelar identidad" target="equipo" id="60" weight="1.0" />
+      <edge source="accidente revelar identidad" target="helicóptero" id="61" weight="1.0" />
+      <edge source="accidente revelar identidad" target="localizar" id="62" weight="1.0" />
+      <edge source="accidente revelar identidad" target="mexicano" id="63" weight="1.0" />
+      <edge source="accidente revelar identidad" target="momento" id="64" weight="1.0" />
+      <edge source="accidente revelar identidad" target="operación" id="65" weight="1.0" />
+      <edge source="accidente revelar identidad" target="persona" id="66" weight="1.0" />
+      <edge source="accidente revelar identidad" target="persona bordo" id="67" weight="1.0" />
+      <edge source="accidente revelar identidad" target="policía" id="68" weight="1.0" />
+      <edge source="accidente revelar identidad" target="rescate" id="69" weight="1.0" />
+      <edge source="actividad físico aire" target="activir conato región" id="70" weight="1.0" />
+      <edge source="actividad físico aire" target="activista señalar ciudadanía" id="71" weight="1.0" />
+      <edge source="actividad físico aire" target="activo" id="72" weight="1.0" />
+      <edge source="actividad físico aire" target="activo baja californio" id="73" weight="1.0" />
+      <edge source="actividad físico aire" target="activo estado california" id="74" weight="1.0" />
+      <edge source="actividad físico aire" target="activo existir región" id="75" weight="1.0" />
+      <edge source="actividad físico aire" target="actualmente ciudad tijuán" id="76" weight="1.0" />
+      <edge source="actividad físico aire" target="aire" id="77" weight="1.0" />
+      <edge source="actividad físico aire" target="calidad" id="78" weight="1.0" />
+      <edge source="actividad físico aire" target="calidad aire" id="79" weight="1.0" />
+      <edge source="actividad físico aire" target="ciudad" id="80" weight="1.0" />
+      <edge source="actividad físico aire" target="contaminación" id="81" weight="1.0" />
+      <edge source="actividad físico aire" target="continuar" id="82" weight="1.0" />
+      <edge source="actividad físico aire" target="existir" id="83" weight="1.0" />
+      <edge source="actividad físico aire" target="mencionar" id="84" weight="1.0" />
+      <edge source="actividad físico aire" target="región" id="85" weight="1.0" />
+      <edge source="actividad físico aire" target="señalar" id="86" weight="1.0" />
+      <edge source="actividad físico aire" target="tijuana" id="87" weight="1.0" />
+      <edge source="actividad físico aire" target="viento" id="88" weight="1.0" />
+      <edge source="activir conato región" target="activista señalar ciudadanía" id="89" weight="1.0" />
+      <edge source="activir conato región" target="activo" id="90" weight="1.0" />
+      <edge source="activir conato región" target="activo baja californio" id="91" weight="1.0" />
+      <edge source="activir conato región" target="activo estado california" id="92" weight="1.0" />
+      <edge source="activir conato región" target="activo existir región" id="93" weight="1.0" />
+      <edge source="activir conato región" target="actualmente ciudad tijuán" id="94" weight="1.0" />
+      <edge source="activir conato región" target="aire" id="95" weight="1.0" />
+      <edge source="activir conato región" target="calidad" id="96" weight="1.0" />
+      <edge source="activir conato región" target="calidad aire" id="97" weight="1.0" />
+      <edge source="activir conato región" target="ciudad" id="98" weight="1.0" />
+      <edge source="activir conato región" target="contaminación" id="99" weight="1.0" />
+      <edge source="activir conato región" target="continuar" id="100" weight="1.0" />
+      <edge source="activir conato región" target="existir" id="101" weight="1.0" />
+      <edge source="activir conato región" target="mencionar" id="102" weight="1.0" />
+      <edge source="activir conato región" target="región" id="103" weight="1.0" />
+      <edge source="activir conato región" target="señalar" id="104" weight="1.0" />
+      <edge source="activir conato región" target="tijuana" id="105" weight="1.0" />
+      <edge source="activir conato región" target="viento" id="106" weight="1.0" />
+      <edge source="activista señalar ciudadanía" target="activo" id="107" weight="1.0" />
+      <edge source="activista señalar ciudadanía" target="activo baja californio" id="108" weight="1.0" />
+      <edge source="activista señalar ciudadanía" target="activo estado california" id="109" weight="1.0" />
+      <edge source="activista señalar ciudadanía" target="activo existir región" id="110" weight="1.0" />
+      <edge source="activista señalar ciudadanía" target="actualmente ciudad tijuán" id="111" weight="1.0" />
+      <edge source="activista señalar ciudadanía" target="aire" id="112" weight="1.0" />
+      <edge source="activista señalar ciudadanía" target="calidad" id="113" weight="1.0" />
+      <edge source="activista señalar ciudadanía" target="calidad aire" id="114" weight="1.0" />
+      <edge source="activista señalar ciudadanía" target="ciudad" id="115" weight="1.0" />
+      <edge source="activista señalar ciudadanía" target="contaminación" id="116" weight="1.0" />
+      <edge source="activista señalar ciudadanía" target="continuar" id="117" weight="1.0" />
+      <edge source="activista señalar ciudadanía" target="existir" id="118" weight="1.0" />
+      <edge source="activista señalar ciudadanía" target="mencionar" id="119" weight="1.0" />
+      <edge source="activista señalar ciudadanía" target="región" id="120" weight="1.0" />
+      <edge source="activista señalar ciudadanía" target="señalar" id="121" weight="1.0" />
+      <edge source="activista señalar ciudadanía" target="tijuana" id="122" weight="1.0" />
+      <edge source="activista señalar ciudadanía" target="viento" id="123" weight="1.0" />
+      <edge source="activo" target="activo baja californio" id="124" weight="1.0" />
+      <edge source="activo" target="activo estado california" id="125" weight="1.0" />
+      <edge source="activo" target="activo existir región" id="126" weight="1.0" />
+      <edge source="activo" target="actualmente ciudad tijuán" id="127" weight="1.0" />
+      <edge source="activo" target="aire" id="128" weight="1.0" />
+      <edge source="activo" target="calidad" id="129" weight="1.0" />
+      <edge source="activo" target="calidad aire" id="130" weight="1.0" />
+      <edge source="activo" target="ciudad" id="131" weight="1.0" />
+      <edge source="activo" target="contaminación" id="132" weight="1.0" />
+      <edge source="activo" target="continuar" id="133" weight="1.0" />
+      <edge source="activo" target="existir" id="134" weight="1.0" />
+      <edge source="activo" target="mencionar" id="135" weight="1.0" />
+      <edge source="activo" target="región" id="136" weight="1.0" />
+      <edge source="activo" target="señalar" id="137" weight="1.0" />
+      <edge source="activo" target="tijuana" id="138" weight="1.0" />
+      <edge source="activo" target="viento" id="139" weight="1.0" />
+      <edge source="activo baja californio" target="activo estado california" id="140" weight="1.0" />
+      <edge source="activo baja californio" target="activo existir región" id="141" weight="1.0" />
+      <edge source="activo baja californio" target="actualmente ciudad tijuán" id="142" weight="1.0" />
+      <edge source="activo baja californio" target="aire" id="143" weight="1.0" />
+      <edge source="activo baja californio" target="calidad" id="144" weight="1.0" />
+      <edge source="activo baja californio" target="calidad aire" id="145" weight="1.0" />
+      <edge source="activo baja californio" target="ciudad" id="146" weight="1.0" />
+      <edge source="activo baja californio" target="contaminación" id="147" weight="1.0" />
+      <edge source="activo baja californio" target="continuar" id="148" weight="1.0" />
+      <edge source="activo baja californio" target="existir" id="149" weight="1.0" />
+      <edge source="activo baja californio" target="mencionar" id="150" weight="1.0" />
+      <edge source="activo baja californio" target="región" id="151" weight="1.0" />
+      <edge source="activo baja californio" target="señalar" id="152" weight="1.0" />
+      <edge source="activo baja californio" target="tijuana" id="153" weight="1.0" />
+      <edge source="activo baja californio" target="viento" id="154" weight="1.0" />
+      <edge source="activo estado california" target="activo existir región" id="155" weight="1.0" />
+      <edge source="activo estado california" target="actualmente ciudad tijuán" id="156" weight="1.0" />
+      <edge source="activo estado california" target="aire" id="157" weight="1.0" />
+      <edge source="activo estado california" target="calidad" id="158" weight="1.0" />
+      <edge source="activo estado california" target="calidad aire" id="159" weight="1.0" />
+      <edge source="activo estado california" target="ciudad" id="160" weight="1.0" />
+      <edge source="activo estado california" target="contaminación" id="161" weight="1.0" />
+      <edge source="activo estado california" target="continuar" id="162" weight="1.0" />
+      <edge source="activo estado california" target="existir" id="163" weight="1.0" />
+      <edge source="activo estado california" target="mencionar" id="164" weight="1.0" />
+      <edge source="activo estado california" target="región" id="165" weight="1.0" />
+      <edge source="activo estado california" target="señalar" id="166" weight="1.0" />
+      <edge source="activo estado california" target="tijuana" id="167" weight="1.0" />
+      <edge source="activo estado california" target="viento" id="168" weight="1.0" />
+      <edge source="activo existir región" target="actualmente ciudad tijuán" id="169" weight="1.0" />
+      <edge source="activo existir región" target="aire" id="170" weight="1.0" />
+      <edge source="activo existir región" target="calidad" id="171" weight="1.0" />
+      <edge source="activo existir región" target="calidad aire" id="172" weight="1.0" />
+      <edge source="activo existir región" target="ciudad" id="173" weight="1.0" />
+      <edge source="activo existir región" target="contaminación" id="174" weight="1.0" />
+      <edge source="activo existir región" target="continuar" id="175" weight="1.0" />
+      <edge source="activo existir región" target="existir" id="176" weight="1.0" />
+      <edge source="activo existir región" target="mencionar" id="177" weight="1.0" />
+      <edge source="activo existir región" target="región" id="178" weight="1.0" />
+      <edge source="activo existir región" target="señalar" id="179" weight="1.0" />
+      <edge source="activo existir región" target="tijuana" id="180" weight="1.0" />
+      <edge source="activo existir región" target="viento" id="181" weight="1.0" />
+      <edge source="actualmente ciudad tijuán" target="aire" id="182" weight="1.0" />
+      <edge source="actualmente ciudad tijuán" target="calidad" id="183" weight="1.0" />
+      <edge source="actualmente ciudad tijuán" target="calidad aire" id="184" weight="1.0" />
+      <edge source="actualmente ciudad tijuán" target="ciudad" id="185" weight="1.0" />
+      <edge source="actualmente ciudad tijuán" target="contaminación" id="186" weight="1.0" />
+      <edge source="actualmente ciudad tijuán" target="continuar" id="187" weight="1.0" />
+      <edge source="actualmente ciudad tijuán" target="existir" id="188" weight="1.0" />
+      <edge source="actualmente ciudad tijuán" target="mencionar" id="189" weight="1.0" />
+      <edge source="actualmente ciudad tijuán" target="región" id="190" weight="1.0" />
+      <edge source="actualmente ciudad tijuán" target="señalar" id="191" weight="1.0" />
+      <edge source="actualmente ciudad tijuán" target="tijuana" id="192" weight="1.0" />
+      <edge source="actualmente ciudad tijuán" target="viento" id="193" weight="1.0" />
+      <edge source="afectado" target="arbustivo" id="194" weight="1.0" />
+      <edge source="afectado" target="arbustivo herbáceo" id="195" weight="1.0" />
+      <edge source="afectado" target="arbóreo" id="196" weight="1.0" />
+      <edge source="afectado" target="arbóreo arbustivo" id="197" weight="1.0" />
+      <edge source="afectado" target="arbóreo arbustivo herbáceo" id="198" weight="1.0" />
+      <edge source="afectado" target="campeche" id="199" weight="1.0" />
+      <edge source="afectado" target="campeche posición" id="200" weight="1.0" />
+      <edge source="afectado" target="consumir hectárea" id="201" weight="1.0" />
+      <edge source="afectado" target="estado" id="202" weight="1.0" />
+      <edge source="afectado" target="hectárea" id="203" weight="1.0" />
+      <edge source="afectado" target="lugar tabla" id="204" weight="1.0" />
+      <edge source="afectado" target="lugar tabla nacional" id="205" weight="1.0" />
+      <edge source="afectado" target="nacional" id="206" weight="1.0" />
+      <edge source="afectado" target="quintán roo" id="207" weight="1.0" />
+      <edge source="afectado" target="siniestro" id="208" weight="1.0" />
+      <edge source="afectado" target="superficie" id="209" weight="1.0" />
+      <edge source="afectado" target="superficie afectado" id="210" weight="1.0" />
+      <edge source="afectado" target="tabla nacional" id="211" weight="1.0" />
+      <edge source="afectado" target="yucatán" id="212" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="alcalde tecate difundir" id="213" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="alertar presidente municipal" id="214" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="bombero tecate secretacer" id="215" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="cerca" id="216" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="cerca rancho criatura" id="217" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="cerca vivienda indicar" id="218" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="ciudadano pendiente indicación" id="219" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="civil" id="220" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="civil autoridad competente" id="221" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="civil bombero tecate" id="222" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="climático seco vegetación" id="223" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="municipal" id="224" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="nacional" id="225" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="pistón" id="226" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="protección" id="227" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="protección civil" id="228" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="siniestro" id="229" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="tecate" id="230" weight="1.0" />
+      <edge source="agricultura desarrollo rural" target="zona" id="231" weight="1.0" />
+      <edge source="agua región entidad" target="aire riesgo preservación" id="232" weight="1.0" />
+      <edge source="agua región entidad" target="causa" id="233" weight="1.0" />
+      <edge source="agua región entidad" target="cobertura" id="234" weight="1.0" />
+      <edge source="agua región entidad" target="detectar" id="235" weight="1.0" />
+      <edge source="agua región entidad" target="ecosistema" id="236" weight="1.0" />
+      <edge source="agua región entidad" target="entidad" id="237" weight="1.0" />
+      <edge source="agua región entidad" target="estado" id="238" weight="1.0" />
+      <edge source="agua región entidad" target="estado puebla" id="239" weight="1.0" />
+      <edge source="agua región entidad" target="hectárea" id="240" weight="1.0" />
+      <edge source="agua región entidad" target="nacional" id="241" weight="1.0" />
+      <edge source="agua región entidad" target="país" id="242" weight="1.0" />
+      <edge source="agua región entidad" target="perder" id="243" weight="1.0" />
+      <edge source="agua región entidad" target="perder hectárea" id="244" weight="1.0" />
+      <edge source="agua región entidad" target="puebla" id="245" weight="1.0" />
+      <edge source="agua región entidad" target="pérdida" id="246" weight="1.0" />
+      <edge source="agua región entidad" target="registrar" id="247" weight="1.0" />
+      <edge source="agua región entidad" target="región" id="248" weight="1.0" />
+      <edge source="agua región entidad" target="siniestro" id="249" weight="1.0" />
+      <edge source="agua región entidad" target="árbol" id="250" weight="1.0" />
+      <edge source="aire" target="calidad" id="251" weight="1.0" />
+      <edge source="aire" target="calidad aire" id="252" weight="1.0" />
+      <edge source="aire" target="ciudad" id="253" weight="1.0" />
+      <edge source="aire" target="contaminación" id="254" weight="1.0" />
+      <edge source="aire" target="continuar" id="255" weight="1.0" />
+      <edge source="aire" target="existir" id="256" weight="1.0" />
+      <edge source="aire" target="mencionar" id="257" weight="1.0" />
+      <edge source="aire" target="región" id="258" weight="1.0" />
+      <edge source="aire" target="señalar" id="259" weight="1.0" />
+      <edge source="aire" target="tijuana" id="260" weight="1.0" />
+      <edge source="aire" target="viento" id="261" weight="1.0" />
+      <edge source="aire riesgo preservación" target="causa" id="262" weight="1.0" />
+      <edge source="aire riesgo preservación" target="cobertura" id="263" weight="1.0" />
+      <edge source="aire riesgo preservación" target="detectar" id="264" weight="1.0" />
+      <edge source="aire riesgo preservación" target="ecosistema" id="265" weight="1.0" />
+      <edge source="aire riesgo preservación" target="entidad" id="266" weight="1.0" />
+      <edge source="aire riesgo preservación" target="estado" id="267" weight="1.0" />
+      <edge source="aire riesgo preservación" target="estado puebla" id="268" weight="1.0" />
+      <edge source="aire riesgo preservación" target="hectárea" id="269" weight="1.0" />
+      <edge source="aire riesgo preservación" target="nacional" id="270" weight="1.0" />
+      <edge source="aire riesgo preservación" target="país" id="271" weight="1.0" />
+      <edge source="aire riesgo preservación" target="perder" id="272" weight="1.0" />
+      <edge source="aire riesgo preservación" target="perder hectárea" id="273" weight="1.0" />
+      <edge source="aire riesgo preservación" target="puebla" id="274" weight="1.0" />
+      <edge source="aire riesgo preservación" target="pérdida" id="275" weight="1.0" />
+      <edge source="aire riesgo preservación" target="registrar" id="276" weight="1.0" />
+      <edge source="aire riesgo preservación" target="región" id="277" weight="1.0" />
+      <edge source="aire riesgo preservación" target="siniestro" id="278" weight="1.0" />
+      <edge source="aire riesgo preservación" target="árbol" id="279" weight="1.0" />
+      <edge source="alcalde" target="arbusto" id="280" weight="1.0" />
+      <edge source="alcalde" target="bombero" id="281" weight="1.0" />
+      <edge source="alcalde" target="casa" id="282" weight="1.0" />
+      <edge source="alcalde" target="civil" id="283" weight="1.0" />
+      <edge source="alcalde" target="combatir" id="284" weight="1.0" />
+      <edge source="alcalde" target="combatir siniestro" id="285" weight="1.0" />
+      <edge source="alcalde" target="completamente" id="286" weight="1.0" />
+      <edge source="alcalde" target="fuego" id="287" weight="1.0" />
+      <edge source="alcalde" target="gobierno" id="288" weight="1.0" />
+      <edge source="alcalde" target="hectárea" id="289" weight="1.0" />
+      <edge source="alcalde" target="municipal" id="290" weight="1.0" />
+      <edge source="alcalde" target="nacional" id="291" weight="1.0" />
+      <edge source="alcalde" target="poblador" id="292" weight="1.0" />
+      <edge source="alcalde" target="protección" id="293" weight="1.0" />
+      <edge source="alcalde" target="protección civil" id="294" weight="1.0" />
+      <edge source="alcalde" target="siniestro" id="295" weight="1.0" />
+      <edge source="alcalde" target="zona" id="296" weight="1.0" />
+      <edge source="alcalde" target="árbol arbusto" id="297" weight="1.0" />
+      <edge source="alcalde" target="área" id="298" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="alertar presidente municipal" id="299" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="bombero tecate secretacer" id="300" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="cerca" id="301" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="cerca rancho criatura" id="302" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="cerca vivienda indicar" id="303" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="ciudadano pendiente indicación" id="304" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="civil" id="305" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="civil autoridad competente" id="306" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="civil bombero tecate" id="307" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="climático seco vegetación" id="308" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="municipal" id="309" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="nacional" id="310" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="pistón" id="311" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="protección" id="312" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="protección civil" id="313" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="siniestro" id="314" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="tecate" id="315" weight="1.0" />
+      <edge source="alcalde tecate difundir" target="zona" id="316" weight="1.0" />
+      <edge source="alertar" target="autoridad" id="317" weight="1.0" />
+      <edge source="alertar" target="bordo" id="318" weight="1.0" />
+      <edge source="alertar" target="búsqueda" id="319" weight="1.0" />
+      <edge source="alertar" target="chihuahua" id="320" weight="1.0" />
+      <edge source="alertar" target="desaparecido" id="321" weight="1.0" />
+      <edge source="alertar" target="equipo" id="322" weight="1.0" />
+      <edge source="alertar" target="helicóptero" id="323" weight="1.0" />
+      <edge source="alertar" target="localizar" id="324" weight="1.0" />
+      <edge source="alertar" target="mexicano" id="325" weight="1.0" />
+      <edge source="alertar" target="momento" id="326" weight="1.0" />
+      <edge source="alertar" target="operación" id="327" weight="1.0" />
+      <edge source="alertar" target="persona" id="328" weight="1.0" />
+      <edge source="alertar" target="persona bordo" id="329" weight="1.0" />
+      <edge source="alertar" target="policía" id="330" weight="1.0" />
+      <edge source="alertar" target="rescate" id="331" weight="1.0" />
+      <edge source="alertar presidente municipal" target="bombero tecate secretacer" id="332" weight="1.0" />
+      <edge source="alertar presidente municipal" target="cerca" id="333" weight="1.0" />
+      <edge source="alertar presidente municipal" target="cerca rancho criatura" id="334" weight="1.0" />
+      <edge source="alertar presidente municipal" target="cerca vivienda indicar" id="335" weight="1.0" />
+      <edge source="alertar presidente municipal" target="ciudadano pendiente indicación" id="336" weight="1.0" />
+      <edge source="alertar presidente municipal" target="civil" id="337" weight="1.0" />
+      <edge source="alertar presidente municipal" target="civil autoridad competente" id="338" weight="1.0" />
+      <edge source="alertar presidente municipal" target="civil bombero tecate" id="339" weight="1.0" />
+      <edge source="alertar presidente municipal" target="climático seco vegetación" id="340" weight="1.0" />
+      <edge source="alertar presidente municipal" target="municipal" id="341" weight="1.0" />
+      <edge source="alertar presidente municipal" target="nacional" id="342" weight="1.0" />
+      <edge source="alertar presidente municipal" target="pistón" id="343" weight="1.0" />
+      <edge source="alertar presidente municipal" target="protección" id="344" weight="1.0" />
+      <edge source="alertar presidente municipal" target="protección civil" id="345" weight="1.0" />
+      <edge source="alertar presidente municipal" target="siniestro" id="346" weight="1.0" />
+      <edge source="alertar presidente municipal" target="tecate" id="347" weight="1.0" />
+      <edge source="alertar presidente municipal" target="zona" id="348" weight="1.0" />
+      <edge source="arbustivo" target="arbustivo herbáceo" id="349" weight="1.0" />
+      <edge source="arbustivo" target="arbóreo" id="350" weight="1.0" />
+      <edge source="arbustivo" target="arbóreo arbustivo" id="351" weight="1.0" />
+      <edge source="arbustivo" target="arbóreo arbustivo herbáceo" id="352" weight="1.0" />
+      <edge source="arbustivo" target="campeche" id="353" weight="1.0" />
+      <edge source="arbustivo" target="campeche posición" id="354" weight="1.0" />
+      <edge source="arbustivo" target="consumir hectárea" id="355" weight="1.0" />
+      <edge source="arbustivo" target="estado" id="356" weight="1.0" />
+      <edge source="arbustivo" target="hectárea" id="357" weight="1.0" />
+      <edge source="arbustivo" target="lugar tabla" id="358" weight="1.0" />
+      <edge source="arbustivo" target="lugar tabla nacional" id="359" weight="1.0" />
+      <edge source="arbustivo" target="nacional" id="360" weight="1.0" />
+      <edge source="arbustivo" target="quintán roo" id="361" weight="1.0" />
+      <edge source="arbustivo" target="siniestro" id="362" weight="1.0" />
+      <edge source="arbustivo" target="superficie" id="363" weight="1.0" />
+      <edge source="arbustivo" target="superficie afectado" id="364" weight="1.0" />
+      <edge source="arbustivo" target="tabla nacional" id="365" weight="1.0" />
+      <edge source="arbustivo" target="yucatán" id="366" weight="1.0" />
+      <edge source="arbustivo herbáceo" target="arbóreo" id="367" weight="1.0" />
+      <edge source="arbustivo herbáceo" target="arbóreo arbustivo" id="368" weight="1.0" />
+      <edge source="arbustivo herbáceo" target="arbóreo arbustivo herbáceo" id="369" weight="1.0" />
+      <edge source="arbustivo herbáceo" target="campeche" id="370" weight="1.0" />
+      <edge source="arbustivo herbáceo" target="campeche posición" id="371" weight="1.0" />
+      <edge source="arbustivo herbáceo" target="consumir hectárea" id="372" weight="1.0" />
+      <edge source="arbustivo herbáceo" target="estado" id="373" weight="1.0" />
+      <edge source="arbustivo herbáceo" target="hectárea" id="374" weight="1.0" />
+      <edge source="arbustivo herbáceo" target="lugar tabla" id="375" weight="1.0" />
+      <edge source="arbustivo herbáceo" target="lugar tabla nacional" id="376" weight="1.0" />
+      <edge source="arbustivo herbáceo" target="nacional" id="377" weight="1.0" />
+      <edge source="arbustivo herbáceo" target="quintán roo" id="378" weight="1.0" />
+      <edge source="arbustivo herbáceo" target="siniestro" id="379" weight="1.0" />
+      <edge source="arbustivo herbáceo" target="superficie" id="380" weight="1.0" />
+      <edge source="arbustivo herbáceo" target="superficie afectado" id="381" weight="1.0" />
+      <edge source="arbustivo herbáceo" target="tabla nacional" id="382" weight="1.0" />
+      <edge source="arbustivo herbáceo" target="yucatán" id="383" weight="1.0" />
+      <edge source="arbusto" target="bombero" id="384" weight="1.0" />
+      <edge source="arbusto" target="casa" id="385" weight="1.0" />
+      <edge source="arbusto" target="civil" id="386" weight="1.0" />
+      <edge source="arbusto" target="combatir" id="387" weight="1.0" />
+      <edge source="arbusto" target="combatir siniestro" id="388" weight="1.0" />
+      <edge source="arbusto" target="completamente" id="389" weight="1.0" />
+      <edge source="arbusto" target="fuego" id="390" weight="1.0" />
+      <edge source="arbusto" target="gobierno" id="391" weight="1.0" />
+      <edge source="arbusto" target="hectárea" id="392" weight="1.0" />
+      <edge source="arbusto" target="municipal" id="393" weight="1.0" />
+      <edge source="arbusto" target="nacional" id="394" weight="1.0" />
+      <edge source="arbusto" target="poblador" id="395" weight="1.0" />
+      <edge source="arbusto" target="protección" id="396" weight="1.0" />
+      <edge source="arbusto" target="protección civil" id="397" weight="1.0" />
+      <edge source="arbusto" target="siniestro" id="398" weight="1.0" />
+      <edge source="arbusto" target="zona" id="399" weight="1.0" />
+      <edge source="arbusto" target="árbol arbusto" id="400" weight="1.0" />
+      <edge source="arbusto" target="área" id="401" weight="1.0" />
+      <edge source="arbóreo" target="arbóreo arbustivo" id="402" weight="1.0" />
+      <edge source="arbóreo" target="arbóreo arbustivo herbáceo" id="403" weight="1.0" />
+      <edge source="arbóreo" target="campeche" id="404" weight="1.0" />
+      <edge source="arbóreo" target="campeche posición" id="405" weight="1.0" />
+      <edge source="arbóreo" target="consumir hectárea" id="406" weight="1.0" />
+      <edge source="arbóreo" target="estado" id="407" weight="1.0" />
+      <edge source="arbóreo" target="hectárea" id="408" weight="1.0" />
+      <edge source="arbóreo" target="lugar tabla" id="409" weight="1.0" />
+      <edge source="arbóreo" target="lugar tabla nacional" id="410" weight="1.0" />
+      <edge source="arbóreo" target="nacional" id="411" weight="1.0" />
+      <edge source="arbóreo" target="quintán roo" id="412" weight="1.0" />
+      <edge source="arbóreo" target="siniestro" id="413" weight="1.0" />
+      <edge source="arbóreo" target="superficie" id="414" weight="1.0" />
+      <edge source="arbóreo" target="superficie afectado" id="415" weight="1.0" />
+      <edge source="arbóreo" target="tabla nacional" id="416" weight="1.0" />
+      <edge source="arbóreo" target="yucatán" id="417" weight="1.0" />
+      <edge source="arbóreo arbustivo" target="arbóreo arbustivo herbáceo" id="418" weight="1.0" />
+      <edge source="arbóreo arbustivo" target="campeche" id="419" weight="1.0" />
+      <edge source="arbóreo arbustivo" target="campeche posición" id="420" weight="1.0" />
+      <edge source="arbóreo arbustivo" target="consumir hectárea" id="421" weight="1.0" />
+      <edge source="arbóreo arbustivo" target="estado" id="422" weight="1.0" />
+      <edge source="arbóreo arbustivo" target="hectárea" id="423" weight="1.0" />
+      <edge source="arbóreo arbustivo" target="lugar tabla" id="424" weight="1.0" />
+      <edge source="arbóreo arbustivo" target="lugar tabla nacional" id="425" weight="1.0" />
+      <edge source="arbóreo arbustivo" target="nacional" id="426" weight="1.0" />
+      <edge source="arbóreo arbustivo" target="quintán roo" id="427" weight="1.0" />
+      <edge source="arbóreo arbustivo" target="siniestro" id="428" weight="1.0" />
+      <edge source="arbóreo arbustivo" target="superficie" id="429" weight="1.0" />
+      <edge source="arbóreo arbustivo" target="superficie afectado" id="430" weight="1.0" />
+      <edge source="arbóreo arbustivo" target="tabla nacional" id="431" weight="1.0" />
+      <edge source="arbóreo arbustivo" target="yucatán" id="432" weight="1.0" />
+      <edge source="arbóreo arbustivo herbáceo" target="campeche" id="433" weight="1.0" />
+      <edge source="arbóreo arbustivo herbáceo" target="campeche posición" id="434" weight="1.0" />
+      <edge source="arbóreo arbustivo herbáceo" target="consumir hectárea" id="435" weight="1.0" />
+      <edge source="arbóreo arbustivo herbáceo" target="estado" id="436" weight="1.0" />
+      <edge source="arbóreo arbustivo herbáceo" target="hectárea" id="437" weight="1.0" />
+      <edge source="arbóreo arbustivo herbáceo" target="lugar tabla" id="438" weight="1.0" />
+      <edge source="arbóreo arbustivo herbáceo" target="lugar tabla nacional" id="439" weight="1.0" />
+      <edge source="arbóreo arbustivo herbáceo" target="nacional" id="440" weight="1.0" />
+      <edge source="arbóreo arbustivo herbáceo" target="quintán roo" id="441" weight="1.0" />
+      <edge source="arbóreo arbustivo herbáceo" target="siniestro" id="442" weight="1.0" />
+      <edge source="arbóreo arbustivo herbáceo" target="superficie" id="443" weight="1.0" />
+      <edge source="arbóreo arbustivo herbáceo" target="superficie afectado" id="444" weight="1.0" />
+      <edge source="arbóreo arbustivo herbáceo" target="tabla nacional" id="445" weight="1.0" />
+      <edge source="arbóreo arbustivo herbáceo" target="yucatán" id="446" weight="1.0" />
+      <edge source="autoridad" target="bordo" id="447" weight="1.0" />
+      <edge source="autoridad" target="búsqueda" id="448" weight="1.0" />
+      <edge source="autoridad" target="chihuahua" id="449" weight="1.0" />
+      <edge source="autoridad" target="desaparecido" id="450" weight="1.0" />
+      <edge source="autoridad" target="equipo" id="451" weight="1.0" />
+      <edge source="autoridad" target="helicóptero" id="452" weight="1.0" />
+      <edge source="autoridad" target="localizar" id="453" weight="1.0" />
+      <edge source="autoridad" target="mexicano" id="454" weight="1.0" />
+      <edge source="autoridad" target="momento" id="455" weight="1.0" />
+      <edge source="autoridad" target="operación" id="456" weight="1.0" />
+      <edge source="autoridad" target="persona" id="457" weight="1.0" />
+      <edge source="autoridad" target="persona bordo" id="458" weight="1.0" />
+      <edge source="autoridad" target="policía" id="459" weight="1.0" />
+      <edge source="autoridad" target="rescate" id="460" weight="1.0" />
+      <edge source="bombero" target="casa" id="461" weight="1.0" />
+      <edge source="bombero" target="civil" id="462" weight="1.0" />
+      <edge source="bombero" target="combatir" id="463" weight="1.0" />
+      <edge source="bombero" target="combatir siniestro" id="464" weight="1.0" />
+      <edge source="bombero" target="completamente" id="465" weight="1.0" />
+      <edge source="bombero" target="fuego" id="466" weight="1.0" />
+      <edge source="bombero" target="gobierno" id="467" weight="1.0" />
+      <edge source="bombero" target="hectárea" id="468" weight="1.0" />
+      <edge source="bombero" target="municipal" id="469" weight="1.0" />
+      <edge source="bombero" target="nacional" id="470" weight="1.0" />
+      <edge source="bombero" target="poblador" id="471" weight="1.0" />
+      <edge source="bombero" target="protección" id="472" weight="1.0" />
+      <edge source="bombero" target="protección civil" id="473" weight="1.0" />
+      <edge source="bombero" target="siniestro" id="474" weight="1.0" />
+      <edge source="bombero" target="zona" id="475" weight="1.0" />
+      <edge source="bombero" target="árbol arbusto" id="476" weight="1.0" />
+      <edge source="bombero" target="área" id="477" weight="1.0" />
+      <edge source="bombero tecate secretacer" target="cerca" id="478" weight="1.0" />
+      <edge source="bombero tecate secretacer" target="cerca rancho criatura" id="479" weight="1.0" />
+      <edge source="bombero tecate secretacer" target="cerca vivienda indicar" id="480" weight="1.0" />
+      <edge source="bombero tecate secretacer" target="ciudadano pendiente indicación" id="481" weight="1.0" />
+      <edge source="bombero tecate secretacer" target="civil" id="482" weight="1.0" />
+      <edge source="bombero tecate secretacer" target="civil autoridad competente" id="483" weight="1.0" />
+      <edge source="bombero tecate secretacer" target="civil bombero tecate" id="484" weight="1.0" />
+      <edge source="bombero tecate secretacer" target="climático seco vegetación" id="485" weight="1.0" />
+      <edge source="bombero tecate secretacer" target="municipal" id="486" weight="1.0" />
+      <edge source="bombero tecate secretacer" target="nacional" id="487" weight="1.0" />
+      <edge source="bombero tecate secretacer" target="pistón" id="488" weight="1.0" />
+      <edge source="bombero tecate secretacer" target="protección" id="489" weight="1.0" />
+      <edge source="bombero tecate secretacer" target="protección civil" id="490" weight="1.0" />
+      <edge source="bombero tecate secretacer" target="siniestro" id="491" weight="1.0" />
+      <edge source="bombero tecate secretacer" target="tecate" id="492" weight="1.0" />
+      <edge source="bombero tecate secretacer" target="zona" id="493" weight="1.0" />
+      <edge source="bordo" target="búsqueda" id="494" weight="1.0" />
+      <edge source="bordo" target="chihuahua" id="495" weight="1.0" />
+      <edge source="bordo" target="desaparecido" id="496" weight="1.0" />
+      <edge source="bordo" target="equipo" id="497" weight="1.0" />
+      <edge source="bordo" target="helicóptero" id="498" weight="1.0" />
+      <edge source="bordo" target="localizar" id="499" weight="1.0" />
+      <edge source="bordo" target="mexicano" id="500" weight="1.0" />
+      <edge source="bordo" target="momento" id="501" weight="1.0" />
+      <edge source="bordo" target="operación" id="502" weight="1.0" />
+      <edge source="bordo" target="persona" id="503" weight="1.0" />
+      <edge source="bordo" target="persona bordo" id="504" weight="1.0" />
+      <edge source="bordo" target="policía" id="505" weight="1.0" />
+      <edge source="bordo" target="rescate" id="506" weight="1.0" />
+      <edge source="búsqueda" target="chihuahua" id="507" weight="1.0" />
+      <edge source="búsqueda" target="desaparecido" id="508" weight="1.0" />
+      <edge source="búsqueda" target="equipo" id="509" weight="1.0" />
+      <edge source="búsqueda" target="helicóptero" id="510" weight="1.0" />
+      <edge source="búsqueda" target="localizar" id="511" weight="1.0" />
+      <edge source="búsqueda" target="mexicano" id="512" weight="1.0" />
+      <edge source="búsqueda" target="momento" id="513" weight="1.0" />
+      <edge source="búsqueda" target="operación" id="514" weight="1.0" />
+      <edge source="búsqueda" target="persona" id="515" weight="1.0" />
+      <edge source="búsqueda" target="persona bordo" id="516" weight="1.0" />
+      <edge source="búsqueda" target="policía" id="517" weight="1.0" />
+      <edge source="búsqueda" target="rescate" id="518" weight="1.0" />
+      <edge source="calidad" target="calidad aire" id="519" weight="1.0" />
+      <edge source="calidad" target="ciudad" id="520" weight="1.0" />
+      <edge source="calidad" target="contaminación" id="521" weight="1.0" />
+      <edge source="calidad" target="continuar" id="522" weight="1.0" />
+      <edge source="calidad" target="existir" id="523" weight="1.0" />
+      <edge source="calidad" target="mencionar" id="524" weight="1.0" />
+      <edge source="calidad" target="región" id="525" weight="1.0" />
+      <edge source="calidad" target="señalar" id="526" weight="1.0" />
+      <edge source="calidad" target="tijuana" id="527" weight="1.0" />
+      <edge source="calidad" target="viento" id="528" weight="1.0" />
+      <edge source="calidad aire" target="ciudad" id="529" weight="1.0" />
+      <edge source="calidad aire" target="contaminación" id="530" weight="1.0" />
+      <edge source="calidad aire" target="continuar" id="531" weight="1.0" />
+      <edge source="calidad aire" target="existir" id="532" weight="1.0" />
+      <edge source="calidad aire" target="mencionar" id="533" weight="1.0" />
+      <edge source="calidad aire" target="región" id="534" weight="1.0" />
+      <edge source="calidad aire" target="señalar" id="535" weight="1.0" />
+      <edge source="calidad aire" target="tijuana" id="536" weight="1.0" />
+      <edge source="calidad aire" target="viento" id="537" weight="1.0" />
+      <edge source="campeche" target="campeche posición" id="538" weight="1.0" />
+      <edge source="campeche" target="consumir hectárea" id="539" weight="1.0" />
+      <edge source="campeche" target="estado" id="540" weight="1.0" />
+      <edge source="campeche" target="hectárea" id="541" weight="1.0" />
+      <edge source="campeche" target="lugar tabla" id="542" weight="1.0" />
+      <edge source="campeche" target="lugar tabla nacional" id="543" weight="1.0" />
+      <edge source="campeche" target="nacional" id="544" weight="1.0" />
+      <edge source="campeche" target="quintán roo" id="545" weight="1.0" />
+      <edge source="campeche" target="siniestro" id="546" weight="1.0" />
+      <edge source="campeche" target="superficie" id="547" weight="1.0" />
+      <edge source="campeche" target="superficie afectado" id="548" weight="1.0" />
+      <edge source="campeche" target="tabla nacional" id="549" weight="1.0" />
+      <edge source="campeche" target="yucatán" id="550" weight="1.0" />
+      <edge source="campeche posición" target="consumir hectárea" id="551" weight="1.0" />
+      <edge source="campeche posición" target="estado" id="552" weight="1.0" />
+      <edge source="campeche posición" target="hectárea" id="553" weight="1.0" />
+      <edge source="campeche posición" target="lugar tabla" id="554" weight="1.0" />
+      <edge source="campeche posición" target="lugar tabla nacional" id="555" weight="1.0" />
+      <edge source="campeche posición" target="nacional" id="556" weight="1.0" />
+      <edge source="campeche posición" target="quintán roo" id="557" weight="1.0" />
+      <edge source="campeche posición" target="siniestro" id="558" weight="1.0" />
+      <edge source="campeche posición" target="superficie" id="559" weight="1.0" />
+      <edge source="campeche posición" target="superficie afectado" id="560" weight="1.0" />
+      <edge source="campeche posición" target="tabla nacional" id="561" weight="1.0" />
+      <edge source="campeche posición" target="yucatán" id="562" weight="1.0" />
+      <edge source="casa" target="civil" id="563" weight="1.0" />
+      <edge source="casa" target="combatir" id="564" weight="1.0" />
+      <edge source="casa" target="combatir siniestro" id="565" weight="1.0" />
+      <edge source="casa" target="completamente" id="566" weight="1.0" />
+      <edge source="casa" target="fuego" id="567" weight="1.0" />
+      <edge source="casa" target="gobierno" id="568" weight="1.0" />
+      <edge source="casa" target="hectárea" id="569" weight="1.0" />
+      <edge source="casa" target="municipal" id="570" weight="1.0" />
+      <edge source="casa" target="nacional" id="571" weight="1.0" />
+      <edge source="casa" target="poblador" id="572" weight="1.0" />
+      <edge source="casa" target="protección" id="573" weight="1.0" />
+      <edge source="casa" target="protección civil" id="574" weight="1.0" />
+      <edge source="casa" target="siniestro" id="575" weight="1.0" />
+      <edge source="casa" target="zona" id="576" weight="1.0" />
+      <edge source="casa" target="árbol arbusto" id="577" weight="1.0" />
+      <edge source="casa" target="área" id="578" weight="1.0" />
+      <edge source="causa" target="cobertura" id="579" weight="1.0" />
+      <edge source="causa" target="detectar" id="580" weight="1.0" />
+      <edge source="causa" target="ecosistema" id="581" weight="1.0" />
+      <edge source="causa" target="entidad" id="582" weight="1.0" />
+      <edge source="causa" target="estado" id="583" weight="1.0" />
+      <edge source="causa" target="estado puebla" id="584" weight="1.0" />
+      <edge source="causa" target="hectárea" id="585" weight="1.0" />
+      <edge source="causa" target="nacional" id="586" weight="1.0" />
+      <edge source="causa" target="país" id="587" weight="1.0" />
+      <edge source="causa" target="perder" id="588" weight="1.0" />
+      <edge source="causa" target="perder hectárea" id="589" weight="1.0" />
+      <edge source="causa" target="puebla" id="590" weight="1.0" />
+      <edge source="causa" target="pérdida" id="591" weight="1.0" />
+      <edge source="causa" target="registrar" id="592" weight="1.0" />
+      <edge source="causa" target="región" id="593" weight="1.0" />
+      <edge source="causa" target="siniestro" id="594" weight="1.0" />
+      <edge source="causa" target="árbol" id="595" weight="1.0" />
+      <edge source="cerca" target="cerca rancho criatura" id="596" weight="1.0" />
+      <edge source="cerca" target="cerca vivienda indicar" id="597" weight="1.0" />
+      <edge source="cerca" target="ciudadano pendiente indicación" id="598" weight="1.0" />
+      <edge source="cerca" target="civil" id="599" weight="1.0" />
+      <edge source="cerca" target="civil autoridad competente" id="600" weight="1.0" />
+      <edge source="cerca" target="civil bombero tecate" id="601" weight="1.0" />
+      <edge source="cerca" target="climático seco vegetación" id="602" weight="1.0" />
+      <edge source="cerca" target="municipal" id="603" weight="1.0" />
+      <edge source="cerca" target="nacional" id="604" weight="1.0" />
+      <edge source="cerca" target="pistón" id="605" weight="1.0" />
+      <edge source="cerca" target="protección" id="606" weight="1.0" />
+      <edge source="cerca" target="protección civil" id="607" weight="1.0" />
+      <edge source="cerca" target="siniestro" id="608" weight="1.0" />
+      <edge source="cerca" target="tecate" id="609" weight="1.0" />
+      <edge source="cerca" target="zona" id="610" weight="1.0" />
+      <edge source="cerca rancho criatura" target="cerca vivienda indicar" id="611" weight="1.0" />
+      <edge source="cerca rancho criatura" target="ciudadano pendiente indicación" id="612" weight="1.0" />
+      <edge source="cerca rancho criatura" target="civil" id="613" weight="1.0" />
+      <edge source="cerca rancho criatura" target="civil autoridad competente" id="614" weight="1.0" />
+      <edge source="cerca rancho criatura" target="civil bombero tecate" id="615" weight="1.0" />
+      <edge source="cerca rancho criatura" target="climático seco vegetación" id="616" weight="1.0" />
+      <edge source="cerca rancho criatura" target="municipal" id="617" weight="1.0" />
+      <edge source="cerca rancho criatura" target="nacional" id="618" weight="1.0" />
+      <edge source="cerca rancho criatura" target="pistón" id="619" weight="1.0" />
+      <edge source="cerca rancho criatura" target="protección" id="620" weight="1.0" />
+      <edge source="cerca rancho criatura" target="protección civil" id="621" weight="1.0" />
+      <edge source="cerca rancho criatura" target="siniestro" id="622" weight="1.0" />
+      <edge source="cerca rancho criatura" target="tecate" id="623" weight="1.0" />
+      <edge source="cerca rancho criatura" target="zona" id="624" weight="1.0" />
+      <edge source="cerca vivienda indicar" target="ciudadano pendiente indicación" id="625" weight="1.0" />
+      <edge source="cerca vivienda indicar" target="civil" id="626" weight="1.0" />
+      <edge source="cerca vivienda indicar" target="civil autoridad competente" id="627" weight="1.0" />
+      <edge source="cerca vivienda indicar" target="civil bombero tecate" id="628" weight="1.0" />
+      <edge source="cerca vivienda indicar" target="climático seco vegetación" id="629" weight="1.0" />
+      <edge source="cerca vivienda indicar" target="municipal" id="630" weight="1.0" />
+      <edge source="cerca vivienda indicar" target="nacional" id="631" weight="1.0" />
+      <edge source="cerca vivienda indicar" target="pistón" id="632" weight="1.0" />
+      <edge source="cerca vivienda indicar" target="protección" id="633" weight="1.0" />
+      <edge source="cerca vivienda indicar" target="protección civil" id="634" weight="1.0" />
+      <edge source="cerca vivienda indicar" target="siniestro" id="635" weight="1.0" />
+      <edge source="cerca vivienda indicar" target="tecate" id="636" weight="1.0" />
+      <edge source="cerca vivienda indicar" target="zona" id="637" weight="1.0" />
+      <edge source="chihuahua" target="desaparecido" id="638" weight="1.0" />
+      <edge source="chihuahua" target="equipo" id="639" weight="1.0" />
+      <edge source="chihuahua" target="helicóptero" id="640" weight="1.0" />
+      <edge source="chihuahua" target="localizar" id="641" weight="1.0" />
+      <edge source="chihuahua" target="mexicano" id="642" weight="1.0" />
+      <edge source="chihuahua" target="momento" id="643" weight="1.0" />
+      <edge source="chihuahua" target="operación" id="644" weight="1.0" />
+      <edge source="chihuahua" target="persona" id="645" weight="1.0" />
+      <edge source="chihuahua" target="persona bordo" id="646" weight="1.0" />
+      <edge source="chihuahua" target="policía" id="647" weight="1.0" />
+      <edge source="chihuahua" target="rescate" id="648" weight="1.0" />
+      <edge source="ciudad" target="contaminación" id="649" weight="1.0" />
+      <edge source="ciudad" target="continuar" id="650" weight="1.0" />
+      <edge source="ciudad" target="existir" id="651" weight="1.0" />
+      <edge source="ciudad" target="mencionar" id="652" weight="1.0" />
+      <edge source="ciudad" target="región" id="653" weight="1.0" />
+      <edge source="ciudad" target="señalar" id="654" weight="1.0" />
+      <edge source="ciudad" target="tijuana" id="655" weight="1.0" />
+      <edge source="ciudad" target="viento" id="656" weight="1.0" />
+      <edge source="ciudadano pendiente indicación" target="civil" id="657" weight="1.0" />
+      <edge source="ciudadano pendiente indicación" target="civil autoridad competente" id="658" weight="1.0" />
+      <edge source="ciudadano pendiente indicación" target="civil bombero tecate" id="659" weight="1.0" />
+      <edge source="ciudadano pendiente indicación" target="climático seco vegetación" id="660" weight="1.0" />
+      <edge source="ciudadano pendiente indicación" target="municipal" id="661" weight="1.0" />
+      <edge source="ciudadano pendiente indicación" target="nacional" id="662" weight="1.0" />
+      <edge source="ciudadano pendiente indicación" target="pistón" id="663" weight="1.0" />
+      <edge source="ciudadano pendiente indicación" target="protección" id="664" weight="1.0" />
+      <edge source="ciudadano pendiente indicación" target="protección civil" id="665" weight="1.0" />
+      <edge source="ciudadano pendiente indicación" target="siniestro" id="666" weight="1.0" />
+      <edge source="ciudadano pendiente indicación" target="tecate" id="667" weight="1.0" />
+      <edge source="ciudadano pendiente indicación" target="zona" id="668" weight="1.0" />
+      <edge source="civil" target="civil autoridad competente" id="669" weight="1.0" />
+      <edge source="civil" target="civil bombero tecate" id="670" weight="1.0" />
+      <edge source="civil" target="climático seco vegetación" id="671" weight="1.0" />
+      <edge source="civil" target="combatir" id="672" weight="1.0" />
+      <edge source="civil" target="combatir siniestro" id="673" weight="1.0" />
+      <edge source="civil" target="completamente" id="674" weight="1.0" />
+      <edge source="civil" target="fuego" id="675" weight="1.0" />
+      <edge source="civil" target="gobierno" id="676" weight="1.0" />
+      <edge source="civil" target="hectárea" id="677" weight="1.0" />
+      <edge source="civil" target="municipal" id="678" weight="2.0" />
+      <edge source="civil" target="nacional" id="679" weight="2.0" />
+      <edge source="civil" target="pistón" id="680" weight="1.0" />
+      <edge source="civil" target="poblador" id="681" weight="1.0" />
+      <edge source="civil" target="protección" id="682" weight="2.0" />
+      <edge source="civil" target="protección civil" id="683" weight="2.0" />
+      <edge source="civil" target="siniestro" id="684" weight="2.0" />
+      <edge source="civil" target="tecate" id="685" weight="1.0" />
+      <edge source="civil" target="zona" id="686" weight="2.0" />
+      <edge source="civil" target="árbol arbusto" id="687" weight="1.0" />
+      <edge source="civil" target="área" id="688" weight="1.0" />
+      <edge source="civil autoridad competente" target="civil bombero tecate" id="689" weight="1.0" />
+      <edge source="civil autoridad competente" target="climático seco vegetación" id="690" weight="1.0" />
+      <edge source="civil autoridad competente" target="municipal" id="691" weight="1.0" />
+      <edge source="civil autoridad competente" target="nacional" id="692" weight="1.0" />
+      <edge source="civil autoridad competente" target="pistón" id="693" weight="1.0" />
+      <edge source="civil autoridad competente" target="protección" id="694" weight="1.0" />
+      <edge source="civil autoridad competente" target="protección civil" id="695" weight="1.0" />
+      <edge source="civil autoridad competente" target="siniestro" id="696" weight="1.0" />
+      <edge source="civil autoridad competente" target="tecate" id="697" weight="1.0" />
+      <edge source="civil autoridad competente" target="zona" id="698" weight="1.0" />
+      <edge source="civil bombero tecate" target="climático seco vegetación" id="699" weight="1.0" />
+      <edge source="civil bombero tecate" target="municipal" id="700" weight="1.0" />
+      <edge source="civil bombero tecate" target="nacional" id="701" weight="1.0" />
+      <edge source="civil bombero tecate" target="pistón" id="702" weight="1.0" />
+      <edge source="civil bombero tecate" target="protección" id="703" weight="1.0" />
+      <edge source="civil bombero tecate" target="protección civil" id="704" weight="1.0" />
+      <edge source="civil bombero tecate" target="siniestro" id="705" weight="1.0" />
+      <edge source="civil bombero tecate" target="tecate" id="706" weight="1.0" />
+      <edge source="civil bombero tecate" target="zona" id="707" weight="1.0" />
+      <edge source="climático seco vegetación" target="municipal" id="708" weight="1.0" />
+      <edge source="climático seco vegetación" target="nacional" id="709" weight="1.0" />
+      <edge source="climático seco vegetación" target="pistón" id="710" weight="1.0" />
+      <edge source="climático seco vegetación" target="protección" id="711" weight="1.0" />
+      <edge source="climático seco vegetación" target="protección civil" id="712" weight="1.0" />
+      <edge source="climático seco vegetación" target="siniestro" id="713" weight="1.0" />
+      <edge source="climático seco vegetación" target="tecate" id="714" weight="1.0" />
+      <edge source="climático seco vegetación" target="zona" id="715" weight="1.0" />
+      <edge source="cobertura" target="detectar" id="716" weight="1.0" />
+      <edge source="cobertura" target="ecosistema" id="717" weight="1.0" />
+      <edge source="cobertura" target="entidad" id="718" weight="1.0" />
+      <edge source="cobertura" target="estado" id="719" weight="1.0" />
+      <edge source="cobertura" target="estado puebla" id="720" weight="1.0" />
+      <edge source="cobertura" target="hectárea" id="721" weight="1.0" />
+      <edge source="cobertura" target="nacional" id="722" weight="1.0" />
+      <edge source="cobertura" target="país" id="723" weight="1.0" />
+      <edge source="cobertura" target="perder" id="724" weight="1.0" />
+      <edge source="cobertura" target="perder hectárea" id="725" weight="1.0" />
+      <edge source="cobertura" target="puebla" id="726" weight="1.0" />
+      <edge source="cobertura" target="pérdida" id="727" weight="1.0" />
+      <edge source="cobertura" target="registrar" id="728" weight="1.0" />
+      <edge source="cobertura" target="región" id="729" weight="1.0" />
+      <edge source="cobertura" target="siniestro" id="730" weight="1.0" />
+      <edge source="cobertura" target="árbol" id="731" weight="1.0" />
+      <edge source="combate" target="comisión" id="732" weight="1.0" />
+      <edge source="combate" target="contar" id="733" weight="1.0" />
+      <edge source="combate" target="entidad" id="734" weight="1.0" />
+      <edge source="combate" target="estatal" id="735" weight="1.0" />
+      <edge source="combate" target="estatal manejo" id="736" weight="1.0" />
+      <edge source="combate" target="estatal manejo fuego" id="737" weight="1.0" />
+      <edge source="combate" target="fuego" id="738" weight="1.0" />
+      <edge source="combate" target="gobierno" id="739" weight="1.0" />
+      <edge source="combate" target="integración" id="740" weight="1.0" />
+      <edge source="combate" target="manejo" id="741" weight="1.0" />
+      <edge source="combate" target="manejo fuego" id="742" weight="1.0" />
+      <edge source="combate" target="nacional" id="743" weight="1.0" />
+      <edge source="combate" target="oaxaca" id="744" weight="1.0" />
+      <edge source="combate" target="originario" id="745" weight="1.0" />
+      <edge source="combate" target="programa" id="746" weight="1.0" />
+      <edge source="combate" target="programa estatal" id="747" weight="1.0" />
+      <edge source="combate" target="programa estatal manejo" id="748" weight="1.0" />
+      <edge source="combate" target="pueblo" id="749" weight="1.0" />
+      <edge source="combate" target="pueblo originario" id="750" weight="1.0" />
+      <edge source="combatir" target="combatir siniestro" id="751" weight="1.0" />
+      <edge source="combatir" target="completamente" id="752" weight="1.0" />
+      <edge source="combatir" target="fuego" id="753" weight="1.0" />
+      <edge source="combatir" target="gobierno" id="754" weight="1.0" />
+      <edge source="combatir" target="hectárea" id="755" weight="1.0" />
+      <edge source="combatir" target="municipal" id="756" weight="1.0" />
+      <edge source="combatir" target="nacional" id="757" weight="1.0" />
+      <edge source="combatir" target="poblador" id="758" weight="1.0" />
+      <edge source="combatir" target="protección" id="759" weight="1.0" />
+      <edge source="combatir" target="protección civil" id="760" weight="1.0" />
+      <edge source="combatir" target="siniestro" id="761" weight="1.0" />
+      <edge source="combatir" target="zona" id="762" weight="1.0" />
+      <edge source="combatir" target="árbol arbusto" id="763" weight="1.0" />
+      <edge source="combatir" target="área" id="764" weight="1.0" />
+      <edge source="combatir siniestro" target="completamente" id="765" weight="1.0" />
+      <edge source="combatir siniestro" target="fuego" id="766" weight="1.0" />
+      <edge source="combatir siniestro" target="gobierno" id="767" weight="1.0" />
+      <edge source="combatir siniestro" target="hectárea" id="768" weight="1.0" />
+      <edge source="combatir siniestro" target="municipal" id="769" weight="1.0" />
+      <edge source="combatir siniestro" target="nacional" id="770" weight="1.0" />
+      <edge source="combatir siniestro" target="poblador" id="771" weight="1.0" />
+      <edge source="combatir siniestro" target="protección" id="772" weight="1.0" />
+      <edge source="combatir siniestro" target="protección civil" id="773" weight="1.0" />
+      <edge source="combatir siniestro" target="siniestro" id="774" weight="1.0" />
+      <edge source="combatir siniestro" target="zona" id="775" weight="1.0" />
+      <edge source="combatir siniestro" target="árbol arbusto" id="776" weight="1.0" />
+      <edge source="combatir siniestro" target="área" id="777" weight="1.0" />
+      <edge source="comisión" target="contar" id="778" weight="1.0" />
+      <edge source="comisión" target="entidad" id="779" weight="1.0" />
+      <edge source="comisión" target="estatal" id="780" weight="1.0" />
+      <edge source="comisión" target="estatal manejo" id="781" weight="1.0" />
+      <edge source="comisión" target="estatal manejo fuego" id="782" weight="1.0" />
+      <edge source="comisión" target="fuego" id="783" weight="1.0" />
+      <edge source="comisión" target="gobierno" id="784" weight="1.0" />
+      <edge source="comisión" target="integración" id="785" weight="1.0" />
+      <edge source="comisión" target="manejo" id="786" weight="1.0" />
+      <edge source="comisión" target="manejo fuego" id="787" weight="1.0" />
+      <edge source="comisión" target="nacional" id="788" weight="1.0" />
+      <edge source="comisión" target="oaxaca" id="789" weight="1.0" />
+      <edge source="comisión" target="originario" id="790" weight="1.0" />
+      <edge source="comisión" target="programa" id="791" weight="1.0" />
+      <edge source="comisión" target="programa estatal" id="792" weight="1.0" />
+      <edge source="comisión" target="programa estatal manejo" id="793" weight="1.0" />
+      <edge source="comisión" target="pueblo" id="794" weight="1.0" />
+      <edge source="comisión" target="pueblo originario" id="795" weight="1.0" />
+      <edge source="completamente" target="fuego" id="796" weight="1.0" />
+      <edge source="completamente" target="gobierno" id="797" weight="1.0" />
+      <edge source="completamente" target="hectárea" id="798" weight="1.0" />
+      <edge source="completamente" target="municipal" id="799" weight="1.0" />
+      <edge source="completamente" target="nacional" id="800" weight="1.0" />
+      <edge source="completamente" target="poblador" id="801" weight="1.0" />
+      <edge source="completamente" target="protección" id="802" weight="1.0" />
+      <edge source="completamente" target="protección civil" id="803" weight="1.0" />
+      <edge source="completamente" target="siniestro" id="804" weight="1.0" />
+      <edge source="completamente" target="zona" id="805" weight="1.0" />
+      <edge source="completamente" target="árbol arbusto" id="806" weight="1.0" />
+      <edge source="completamente" target="área" id="807" weight="1.0" />
+      <edge source="consumir hectárea" target="estado" id="808" weight="1.0" />
+      <edge source="consumir hectárea" target="hectárea" id="809" weight="1.0" />
+      <edge source="consumir hectárea" target="lugar tabla" id="810" weight="1.0" />
+      <edge source="consumir hectárea" target="lugar tabla nacional" id="811" weight="1.0" />
+      <edge source="consumir hectárea" target="nacional" id="812" weight="1.0" />
+      <edge source="consumir hectárea" target="quintán roo" id="813" weight="1.0" />
+      <edge source="consumir hectárea" target="siniestro" id="814" weight="1.0" />
+      <edge source="consumir hectárea" target="superficie" id="815" weight="1.0" />
+      <edge source="consumir hectárea" target="superficie afectado" id="816" weight="1.0" />
+      <edge source="consumir hectárea" target="tabla nacional" id="817" weight="1.0" />
+      <edge source="consumir hectárea" target="yucatán" id="818" weight="1.0" />
+      <edge source="contaminación" target="continuar" id="819" weight="1.0" />
+      <edge source="contaminación" target="existir" id="820" weight="1.0" />
+      <edge source="contaminación" target="mencionar" id="821" weight="1.0" />
+      <edge source="contaminación" target="región" id="822" weight="1.0" />
+      <edge source="contaminación" target="señalar" id="823" weight="1.0" />
+      <edge source="contaminación" target="tijuana" id="824" weight="1.0" />
+      <edge source="contaminación" target="viento" id="825" weight="1.0" />
+      <edge source="contar" target="entidad" id="826" weight="1.0" />
+      <edge source="contar" target="estatal" id="827" weight="1.0" />
+      <edge source="contar" target="estatal manejo" id="828" weight="1.0" />
+      <edge source="contar" target="estatal manejo fuego" id="829" weight="1.0" />
+      <edge source="contar" target="fuego" id="830" weight="1.0" />
+      <edge source="contar" target="gobierno" id="831" weight="1.0" />
+      <edge source="contar" target="integración" id="832" weight="1.0" />
+      <edge source="contar" target="manejo" id="833" weight="1.0" />
+      <edge source="contar" target="manejo fuego" id="834" weight="1.0" />
+      <edge source="contar" target="nacional" id="835" weight="1.0" />
+      <edge source="contar" target="oaxaca" id="836" weight="1.0" />
+      <edge source="contar" target="originario" id="837" weight="1.0" />
+      <edge source="contar" target="programa" id="838" weight="1.0" />
+      <edge source="contar" target="programa estatal" id="839" weight="1.0" />
+      <edge source="contar" target="programa estatal manejo" id="840" weight="1.0" />
+      <edge source="contar" target="pueblo" id="841" weight="1.0" />
+      <edge source="contar" target="pueblo originario" id="842" weight="1.0" />
+      <edge source="continuar" target="existir" id="843" weight="1.0" />
+      <edge source="continuar" target="mencionar" id="844" weight="1.0" />
+      <edge source="continuar" target="región" id="845" weight="1.0" />
+      <edge source="continuar" target="señalar" id="846" weight="1.0" />
+      <edge source="continuar" target="tijuana" id="847" weight="1.0" />
+      <edge source="continuar" target="viento" id="848" weight="1.0" />
+      <edge source="desaparecido" target="equipo" id="849" weight="1.0" />
+      <edge source="desaparecido" target="helicóptero" id="850" weight="1.0" />
+      <edge source="desaparecido" target="localizar" id="851" weight="1.0" />
+      <edge source="desaparecido" target="mexicano" id="852" weight="1.0" />
+      <edge source="desaparecido" target="momento" id="853" weight="1.0" />
+      <edge source="desaparecido" target="operación" id="854" weight="1.0" />
+      <edge source="desaparecido" target="persona" id="855" weight="1.0" />
+      <edge source="desaparecido" target="persona bordo" id="856" weight="1.0" />
+      <edge source="desaparecido" target="policía" id="857" weight="1.0" />
+      <edge source="desaparecido" target="rescate" id="858" weight="1.0" />
+      <edge source="detectar" target="ecosistema" id="859" weight="1.0" />
+      <edge source="detectar" target="entidad" id="860" weight="1.0" />
+      <edge source="detectar" target="estado" id="861" weight="1.0" />
+      <edge source="detectar" target="estado puebla" id="862" weight="1.0" />
+      <edge source="detectar" target="hectárea" id="863" weight="1.0" />
+      <edge source="detectar" target="nacional" id="864" weight="1.0" />
+      <edge source="detectar" target="país" id="865" weight="1.0" />
+      <edge source="detectar" target="perder" id="866" weight="1.0" />
+      <edge source="detectar" target="perder hectárea" id="867" weight="1.0" />
+      <edge source="detectar" target="puebla" id="868" weight="1.0" />
+      <edge source="detectar" target="pérdida" id="869" weight="1.0" />
+      <edge source="detectar" target="registrar" id="870" weight="1.0" />
+      <edge source="detectar" target="región" id="871" weight="1.0" />
+      <edge source="detectar" target="siniestro" id="872" weight="1.0" />
+      <edge source="detectar" target="árbol" id="873" weight="1.0" />
+      <edge source="ecosistema" target="entidad" id="874" weight="1.0" />
+      <edge source="ecosistema" target="estado" id="875" weight="1.0" />
+      <edge source="ecosistema" target="estado puebla" id="876" weight="1.0" />
+      <edge source="ecosistema" target="hectárea" id="877" weight="1.0" />
+      <edge source="ecosistema" target="nacional" id="878" weight="1.0" />
+      <edge source="ecosistema" target="país" id="879" weight="1.0" />
+      <edge source="ecosistema" target="perder" id="880" weight="1.0" />
+      <edge source="ecosistema" target="perder hectárea" id="881" weight="1.0" />
+      <edge source="ecosistema" target="puebla" id="882" weight="1.0" />
+      <edge source="ecosistema" target="pérdida" id="883" weight="1.0" />
+      <edge source="ecosistema" target="registrar" id="884" weight="1.0" />
+      <edge source="ecosistema" target="región" id="885" weight="1.0" />
+      <edge source="ecosistema" target="siniestro" id="886" weight="1.0" />
+      <edge source="ecosistema" target="árbol" id="887" weight="1.0" />
+      <edge source="entidad" target="estado" id="888" weight="1.0" />
+      <edge source="entidad" target="estado puebla" id="889" weight="1.0" />
+      <edge source="entidad" target="estatal" id="890" weight="1.0" />
+      <edge source="entidad" target="estatal manejo" id="891" weight="1.0" />
+      <edge source="entidad" target="estatal manejo fuego" id="892" weight="1.0" />
+      <edge source="entidad" target="fuego" id="893" weight="1.0" />
+      <edge source="entidad" target="gobierno" id="894" weight="1.0" />
+      <edge source="entidad" target="hectárea" id="895" weight="1.0" />
+      <edge source="entidad" target="integración" id="896" weight="1.0" />
+      <edge source="entidad" target="manejo" id="897" weight="1.0" />
+      <edge source="entidad" target="manejo fuego" id="898" weight="1.0" />
+      <edge source="entidad" target="nacional" id="899" weight="2.0" />
+      <edge source="entidad" target="oaxaca" id="900" weight="1.0" />
+      <edge source="entidad" target="originario" id="901" weight="1.0" />
+      <edge source="entidad" target="país" id="902" weight="1.0" />
+      <edge source="entidad" target="perder" id="903" weight="1.0" />
+      <edge source="entidad" target="perder hectárea" id="904" weight="1.0" />
+      <edge source="entidad" target="programa" id="905" weight="1.0" />
+      <edge source="entidad" target="programa estatal" id="906" weight="1.0" />
+      <edge source="entidad" target="programa estatal manejo" id="907" weight="1.0" />
+      <edge source="entidad" target="puebla" id="908" weight="1.0" />
+      <edge source="entidad" target="pueblo" id="909" weight="1.0" />
+      <edge source="entidad" target="pueblo originario" id="910" weight="1.0" />
+      <edge source="entidad" target="pérdida" id="911" weight="1.0" />
+      <edge source="entidad" target="registrar" id="912" weight="1.0" />
+      <edge source="entidad" target="región" id="913" weight="1.0" />
+      <edge source="entidad" target="siniestro" id="914" weight="1.0" />
+      <edge source="entidad" target="árbol" id="915" weight="1.0" />
+      <edge source="equipo" target="helicóptero" id="916" weight="1.0" />
+      <edge source="equipo" target="localizar" id="917" weight="1.0" />
+      <edge source="equipo" target="mexicano" id="918" weight="1.0" />
+      <edge source="equipo" target="momento" id="919" weight="1.0" />
+      <edge source="equipo" target="operación" id="920" weight="1.0" />
+      <edge source="equipo" target="persona" id="921" weight="1.0" />
+      <edge source="equipo" target="persona bordo" id="922" weight="1.0" />
+      <edge source="equipo" target="policía" id="923" weight="1.0" />
+      <edge source="equipo" target="rescate" id="924" weight="1.0" />
+      <edge source="estado" target="estado puebla" id="925" weight="1.0" />
+      <edge source="estado" target="hectárea" id="926" weight="2.0" />
+      <edge source="estado" target="lugar tabla" id="927" weight="1.0" />
+      <edge source="estado" target="lugar tabla nacional" id="928" weight="1.0" />
+      <edge source="estado" target="nacional" id="929" weight="2.0" />
+      <edge source="estado" target="país" id="930" weight="1.0" />
+      <edge source="estado" target="perder" id="931" weight="1.0" />
+      <edge source="estado" target="perder hectárea" id="932" weight="1.0" />
+      <edge source="estado" target="puebla" id="933" weight="1.0" />
+      <edge source="estado" target="pérdida" id="934" weight="1.0" />
+      <edge source="estado" target="quintán roo" id="935" weight="1.0" />
+      <edge source="estado" target="registrar" id="936" weight="1.0" />
+      <edge source="estado" target="región" id="937" weight="1.0" />
+      <edge source="estado" target="siniestro" id="938" weight="2.0" />
+      <edge source="estado" target="superficie" id="939" weight="1.0" />
+      <edge source="estado" target="superficie afectado" id="940" weight="1.0" />
+      <edge source="estado" target="tabla nacional" id="941" weight="1.0" />
+      <edge source="estado" target="yucatán" id="942" weight="1.0" />
+      <edge source="estado" target="árbol" id="943" weight="1.0" />
+      <edge source="estado puebla" target="hectárea" id="944" weight="1.0" />
+      <edge source="estado puebla" target="nacional" id="945" weight="1.0" />
+      <edge source="estado puebla" target="país" id="946" weight="1.0" />
+      <edge source="estado puebla" target="perder" id="947" weight="1.0" />
+      <edge source="estado puebla" target="perder hectárea" id="948" weight="1.0" />
+      <edge source="estado puebla" target="puebla" id="949" weight="1.0" />
+      <edge source="estado puebla" target="pérdida" id="950" weight="1.0" />
+      <edge source="estado puebla" target="registrar" id="951" weight="1.0" />
+      <edge source="estado puebla" target="región" id="952" weight="1.0" />
+      <edge source="estado puebla" target="siniestro" id="953" weight="1.0" />
+      <edge source="estado puebla" target="árbol" id="954" weight="1.0" />
+      <edge source="estatal" target="estatal manejo" id="955" weight="1.0" />
+      <edge source="estatal" target="estatal manejo fuego" id="956" weight="1.0" />
+      <edge source="estatal" target="fuego" id="957" weight="1.0" />
+      <edge source="estatal" target="gobierno" id="958" weight="1.0" />
+      <edge source="estatal" target="integración" id="959" weight="1.0" />
+      <edge source="estatal" target="manejo" id="960" weight="1.0" />
+      <edge source="estatal" target="manejo fuego" id="961" weight="1.0" />
+      <edge source="estatal" target="nacional" id="962" weight="1.0" />
+      <edge source="estatal" target="oaxaca" id="963" weight="1.0" />
+      <edge source="estatal" target="originario" id="964" weight="1.0" />
+      <edge source="estatal" target="programa" id="965" weight="1.0" />
+      <edge source="estatal" target="programa estatal" id="966" weight="1.0" />
+      <edge source="estatal" target="programa estatal manejo" id="967" weight="1.0" />
+      <edge source="estatal" target="pueblo" id="968" weight="1.0" />
+      <edge source="estatal" target="pueblo originario" id="969" weight="1.0" />
+      <edge source="estatal manejo" target="estatal manejo fuego" id="970" weight="1.0" />
+      <edge source="estatal manejo" target="fuego" id="971" weight="1.0" />
+      <edge source="estatal manejo" target="gobierno" id="972" weight="1.0" />
+      <edge source="estatal manejo" target="integración" id="973" weight="1.0" />
+      <edge source="estatal manejo" target="manejo" id="974" weight="1.0" />
+      <edge source="estatal manejo" target="manejo fuego" id="975" weight="1.0" />
+      <edge source="estatal manejo" target="nacional" id="976" weight="1.0" />
+      <edge source="estatal manejo" target="oaxaca" id="977" weight="1.0" />
+      <edge source="estatal manejo" target="originario" id="978" weight="1.0" />
+      <edge source="estatal manejo" target="programa" id="979" weight="1.0" />
+      <edge source="estatal manejo" target="programa estatal" id="980" weight="1.0" />
+      <edge source="estatal manejo" target="programa estatal manejo" id="981" weight="1.0" />
+      <edge source="estatal manejo" target="pueblo" id="982" weight="1.0" />
+      <edge source="estatal manejo" target="pueblo originario" id="983" weight="1.0" />
+      <edge source="estatal manejo fuego" target="fuego" id="984" weight="1.0" />
+      <edge source="estatal manejo fuego" target="gobierno" id="985" weight="1.0" />
+      <edge source="estatal manejo fuego" target="integración" id="986" weight="1.0" />
+      <edge source="estatal manejo fuego" target="manejo" id="987" weight="1.0" />
+      <edge source="estatal manejo fuego" target="manejo fuego" id="988" weight="1.0" />
+      <edge source="estatal manejo fuego" target="nacional" id="989" weight="1.0" />
+      <edge source="estatal manejo fuego" target="oaxaca" id="990" weight="1.0" />
+      <edge source="estatal manejo fuego" target="originario" id="991" weight="1.0" />
+      <edge source="estatal manejo fuego" target="programa" id="992" weight="1.0" />
+      <edge source="estatal manejo fuego" target="programa estatal" id="993" weight="1.0" />
+      <edge source="estatal manejo fuego" target="programa estatal manejo" id="994" weight="1.0" />
+      <edge source="estatal manejo fuego" target="pueblo" id="995" weight="1.0" />
+      <edge source="estatal manejo fuego" target="pueblo originario" id="996" weight="1.0" />
+      <edge source="existir" target="mencionar" id="997" weight="1.0" />
+      <edge source="existir" target="región" id="998" weight="1.0" />
+      <edge source="existir" target="señalar" id="999" weight="1.0" />
+      <edge source="existir" target="tijuana" id="1000" weight="1.0" />
+      <edge source="existir" target="viento" id="1001" weight="1.0" />
+      <edge source="fuego" target="gobierno" id="1002" weight="2.0" />
+      <edge source="fuego" target="hectárea" id="1003" weight="1.0" />
+      <edge source="fuego" target="integración" id="1004" weight="1.0" />
+      <edge source="fuego" target="manejo" id="1005" weight="1.0" />
+      <edge source="fuego" target="manejo fuego" id="1006" weight="1.0" />
+      <edge source="fuego" target="municipal" id="1007" weight="1.0" />
+      <edge source="fuego" target="nacional" id="1008" weight="2.0" />
+      <edge source="fuego" target="oaxaca" id="1009" weight="1.0" />
+      <edge source="fuego" target="originario" id="1010" weight="1.0" />
+      <edge source="fuego" target="poblador" id="1011" weight="1.0" />
+      <edge source="fuego" target="programa" id="1012" weight="1.0" />
+      <edge source="fuego" target="programa estatal" id="1013" weight="1.0" />
+      <edge source="fuego" target="programa estatal manejo" id="1014" weight="1.0" />
+      <edge source="fuego" target="protección" id="1015" weight="1.0" />
+      <edge source="fuego" target="protección civil" id="1016" weight="1.0" />
+      <edge source="fuego" target="pueblo" id="1017" weight="1.0" />
+      <edge source="fuego" target="pueblo originario" id="1018" weight="1.0" />
+      <edge source="fuego" target="siniestro" id="1019" weight="1.0" />
+      <edge source="fuego" target="zona" id="1020" weight="1.0" />
+      <edge source="fuego" target="árbol arbusto" id="1021" weight="1.0" />
+      <edge source="fuego" target="área" id="1022" weight="1.0" />
+      <edge source="gobierno" target="hectárea" id="1023" weight="1.0" />
+      <edge source="gobierno" target="integración" id="1024" weight="1.0" />
+      <edge source="gobierno" target="manejo" id="1025" weight="1.0" />
+      <edge source="gobierno" target="manejo fuego" id="1026" weight="1.0" />
+      <edge source="gobierno" target="municipal" id="1027" weight="1.0" />
+      <edge source="gobierno" target="nacional" id="1028" weight="2.0" />
+      <edge source="gobierno" target="oaxaca" id="1029" weight="1.0" />
+      <edge source="gobierno" target="originario" id="1030" weight="1.0" />
+      <edge source="gobierno" target="poblador" id="1031" weight="1.0" />
+      <edge source="gobierno" target="programa" id="1032" weight="1.0" />
+      <edge source="gobierno" target="programa estatal" id="1033" weight="1.0" />
+      <edge source="gobierno" target="programa estatal manejo" id="1034" weight="1.0" />
+      <edge source="gobierno" target="protección" id="1035" weight="1.0" />
+      <edge source="gobierno" target="protección civil" id="1036" weight="1.0" />
+      <edge source="gobierno" target="pueblo" id="1037" weight="1.0" />
+      <edge source="gobierno" target="pueblo originario" id="1038" weight="1.0" />
+      <edge source="gobierno" target="siniestro" id="1039" weight="1.0" />
+      <edge source="gobierno" target="zona" id="1040" weight="1.0" />
+      <edge source="gobierno" target="árbol arbusto" id="1041" weight="1.0" />
+      <edge source="gobierno" target="área" id="1042" weight="1.0" />
+      <edge source="hectárea" target="lugar tabla" id="1043" weight="1.0" />
+      <edge source="hectárea" target="lugar tabla nacional" id="1044" weight="1.0" />
+      <edge source="hectárea" target="municipal" id="1045" weight="1.0" />
+      <edge source="hectárea" target="nacional" id="1046" weight="3.0" />
+      <edge source="hectárea" target="país" id="1047" weight="1.0" />
+      <edge source="hectárea" target="perder" id="1048" weight="1.0" />
+      <edge source="hectárea" target="perder hectárea" id="1049" weight="1.0" />
+      <edge source="hectárea" target="poblador" id="1050" weight="1.0" />
+      <edge source="hectárea" target="protección" id="1051" weight="1.0" />
+      <edge source="hectárea" target="protección civil" id="1052" weight="1.0" />
+      <edge source="hectárea" target="puebla" id="1053" weight="1.0" />
+      <edge source="hectárea" target="pérdida" id="1054" weight="1.0" />
+      <edge source="hectárea" target="quintán roo" id="1055" weight="1.0" />
+      <edge source="hectárea" target="registrar" id="1056" weight="1.0" />
+      <edge source="hectárea" target="región" id="1057" weight="1.0" />
+      <edge source="hectárea" target="siniestro" id="1058" weight="3.0" />
+      <edge source="hectárea" target="superficie" id="1059" weight="1.0" />
+      <edge source="hectárea" target="superficie afectado" id="1060" weight="1.0" />
+      <edge source="hectárea" target="tabla nacional" id="1061" weight="1.0" />
+      <edge source="hectárea" target="yucatán" id="1062" weight="1.0" />
+      <edge source="hectárea" target="zona" id="1063" weight="1.0" />
+      <edge source="hectárea" target="árbol" id="1064" weight="1.0" />
+      <edge source="hectárea" target="árbol arbusto" id="1065" weight="1.0" />
+      <edge source="hectárea" target="área" id="1066" weight="1.0" />
+      <edge source="helicóptero" target="localizar" id="1067" weight="1.0" />
+      <edge source="helicóptero" target="mexicano" id="1068" weight="1.0" />
+      <edge source="helicóptero" target="momento" id="1069" weight="1.0" />
+      <edge source="helicóptero" target="operación" id="1070" weight="1.0" />
+      <edge source="helicóptero" target="persona" id="1071" weight="1.0" />
+      <edge source="helicóptero" target="persona bordo" id="1072" weight="1.0" />
+      <edge source="helicóptero" target="policía" id="1073" weight="1.0" />
+      <edge source="helicóptero" target="rescate" id="1074" weight="1.0" />
+      <edge source="integración" target="manejo" id="1075" weight="1.0" />
+      <edge source="integración" target="manejo fuego" id="1076" weight="1.0" />
+      <edge source="integración" target="nacional" id="1077" weight="1.0" />
+      <edge source="integración" target="oaxaca" id="1078" weight="1.0" />
+      <edge source="integración" target="originario" id="1079" weight="1.0" />
+      <edge source="integración" target="programa" id="1080" weight="1.0" />
+      <edge source="integración" target="programa estatal" id="1081" weight="1.0" />
+      <edge source="integración" target="programa estatal manejo" id="1082" weight="1.0" />
+      <edge source="integración" target="pueblo" id="1083" weight="1.0" />
+      <edge source="integración" target="pueblo originario" id="1084" weight="1.0" />
+      <edge source="localizar" target="mexicano" id="1085" weight="1.0" />
+      <edge source="localizar" target="momento" id="1086" weight="1.0" />
+      <edge source="localizar" target="operación" id="1087" weight="1.0" />
+      <edge source="localizar" target="persona" id="1088" weight="1.0" />
+      <edge source="localizar" target="persona bordo" id="1089" weight="1.0" />
+      <edge source="localizar" target="policía" id="1090" weight="1.0" />
+      <edge source="localizar" target="rescate" id="1091" weight="1.0" />
+      <edge source="lugar tabla" target="lugar tabla nacional" id="1092" weight="1.0" />
+      <edge source="lugar tabla" target="nacional" id="1093" weight="1.0" />
+      <edge source="lugar tabla" target="quintán roo" id="1094" weight="1.0" />
+      <edge source="lugar tabla" target="siniestro" id="1095" weight="1.0" />
+      <edge source="lugar tabla" target="superficie" id="1096" weight="1.0" />
+      <edge source="lugar tabla" target="superficie afectado" id="1097" weight="1.0" />
+      <edge source="lugar tabla" target="tabla nacional" id="1098" weight="1.0" />
+      <edge source="lugar tabla" target="yucatán" id="1099" weight="1.0" />
+      <edge source="lugar tabla nacional" target="nacional" id="1100" weight="1.0" />
+      <edge source="lugar tabla nacional" target="quintán roo" id="1101" weight="1.0" />
+      <edge source="lugar tabla nacional" target="siniestro" id="1102" weight="1.0" />
+      <edge source="lugar tabla nacional" target="superficie" id="1103" weight="1.0" />
+      <edge source="lugar tabla nacional" target="superficie afectado" id="1104" weight="1.0" />
+      <edge source="lugar tabla nacional" target="tabla nacional" id="1105" weight="1.0" />
+      <edge source="lugar tabla nacional" target="yucatán" id="1106" weight="1.0" />
+      <edge source="manejo" target="manejo fuego" id="1107" weight="1.0" />
+      <edge source="manejo" target="nacional" id="1108" weight="1.0" />
+      <edge source="manejo" target="oaxaca" id="1109" weight="1.0" />
+      <edge source="manejo" target="originario" id="1110" weight="1.0" />
+      <edge source="manejo" target="programa" id="1111" weight="1.0" />
+      <edge source="manejo" target="programa estatal" id="1112" weight="1.0" />
+      <edge source="manejo" target="programa estatal manejo" id="1113" weight="1.0" />
+      <edge source="manejo" target="pueblo" id="1114" weight="1.0" />
+      <edge source="manejo" target="pueblo originario" id="1115" weight="1.0" />
+      <edge source="manejo fuego" target="nacional" id="1116" weight="1.0" />
+      <edge source="manejo fuego" target="oaxaca" id="1117" weight="1.0" />
+      <edge source="manejo fuego" target="originario" id="1118" weight="1.0" />
+      <edge source="manejo fuego" target="programa" id="1119" weight="1.0" />
+      <edge source="manejo fuego" target="programa estatal" id="1120" weight="1.0" />
+      <edge source="manejo fuego" target="programa estatal manejo" id="1121" weight="1.0" />
+      <edge source="manejo fuego" target="pueblo" id="1122" weight="1.0" />
+      <edge source="manejo fuego" target="pueblo originario" id="1123" weight="1.0" />
+      <edge source="mencionar" target="región" id="1124" weight="1.0" />
+      <edge source="mencionar" target="señalar" id="1125" weight="1.0" />
+      <edge source="mencionar" target="tijuana" id="1126" weight="1.0" />
+      <edge source="mencionar" target="viento" id="1127" weight="1.0" />
+      <edge source="mexicano" target="momento" id="1128" weight="1.0" />
+      <edge source="mexicano" target="operación" id="1129" weight="1.0" />
+      <edge source="mexicano" target="persona" id="1130" weight="1.0" />
+      <edge source="mexicano" target="persona bordo" id="1131" weight="1.0" />
+      <edge source="mexicano" target="policía" id="1132" weight="1.0" />
+      <edge source="mexicano" target="rescate" id="1133" weight="1.0" />
+      <edge source="momento" target="operación" id="1134" weight="1.0" />
+      <edge source="momento" target="persona" id="1135" weight="1.0" />
+      <edge source="momento" target="persona bordo" id="1136" weight="1.0" />
+      <edge source="momento" target="policía" id="1137" weight="1.0" />
+      <edge source="momento" target="rescate" id="1138" weight="1.0" />
+      <edge source="municipal" target="nacional" id="1139" weight="2.0" />
+      <edge source="municipal" target="pistón" id="1140" weight="1.0" />
+      <edge source="municipal" target="poblador" id="1141" weight="1.0" />
+      <edge source="municipal" target="protección" id="1142" weight="2.0" />
+      <edge source="municipal" target="protección civil" id="1143" weight="2.0" />
+      <edge source="municipal" target="siniestro" id="1144" weight="2.0" />
+      <edge source="municipal" target="tecate" id="1145" weight="1.0" />
+      <edge source="municipal" target="zona" id="1146" weight="2.0" />
+      <edge source="municipal" target="árbol arbusto" id="1147" weight="1.0" />
+      <edge source="municipal" target="área" id="1148" weight="1.0" />
+      <edge source="nacional" target="oaxaca" id="1149" weight="1.0" />
+      <edge source="nacional" target="originario" id="1150" weight="1.0" />
+      <edge source="nacional" target="país" id="1151" weight="1.0" />
+      <edge source="nacional" target="perder" id="1152" weight="1.0" />
+      <edge source="nacional" target="perder hectárea" id="1153" weight="1.0" />
+      <edge source="nacional" target="pistón" id="1154" weight="1.0" />
+      <edge source="nacional" target="poblador" id="1155" weight="1.0" />
+      <edge source="nacional" target="programa" id="1156" weight="1.0" />
+      <edge source="nacional" target="programa estatal" id="1157" weight="1.0" />
+      <edge source="nacional" target="programa estatal manejo" id="1158" weight="1.0" />
+      <edge source="nacional" target="protección" id="1159" weight="2.0" />
+      <edge source="nacional" target="protección civil" id="1160" weight="2.0" />
+      <edge source="nacional" target="puebla" id="1161" weight="1.0" />
+      <edge source="nacional" target="pueblo" id="1162" weight="1.0" />
+      <edge source="nacional" target="pueblo originario" id="1163" weight="1.0" />
+      <edge source="nacional" target="pérdida" id="1164" weight="1.0" />
+      <edge source="nacional" target="quintán roo" id="1165" weight="1.0" />
+      <edge source="nacional" target="registrar" id="1166" weight="1.0" />
+      <edge source="nacional" target="región" id="1167" weight="1.0" />
+      <edge source="nacional" target="siniestro" id="1168" weight="4.0" />
+      <edge source="nacional" target="superficie" id="1169" weight="1.0" />
+      <edge source="nacional" target="superficie afectado" id="1170" weight="1.0" />
+      <edge source="nacional" target="tabla nacional" id="1171" weight="1.0" />
+      <edge source="nacional" target="tecate" id="1172" weight="1.0" />
+      <edge source="nacional" target="yucatán" id="1173" weight="1.0" />
+      <edge source="nacional" target="zona" id="1174" weight="2.0" />
+      <edge source="nacional" target="árbol" id="1175" weight="1.0" />
+      <edge source="nacional" target="árbol arbusto" id="1176" weight="1.0" />
+      <edge source="nacional" target="área" id="1177" weight="1.0" />
+      <edge source="oaxaca" target="originario" id="1178" weight="1.0" />
+      <edge source="oaxaca" target="programa" id="1179" weight="1.0" />
+      <edge source="oaxaca" target="programa estatal" id="1180" weight="1.0" />
+      <edge source="oaxaca" target="programa estatal manejo" id="1181" weight="1.0" />
+      <edge source="oaxaca" target="pueblo" id="1182" weight="1.0" />
+      <edge source="oaxaca" target="pueblo originario" id="1183" weight="1.0" />
+      <edge source="operación" target="persona" id="1184" weight="1.0" />
+      <edge source="operación" target="persona bordo" id="1185" weight="1.0" />
+      <edge source="operación" target="policía" id="1186" weight="1.0" />
+      <edge source="operación" target="rescate" id="1187" weight="1.0" />
+      <edge source="originario" target="programa" id="1188" weight="1.0" />
+      <edge source="originario" target="programa estatal" id="1189" weight="1.0" />
+      <edge source="originario" target="programa estatal manejo" id="1190" weight="1.0" />
+      <edge source="originario" target="pueblo" id="1191" weight="1.0" />
+      <edge source="originario" target="pueblo originario" id="1192" weight="1.0" />
+      <edge source="país" target="perder" id="1193" weight="1.0" />
+      <edge source="país" target="perder hectárea" id="1194" weight="1.0" />
+      <edge source="país" target="puebla" id="1195" weight="1.0" />
+      <edge source="país" target="pérdida" id="1196" weight="1.0" />
+      <edge source="país" target="registrar" id="1197" weight="1.0" />
+      <edge source="país" target="región" id="1198" weight="1.0" />
+      <edge source="país" target="siniestro" id="1199" weight="1.0" />
+      <edge source="país" target="árbol" id="1200" weight="1.0" />
+      <edge source="perder" target="perder hectárea" id="1201" weight="1.0" />
+      <edge source="perder" target="puebla" id="1202" weight="1.0" />
+      <edge source="perder" target="pérdida" id="1203" weight="1.0" />
+      <edge source="perder" target="registrar" id="1204" weight="1.0" />
+      <edge source="perder" target="región" id="1205" weight="1.0" />
+      <edge source="perder" target="siniestro" id="1206" weight="1.0" />
+      <edge source="perder" target="árbol" id="1207" weight="1.0" />
+      <edge source="perder hectárea" target="puebla" id="1208" weight="1.0" />
+      <edge source="perder hectárea" target="pérdida" id="1209" weight="1.0" />
+      <edge source="perder hectárea" target="registrar" id="1210" weight="1.0" />
+      <edge source="perder hectárea" target="región" id="1211" weight="1.0" />
+      <edge source="perder hectárea" target="siniestro" id="1212" weight="1.0" />
+      <edge source="perder hectárea" target="árbol" id="1213" weight="1.0" />
+      <edge source="persona" target="persona bordo" id="1214" weight="1.0" />
+      <edge source="persona" target="policía" id="1215" weight="1.0" />
+      <edge source="persona" target="rescate" id="1216" weight="1.0" />
+      <edge source="persona bordo" target="policía" id="1217" weight="1.0" />
+      <edge source="persona bordo" target="rescate" id="1218" weight="1.0" />
+      <edge source="pistón" target="protección" id="1219" weight="1.0" />
+      <edge source="pistón" target="protección civil" id="1220" weight="1.0" />
+      <edge source="pistón" target="siniestro" id="1221" weight="1.0" />
+      <edge source="pistón" target="tecate" id="1222" weight="1.0" />
+      <edge source="pistón" target="zona" id="1223" weight="1.0" />
+      <edge source="poblador" target="protección" id="1224" weight="1.0" />
+      <edge source="poblador" target="protección civil" id="1225" weight="1.0" />
+      <edge source="poblador" target="siniestro" id="1226" weight="1.0" />
+      <edge source="poblador" target="zona" id="1227" weight="1.0" />
+      <edge source="poblador" target="árbol arbusto" id="1228" weight="1.0" />
+      <edge source="poblador" target="área" id="1229" weight="1.0" />
+      <edge source="policía" target="rescate" id="1230" weight="1.0" />
+      <edge source="programa" target="programa estatal" id="1231" weight="1.0" />
+      <edge source="programa" target="programa estatal manejo" id="1232" weight="1.0" />
+      <edge source="programa" target="pueblo" id="1233" weight="1.0" />
+      <edge source="programa" target="pueblo originario" id="1234" weight="1.0" />
+      <edge source="programa estatal" target="programa estatal manejo" id="1235" weight="1.0" />
+      <edge source="programa estatal" target="pueblo" id="1236" weight="1.0" />
+      <edge source="programa estatal" target="pueblo originario" id="1237" weight="1.0" />
+      <edge source="programa estatal manejo" target="pueblo" id="1238" weight="1.0" />
+      <edge source="programa estatal manejo" target="pueblo originario" id="1239" weight="1.0" />
+      <edge source="protección" target="protección civil" id="1240" weight="2.0" />
+      <edge source="protección" target="siniestro" id="1241" weight="2.0" />
+      <edge source="protección" target="tecate" id="1242" weight="1.0" />
+      <edge source="protección" target="zona" id="1243" weight="2.0" />
+      <edge source="protección" target="árbol arbusto" id="1244" weight="1.0" />
+      <edge source="protección" target="área" id="1245" weight="1.0" />
+      <edge source="protección civil" target="siniestro" id="1246" weight="2.0" />
+      <edge source="protección civil" target="tecate" id="1247" weight="1.0" />
+      <edge source="protección civil" target="zona" id="1248" weight="2.0" />
+      <edge source="protección civil" target="árbol arbusto" id="1249" weight="1.0" />
+      <edge source="protección civil" target="área" id="1250" weight="1.0" />
+      <edge source="puebla" target="pérdida" id="1251" weight="1.0" />
+      <edge source="puebla" target="registrar" id="1252" weight="1.0" />
+      <edge source="puebla" target="región" id="1253" weight="1.0" />
+      <edge source="puebla" target="siniestro" id="1254" weight="1.0" />
+      <edge source="puebla" target="árbol" id="1255" weight="1.0" />
+      <edge source="pueblo" target="pueblo originario" id="1256" weight="1.0" />
+      <edge source="pérdida" target="registrar" id="1257" weight="1.0" />
+      <edge source="pérdida" target="región" id="1258" weight="1.0" />
+      <edge source="pérdida" target="siniestro" id="1259" weight="1.0" />
+      <edge source="pérdida" target="árbol" id="1260" weight="1.0" />
+      <edge source="quintán roo" target="siniestro" id="1261" weight="1.0" />
+      <edge source="quintán roo" target="superficie" id="1262" weight="1.0" />
+      <edge source="quintán roo" target="superficie afectado" id="1263" weight="1.0" />
+      <edge source="quintán roo" target="tabla nacional" id="1264" weight="1.0" />
+      <edge source="quintán roo" target="yucatán" id="1265" weight="1.0" />
+      <edge source="registrar" target="región" id="1266" weight="1.0" />
+      <edge source="registrar" target="siniestro" id="1267" weight="1.0" />
+      <edge source="registrar" target="árbol" id="1268" weight="1.0" />
+      <edge source="región" target="señalar" id="1269" weight="1.0" />
+      <edge source="región" target="siniestro" id="1270" weight="1.0" />
+      <edge source="región" target="tijuana" id="1271" weight="1.0" />
+      <edge source="región" target="viento" id="1272" weight="1.0" />
+      <edge source="región" target="árbol" id="1273" weight="1.0" />
+      <edge source="señalar" target="tijuana" id="1274" weight="1.0" />
+      <edge source="señalar" target="viento" id="1275" weight="1.0" />
+      <edge source="siniestro" target="superficie" id="1276" weight="1.0" />
+      <edge source="siniestro" target="superficie afectado" id="1277" weight="1.0" />
+      <edge source="siniestro" target="tabla nacional" id="1278" weight="1.0" />
+      <edge source="siniestro" target="tecate" id="1279" weight="1.0" />
+      <edge source="siniestro" target="yucatán" id="1280" weight="1.0" />
+      <edge source="siniestro" target="zona" id="1281" weight="2.0" />
+      <edge source="siniestro" target="árbol" id="1282" weight="1.0" />
+      <edge source="siniestro" target="árbol arbusto" id="1283" weight="1.0" />
+      <edge source="siniestro" target="área" id="1284" weight="1.0" />
+      <edge source="superficie" target="superficie afectado" id="1285" weight="1.0" />
+      <edge source="superficie" target="tabla nacional" id="1286" weight="1.0" />
+      <edge source="superficie" target="yucatán" id="1287" weight="1.0" />
+      <edge source="superficie afectado" target="tabla nacional" id="1288" weight="1.0" />
+      <edge source="superficie afectado" target="yucatán" id="1289" weight="1.0" />
+      <edge source="tabla nacional" target="yucatán" id="1290" weight="1.0" />
+      <edge source="tecate" target="zona" id="1291" weight="1.0" />
+      <edge source="tijuana" target="viento" id="1292" weight="1.0" />
+      <edge source="zona" target="árbol arbusto" id="1293" weight="1.0" />
+      <edge source="zona" target="área" id="1294" weight="1.0" />
+      <edge source="árbol arbusto" target="área" id="1295" weight="1.0" />
+    </edges>
+  </graph>
+</gexf>
